@@ -4,7 +4,7 @@
 }
 
 .title {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), serif;
   font-weight: 900;
   font-size: 4em;
   width: 700px;
@@ -28,7 +28,7 @@
 
 .section h2,
 .sectionLight h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), serif;
   font-size: 2.5em;
   font-weight: 800;
   margin-bottom: 3rem;
@@ -36,7 +36,7 @@
 
 .section h3,
 .sectionLight h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), serif;
   font-size: 1.9em;
   font-weight: 700;
   margin-bottom: 2rem;
@@ -55,7 +55,7 @@
 }
 
 .insights {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), serif;
   font-weight: 900;
   font-size: 2em;
   margin: 1rem 0;
@@ -193,7 +193,7 @@
   background-color: unset;
 }
 
-.sectionResume .call2ActionText {
+.sectionResume .call2ActionText, .feedbackSection .call2ActionText {
   text-align: center;
   margin-top: 50px;
 }
@@ -252,60 +252,44 @@
   border-color: #d6ad60;
 }
 
-.threeColumnGrid {
+.feedbackGrid {
   display: grid;
-  grid-template-columns: 24% 24% 24% 24%;
-  grid-template-areas:
-    'feedback1 feedback1 feedback2 feedback2'
-    'feedback3 feedback4 feedback4 feedback5'
-    'feedback6 feedback6 feedback7 feedback7';
-  column-gap: 10px;
-  row-gap: 10px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
 }
 
-.threeColumnGrid .sectionCard {
+.feedbackGrid .sectionCard {
+  grid-column: span 2;
   margin: 0;
 }
 
+.feedbackGrid .sectionCard:nth-child(3),
+.feedbackGrid .sectionCard:nth-child(5) {
+  grid-column: span 1;
+}
+
+.feedbackGrid .sectionCard:nth-child(8) {
+  grid-column: span 4;
+}
+
 .sectionCard .author {
-  font-family: 'Playfair Display', serif;
+  font-family: var(--font-playfair), serif;
 }
 
 @media screen and (max-width: 1250px) {
-  .threeColumnGrid {
-    grid-template-areas:
-      'feedback1 feedback1 feedback2 feedback2'
-      'feedback3 feedback3 feedback4 feedback4'
-      'feedback5 feedback5 feedback6 feedback6'
-      'feedback7 feedback7 feedback7 feedback7';
+  .feedbackGrid .sectionCard:nth-child(n) {
+    grid-column: span 2;
   }
-}
 
-@media screen and (max-width: 1080px) {
-  .threeColumnGrid {
-    grid-template-areas:
-      'feedback2 feedback2 feedback2 feedback2'
-      'feedback3 feedback3 feedback5 feedback5'
-      'feedback6 feedback6 feedback6 feedback6'
-      'feedback4 feedback4 feedback1 feedback1'
-      'feedback7 feedback7 feedback7 feedback7';
+  .feedbackGrid .sectionCard:last-child:nth-child(odd) {
+    grid-column: span 4;
   }
 }
 
 @media screen and (max-width: 750px) {
-  .threeColumnGrid {
-    grid-template-areas:
-      'feedback1 feedback1 feedback1 feedback1'
-      'feedback2 feedback2 feedback2 feedback2'
-      'feedback3 feedback3 feedback3 feedback3'
-      'feedback4 feedback4 feedback4 feedback4'
-      'feedback5 feedback5 feedback5 feedback5'
-      'feedback6 feedback6 feedback6 feedback6'
-      'feedback7 feedback7 feedback7 feedback7';
+  .feedbackGrid .sectionCard:nth-child(n) {
+    grid-column: span 4;
   }
-}
-
-@media screen and (max-width: 500px) {
 }
 
 .brandSection {
@@ -376,10 +360,6 @@
   color: #e1306c;
 }
 
-.pricingSection .twitter strong {
-  color: #1da1f2;
-}
-
 .pricingSection .mindsersBlog strong {
   color: #2779b0;
 }
@@ -393,4 +373,16 @@
     grid-template-columns: 100%;
     grid-gap: 0%;
   }
+}
+
+.legal {
+  max-width: 800px;
+  margin: auto;
+  padding: 0 2rem;
+  line-height: 1.5;
+}
+
+.legal h2 {
+  margin-top: 3rem;
+  font-family: var(--font-playfair), serif;
 }

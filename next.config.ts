@@ -10,7 +10,7 @@ const nextConfig: NextConfig = {
     return [
       {
         source: '/en/resume',
-        destination: '/developer/',
+        destination: '/en/developer/',
         permanent: true,
       },
       {

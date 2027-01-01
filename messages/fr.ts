@@ -12,7 +12,7 @@ const fr = {
           numérique et papier, réseaux sociaux, mail, etc).
         </p>
         <p>
-          Tout confondu, ce sont plus de douze mille personnes qui suivent mes aventures
+          Tout confondu, ce sont plus de quinze mille personnes qui suivent mes aventures
           d'entrepreneur tech et de développeur.
         </p>`,
       linkText: `Faire du marketing d'influence`,
@@ -36,7 +36,7 @@ const fr = {
           Swift et JavaScript.
         </p>
         <p>
-          Je suis maintenant <strong>Senior lead développeur freelance</strong> avec plus de +12
+          Je suis maintenant <strong>Senior lead développeur freelance</strong> avec plus de 12
           ans d'expérience professionnelle avec JavaScript et Swift.
         </p>`,
       linkText: "Je développe votre projet",
@@ -63,7 +63,73 @@ const fr = {
     },
   },
   Footer: {
-    copyright: "2022 Nathanaël Cherrier de MindsersIT. Tous droits réservés.",
+    copyright: "{year} Nathanaël Cherrier de MindsersIT. Tous droits réservés.",
+    cookies: "Gérer les cookies",
+    legal: `Mentions légales et confidentialité`,
+  },
+  Consent: {
+    title: `Gestion des cookies`,
+    text: `J'aimerais utiliser les cookies de Google Analytics pour mesurer l'audience de ce site. Ils ne sont déposés que si vous acceptez, et vous pouvez changer d'avis à tout moment en bas de page.`,
+    accept: `Accepter`,
+    deny: `Refuser`,
+  },
+  LegalPage: {
+    title: `Mentions légales et confidentialité`,
+    updated: `Dernière mise à jour : janvier 2027`,
+    meta: {
+      title: `Nathanaël Cherrier – Mentions légales et confidentialité`,
+      desc: `Éditeur, hébergement, données personnelles et cookies de nathanaelcherrier.dev.`,
+    },
+    publisher: {
+      title: `Éditeur du site`,
+      text: `
+        <p>Ce site est édité par MINDSERSIT, société par actions simplifiée unipersonnelle (SASU) au capital social de 100 €.</p>
+        <ul>
+          <li>Siège social : 155B rue Marcel Mérieux, 69007 Lyon</li>
+          <li>Immatriculation : RCS Lyon 983 970 245</li>
+          <li>Numéro de TVA intracommunautaire : FR 54 983970245</li>
+          <li>Directeur de la publication : Nathanaël Cherrier, Président</li>
+          <li>Contact : hello@mindsers.it</li>
+        </ul>
+      `,
+    },
+    hosting: {
+      title: `Hébergement`,
+      text: `<p>Ce site est hébergé par Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, États-Unis (vercel.com).</p>`,
+    },
+    personalData: {
+      title: `Données personnelles`,
+      text: `
+        <p>MINDSERSIT est responsable du traitement. Ce site ne comporte ni formulaire ni compte utilisateur.</p>
+        <ul>
+          <li>Hébergement : Vercel traite des données techniques, comme votre adresse IP, pour afficher et sécuriser le site (intérêt légitime).</li>
+          <li>Mesure d'audience : si vous l'acceptez, Google Analytics collecte des données sur votre visite, comme les pages vues et le type d'appareil (consentement).</li>
+          <li>Prise de rendez-vous : les liens de réservation mènent à Cal.com. Les informations que vous y saisissez servent à organiser notre échange et à répondre à votre demande (mesures précontractuelles).</li>
+        </ul>
+        <p>Vos données ne sont jamais vendues. Certains de ces prestataires sont établis aux États-Unis : vos données peuvent donc y être traitées.</p>
+      `,
+    },
+    cookies: {
+      title: `Cookies`,
+      text: `
+        <ul>
+          <li>NEXT_LOCALE : mémorise votre langue. Nécessaire au fonctionnement du site, il ne requiert pas de consentement.</li>
+          <li>_ga et _ga_* : mesure d'audience Google Analytics. Ils ne sont déposés que si vous l'acceptez.</li>
+        </ul>
+        <p>Votre choix est conservé six mois dans votre navigateur. Vous pouvez le modifier à tout moment avec le lien « Gérer les cookies » en bas de chaque page.</p>
+      `,
+    },
+    rights: {
+      title: `Vos droits`,
+      text: `
+        <p>Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, leur portabilité ou la limitation de leur traitement, vous opposer à leur utilisation et retirer votre consentement à tout moment. Écrivez à hello@mindsers.it.</p>
+        <p>Vous pouvez aussi adresser une réclamation à la CNIL (www.cnil.fr).</p>
+      `,
+    },
+    property: {
+      title: `Propriété intellectuelle`,
+      text: `<p>Sauf mention contraire, le contenu de ce site appartient à MINDSERSIT et ne peut être réutilisé sans autorisation écrite préalable. Les marques et logos présentés appartiennent à leurs propriétaires respectifs.</p>`,
+    },
   },
   DeveloperPage: {
     // title: `Un développeur fullstack spécialisé dans le développement frontend et mobile`,
@@ -135,7 +201,7 @@ const fr = {
           prestation clé en main budgétée dès le départ.
         </p>
       `,
-      callToAction: "Demander pour un devis gratuit",
+      callToAction: "Demander un devis gratuit",
       fallbackAction: "Réserver un appel gratuit"
     },
     experience: {
@@ -237,6 +303,13 @@ const fr = {
       callToAction: 'Réserver un appel gratuit',
     },
   },
+  CommunitySVG: {
+    socialMedia1: `abonnés sur`,
+    socialMedia2: `les réseaux`,
+    mailingList1: `abonnés à la`,
+    mailingList2: `newsletter`,
+    blog: `lecteurs du blog`,
+  },
   TrainerPage: {
     title:
       'Je transmets mon savoir-faire en JavaScript, K8s et Swift à vos équipes ou vos étudiants',
@@ -305,10 +378,9 @@ const fr = {
     experience: {
       title: 'Expériences Précédentes',
       callToAction: {
-        text: `Vous avez besoin d'un formateur ou d'un mentor pour vos équipes ? Je peux intervenir chez vous pour enseigner le JavaScript, Git, le développement mobile et les tecnologies DevOps.`,
+        text: `Vous avez besoin d'un formateur ou d'un mentor pour vos équipes ? Je peux intervenir chez vous pour enseigner le JavaScript, Git, le développement mobile et les technologies DevOps.`,
         button: 'Demander un devis !',
         fallback: 'En voir plus sur LinkedIn',
-        maltURL: 'https://www.malt.fr/profile/nathanaelcherrier',
       },
       skills: 'Compétences :',
       duration:
