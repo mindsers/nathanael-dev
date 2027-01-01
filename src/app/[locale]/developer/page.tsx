@@ -3,12 +3,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import ExperienceList, { type Experience } from '@/components/ExperienceList'
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
-import Footer from '@/components/Footer'
-import Header from '@/components/Header'
+import Portfolio from '@/components/Portfolio'
 import SocialLinks from '@/components/SocialLinks'
-import { FreelanceSVG } from '@/components/illustrations/FreelanceSVG'
-import { MobileSVG } from '@/components/illustrations/MobileSVG'
-import { WebSVG } from '@/components/illustrations/WebSVG'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
 import { pageMetadata } from '@/lib/metadata'
@@ -37,46 +33,56 @@ async function DeveloperPage({ params }: Props) {
   const callURL = 'https://cal.com/nathanael-cherrier/development'
 
   return (
-    <div className={styles.container}>
-      <main className={styles.main}>
-        <header>
-          <Header />
-          <h1 className={styles.title}>{t('title')}</h1>
+    <main>
+      <header className={styles.hero}>
+        <h1 className={styles.title}>{t('title')}</h1>
+        <div className={styles.heroActions}>
+          <Link href={callURL} className="button">
+            {t('callToAction1')}
+          </Link>
           <div className={styles.socials}>
             <SocialLinks networks={['linkedin', 'github', 'stackoverflow', 'collective']} />
-            <div className={styles.verticalSeparator} />
-            <Link href={callURL} className="button">
-              {t('callToAction1')}
-            </Link>
           </div>
-        </header>
-        <section className={styles.section}>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('webSection.text', rawHTMLDefaults)}
-          </div>
-          <div className={styles.svgContainer}>
-            <WebSVG />
-          </div>
-        </section>
-        <section className={styles.section}>
-          <div className={styles.svgContainer}>
-            <MobileSVG />
-          </div>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>
-              {t.rich('mobileSection.insight', rawHTMLDefaults)}
-            </div>
-            {t.rich('mobileSection.text', rawHTMLDefaults)}
-          </div>
-        </section>
-        <section className={styles.sectionLight}>
-          <div className={styles.sectionResume}>
-            <h2>{t('experience.title')}</h2>
-            <ExperienceList namespace="DeveloperPage" experiences={experiences} />
-            <p className={styles.call2ActionText}>{t('experience.callToAction.text')}</p>
+        </div>
+      </header>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('webSection.text', rawHTMLDefaults)}
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('mobileSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('mobileSection.text', rawHTMLDefaults)}
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('aiSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('aiSection.text', {
+            ...rawHTMLDefaults,
+            omh: name => (
+              <Link className={styles.textLink} href="https://ohmyharness.sh/">
+                {name}
+              </Link>
+            ),
+            tom: name => (
+              <Link className={styles.textLink} href="https://tokens-on.me/">
+                {name}
+              </Link>
+            ),
+          })}
+        </div>
+      </section>
+      <section className={styles.band}>
+        <div>
+          <h2>{t('experience.title')}</h2>
+          <ExperienceList namespace="DeveloperPage" experiences={experiences} />
+          <div className={styles.cta}>
+            <p>{t('experience.callToAction.text')}</p>
             <div className={styles.actions}>
-              <Link href="https://linkedin.com/in/mindsers/" className="button inverse">
+              <Link href="https://linkedin.com/in/mindsers/" className="button inverse outline">
                 {t('experience.callToAction.fallback')}
               </Link>
               <Link href={callURL} className="button inverse">
@@ -84,39 +90,37 @@ async function DeveloperPage({ params }: Props) {
               </Link>
             </div>
           </div>
-        </section>
-        <section className={styles.section}>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('TJMSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('TJMSection.text', rawHTMLDefaults)}
-            <p className={styles.actions}>
-              <Link className={'button'} href={'https://mindsers.it/'}>
-                {t('TJMSection.callToAction')}
-              </Link>
-              <Link className={'button'} href={callURL}>
-                {t('TJMSection.fallbackAction')}
-              </Link>
-            </p>
-          </div>
-          <div className={styles.svgContainer}>
-            <FreelanceSVG />
-          </div>
-        </section>
-        <section className={styles.sectionLight}>
-          <div className={styles.feedbackSection}>
-            <h2>{t('feedbacks.title')}</h2>
-            <FeedbackGrid namespace="DeveloperPage" feedbacks={feedbacks} />
-            <p className={styles.call2ActionText}>{t('feedbacks.callToAction.text')}</p>
-            <p className={styles.actions}>
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('TJMSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('TJMSection.text', rawHTMLDefaults)}
+          <p className={styles.actions}>
+            <Link className={'button'} href={'https://mindsers.it/'}>
+              {t('TJMSection.callToAction')}
+            </Link>
+            <Link className={'button outline'} href={callURL}>
+              {t('TJMSection.fallbackAction')}
+            </Link>
+          </p>
+        </div>
+      </section>
+      <Portfolio />
+      <section className={styles.band}>
+        <div>
+          <FeedbackGrid namespace="DeveloperPage" feedbacks={feedbacks} />
+          <div className={styles.cta}>
+            <p>{t('feedbacks.callToAction.text')}</p>
+            <div className={styles.actions}>
               <Link className={'button inverse'} href={callURL}>
                 {t('feedbacks.callToAction.button')}
               </Link>
-            </p>
+            </div>
           </div>
-        </section>
-        <Footer />
-      </main>
-    </div>
+        </div>
+      </section>
+    </main>
   )
 }
 
@@ -129,14 +133,36 @@ function getExperiences(locale: string): Experience[] {
 
   return [
     {
+      title: `Senior Full-Stack Engineer, AI Products`,
+      company: `Sanofi`,
+      description: needFrench
+        ? [
+            `Je développe une application interne avec un agent IA sur mesure. Je m'occupe du backend, du frontend, de l'architecture et du DevOps, et je conçois la partie IA avec les data scientists.`,
+            `Je travaille dans une équipe de seniors, avec des profils data, produit et développement.`,
+          ]
+        : [
+            `I'm building an internal application with a custom AI agent. I work on the backend, the frontend, the architecture and the DevOps side, and I design the AI part with the data scientists.`,
+            `I'm part of a team of seniors, with data, product and software engineering profiles.`,
+          ],
+      skills: [
+        needFrench ? 'Agents IA' : 'AI Agents',
+        'SaaS',
+        'Backend',
+        'Frontend',
+        'DevOps',
+        architectureSkillLabel,
+      ],
+      start: '2025-07',
+    },
+    {
       title: `Chief Technology Officer`,
       company: `Steply`,
       description: needFrench
         ? [
-            `Direction technique et développement de la plateforme Steply composé d'une application mobile native et de différents service web géré via Docker et Kubernetes.`,
+            `Direction technique et développement de la plateforme : des applications mobiles natives et plusieurs services web, le tout sur Docker et Kubernetes.`,
           ]
         : [
-            `Design and development of Steply. The full platform is composed of native mobile applications and sereval web services running on kubernetes`,
+            `Design and development of Steply: native mobile applications and several web services running on Kubernetes.`,
           ],
       skills: [
         'Swift',
@@ -154,7 +180,7 @@ function getExperiences(locale: string): Experience[] {
       company: `Ferpection`,
       description: needFrench
         ? [
-            ` Dévelopement de la plateforme de recherche en test utilisateur ansi que les outils interne avec les technos: ES6+, ReactJS, VictoryJS`,
+            `Développement de la plateforme de tests et de recherche utilisateur, et des outils internes, avec React et VictoryJS.`,
           ]
         : [
             `Built the frontend of the user research platform and some of the internal tools used at Ferpection.`,
@@ -175,16 +201,12 @@ function getExperiences(locale: string): Experience[] {
       company: `Econocom`,
       description: needFrench
         ? [
-            `Dev : Référent mobilité et technologies Javascript du centre de service Econocom,
-            j'interviens sur les phases de conception, de chiffrage, d'architecture et de
-            développement des projets iOS et des projets front/back/full Javascript.`,
-            `DevOps: Mise en place des plateformes d'intégration / déploiement continue.
-            Automatisation des tâches. Accompagnement des développeurs sur les technologies Git,
-            Docker, GitLab CI, etc...`,
+            `Référent mobile et JavaScript du centre de service. J'intervenais sur la conception, le chiffrage, l'architecture et le développement des projets iOS et JavaScript (front, back et fullstack).`,
+            `Côté DevOps, j'ai mis en place l'intégration et le déploiement continus, et accompagné les développeurs sur Git, Docker et GitLab CI.`,
           ]
         : [
-            `Dev : Mobility and Javascript technologies referent at the Econocom service center, I work on the design, costing, architecture and development phases of iOS projects and front/back/full Javascript projects.`,
-            `DevOps: Implementation of continuous integration / deployment platforms. Automation of tasks. Support for developers on Git, Docker, GitLab CI technologies, etc...`,
+            `Go-to person for mobile and JavaScript at the service center. I worked on the design, costing, architecture and development of iOS and JavaScript projects (front, back and fullstack).`,
+            `On the DevOps side, I set up continuous integration and deployment, and helped developers with Git, Docker and GitLab CI.`,
           ],
       skills: ['Angular', 'Swift', 'Objective-C', architectureSkillLabel, 'JavaScript'],
       start: '2015-11',
@@ -195,13 +217,10 @@ function getExperiences(locale: string): Experience[] {
       company: `Winciel`,
       description: needFrench
         ? [
-            `Développement de modules Php, C, M.Access, Vb, autour de la solution principale
-            vendu par l'entreprise. Développement d'applications spécifiques pour certains
-            clients. Co-développement sur un projet concernant le création d'un système embarqué
-            pour les chaudières d'immeuble.`,
+            `Modules en PHP, C, VB et Access autour du logiciel de l'entreprise, applications pour certains clients, et un système embarqué pour des chaudières d'immeuble.`,
           ]
         : [
-            `Development of Php, C, M.Access, Vb modules, around the main solution sold by the company. Development of specific applications for certain customers. Co-development on a project concerning the creation of an embedded system for building boilers.`,
+            `PHP, C, VB and Access modules for the company's main software, applications for specific customers, and an embedded system for boilers in apartment buildings.`,
           ],
       skills: ['PHP', 'JavaScript', 'Java', 'C11', 'Python'],
       start: '2013-08',
@@ -212,15 +231,10 @@ function getExperiences(locale: string): Experience[] {
       company: `Crédit Agricole`,
       description: needFrench
         ? [
-            `Déploiement et amélioration du site dédiée aux sociétaires. Création du site
-            https://societaire-reunion.fr`,
-            `Création d'une bibliothèque de bannière publicitaire, de site web en collaboration
-            avec le service marketing, d'affiche publicitaire destinées a l'impression.
-            Modification et participation à la vie du site https://ca-reunion.fr`,
+            `Création du site des sociétaires (societaire-reunion.fr) et participation à la vie de ca-reunion.fr. Avec le service marketing, j'ai aussi fait des bannières web et des affiches.`,
           ]
         : [
-            `Deployment and improvement of the site dedicated to members. Creation of the website https://societaire-reunion.fr`,
-            `Creation of a library of advertising banners, websites in collaboration with the marketing department, advertising posters intended for printing. Modification and participation in the life of the site https://ca-reunion.fr`,
+            `Built the members' website (societaire-reunion.fr) and worked on ca-reunion.fr. I also made web banners and printed posters with the marketing team.`,
           ],
       skills: ['PHP', 'JavaScript', 'WordPress', 'Photoshop', 'InDesign'],
       start: '2012-02',
@@ -234,21 +248,9 @@ function getFeedbacks(locale: string): Feedback[] {
 
   return [
     {
-      text: needFrench
-        ? [
-            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
-            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
-            `Nathanaël sait s'adapter au client!"`,
-          ]
-        : [
-            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
-            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
-            `Nathanaël knows how to adapt to the customer!"`,
-          ],
-      author: `Maëva`,
-      role: `CEO Travel & Food`,
-    },
-    {
+      highlight: needFrench
+        ? `Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité.`
+        : `Nathanaël is a developer like no other: passionate, precise, and very mature.`,
       text: needFrench
         ? [
             `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
@@ -264,62 +266,9 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Software Engineer`,
     },
     {
-      text: needFrench
-        ? [
-            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
-          ]
-        : [
-            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
-          ],
-      author: `Sasha`,
-      role: `Frontend Developer`,
-    },
-    {
-      text: needFrench
-        ? [
-            `"Nathanaël est une personne passionnée par son métier, pédagogue et très
-            sympathique. J'ai travaillé avec lui sur plusieurs projets. Il témoigne d'une
-            grande curiosité, même en design.`,
-            `Son calme, ses connaissances approfondies et sa bonne humeur en font un collègue
-            apprécié.`,
-            `Une collaboration designer-développeur comme on en souhaite !"`,
-          ]
-        : [
-            `"Nathanaël is a person passionate about his job, a teacher and very friendly. I worked with him on several projects. He shows great curiosity, even in design.`,
-            `His calm, in-depth knowledge and good humor make him a valued colleague.`,
-            `A designer-developer collaboration as we wish!"`,
-          ],
-      author: `Sayuli`,
-      role: `UX Designer`,
-    },
-    {
-      text: needFrench
-        ? [
-            `"Nathanaël est un développeur passionné avec un très haut niveau d'exigence et des
-            capacités hors norme. J'ai été ravi de travailler avec lui."`,
-          ]
-        : [
-            `"Nathanaël is a passionate developer with very high standards and exceptional abilities. I was delighted to work with him."`,
-          ],
-      author: `Antonio`,
-      role: `Senior Developer`,
-    },
-    {
-      text: needFrench
-        ? [
-            `"Un honneur d’avoir pu travailler avec lui. Une personne avec qui j’ai énormément appris.`,
-            `Que cela soit sur le plan technique ou organisationnel, Nathanael m’a fait évoluer.`,
-            `Une personne très professionnelle qui va au bout de ses missions et que j’ai eu plaisir à rencontrer et qui enrichit une équipe. Toujours de bons conseils pour aller de l’avant sur un projet."`,
-          ]
-        : [
-            `"An honor to have been able to work with him. A person with whom I learned a lot.`,
-            `Whether on a technical or organizational level, Nathanaël made me evolve.`,
-            `A very professional person who goes to the end of his missions and whom I had the pleasure of meeting and who enriches a team. Always good advice to move forward on a project."`,
-          ],
-      author: `Paul`,
-      role: `Backend Developer`,
-    },
-    {
+      highlight: needFrench
+        ? `Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`
+        : `Working with Nathanaël is an immense pleasure: curious, passionate, guarantor of good practices, he pushes an entire team to its best.`,
       text: needFrench
         ? [
             `"Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`,
@@ -335,6 +284,9 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Lead Developer`,
     },
     {
+      highlight: needFrench
+        ? `Je recommande complètement Nathanael, il est pour moi, un véritable atout au sein d’une équipe.`
+        : `I wholeheartedly recommend Nathanaël; he is, in my opinion, a true asset to any team.`,
       text: needFrench
         ? [
             `"Nathanael, au delà de ses compétences techniques, a la capacité à comprendre les enjeux business du produit et à les intégrer dans sa réflexion pour développer en prenant en compte l’ensemble des besoins clients/ utilisateurs mais aussi les enjeux liés à l’entreprise. Il sait prendre du recul sur son travail et notamment le faire challenger par les utilisateurs afin de l’améliorer en continu.`,
@@ -354,6 +306,56 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Head of Operation`,
     },
     {
+      highlight: needFrench
+        ? `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`
+        : `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+      text: needFrench
+        ? [
+            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
+            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
+            `Nathanaël sait s'adapter au client!"`,
+          ]
+        : [
+            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
+            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+            `Nathanaël knows how to adapt to the customer!"`,
+          ],
+      author: `Maëva`,
+      role: `CEO Travel & Food`,
+    },
+    {
+      highlight: needFrench
+        ? `Nathanaël est un développeur passionné avec un très haut niveau d'exigence et des capacités hors norme.`
+        : `Nathanaël is a passionate developer with very high standards and exceptional abilities.`,
+      text: needFrench
+        ? [
+            `"Nathanaël est un développeur passionné avec un très haut niveau d'exigence et des
+            capacités hors norme. J'ai été ravi de travailler avec lui."`,
+          ]
+        : [
+            `"Nathanaël is a passionate developer with very high standards and exceptional abilities. I was delighted to work with him."`,
+          ],
+      author: `Antonio`,
+      role: `Senior Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?`
+        : `Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+      text: needFrench
+        ? [
+            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
+          ]
+        : [
+            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+          ],
+      author: `Sasha`,
+      role: `Frontend Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`
+        : `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
       text: needFrench
         ? [
             `"Nathanaël est un excellent collègue. Il réfléchit avant de se lancer dans le code, il contribue à la conception des idées et apporte des solutions techniques.`,
@@ -369,6 +371,27 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Senior Product Designer`,
     },
     {
+      highlight: needFrench
+        ? `Que cela soit sur le plan technique ou organisationnel, Nathanael m’a fait évoluer.`
+        : `Whether on a technical or organizational level, Nathanaël made me evolve.`,
+      text: needFrench
+        ? [
+            `"Un honneur d’avoir pu travailler avec lui. Une personne avec qui j’ai énormément appris.`,
+            `Que cela soit sur le plan technique ou organisationnel, Nathanael m’a fait évoluer.`,
+            `Une personne très professionnelle qui va au bout de ses missions et que j’ai eu plaisir à rencontrer et qui enrichit une équipe. Toujours de bons conseils pour aller de l’avant sur un projet."`,
+          ]
+        : [
+            `"An honor to have been able to work with him. A person with whom I learned a lot.`,
+            `Whether on a technical or organizational level, Nathanaël made me evolve.`,
+            `A very professional person who goes to the end of his missions and whom I had the pleasure of meeting and who enriches a team. Always good advice to move forward on a project."`,
+          ],
+      author: `Paul`,
+      role: `Backend Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `C'est une personne à l'écoute, qui prend le temps de comprendre vos besoins afin de produire les systèmes/fonctionnalités qui y répondent au mieux.`
+        : `He is a great listener who takes the time to understand your needs in order to deliver systems and features that best meet them.`,
       text: needFrench
         ? [
             `"J'ai eu le plaisir de travailler avec Nathanaël durant quelques mois au sein de l'entreprise Ferpection.`,
@@ -382,6 +405,27 @@ function getFeedbacks(locale: string): Feedback[] {
           ],
       author: `Clara`,
       role: `UX Research Consultant`,
+    },
+    {
+      highlight: needFrench
+        ? `Une collaboration designer-développeur comme on en souhaite !`
+        : `A designer-developer collaboration as we wish!`,
+      text: needFrench
+        ? [
+            `"Nathanaël est une personne passionnée par son métier, pédagogue et très
+            sympathique. J'ai travaillé avec lui sur plusieurs projets. Il témoigne d'une
+            grande curiosité, même en design.`,
+            `Son calme, ses connaissances approfondies et sa bonne humeur en font un collègue
+            apprécié.`,
+            `Une collaboration designer-développeur comme on en souhaite !"`,
+          ]
+        : [
+            `"Nathanaël is a person passionate about his job, a teacher and very friendly. I worked with him on several projects. He shows great curiosity, even in design.`,
+            `His calm, in-depth knowledge and good humor make him a valued colleague.`,
+            `A designer-developer collaboration as we wish!"`,
+          ],
+      author: `Sayuli`,
+      role: `UX Designer`,
     },
   ]
 }

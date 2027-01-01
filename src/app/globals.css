@@ -1,33 +1,67 @@
 :root {
-  --color: #222;
-  --background-color: white;
-  --accent-background-color: rgb(230, 230, 230);
-  --accent-color: #444;
+  --color: #0a0a0a;
+  --background-color: #fff;
+  --muted: #5f5f5f;
+  --line: #dcdcdc;
+  --band-color: #fff;
+  --band-background: #0a0a0a;
+  --band-muted: #b9b9b9;
+  --band-line: #454545;
+
+  --text-xl: clamp(2.5rem, 6vw, 5.25rem);
+  --text-lg: clamp(2.1rem, 4.2vw, 3.6rem);
+  --font-display: var(--font-playfair), serif;
+  --header-height: 4.5rem;
+  --gutter: max(clamp(1.25rem, 5vw, 4rem), calc((100% - 75rem) / 2));
+
+  color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color: white;
-    --background-color: black;
-    --accent-background-color: #222;
-    --accent-color: rgb(230, 230, 230);
+    --color: #f2f2f2;
+    --background-color: #0a0a0a;
+    --muted: #b0b0b0;
+    --line: #3a3a3a;
+    --band-background: #1b1b1b;
   }
 }
 
-html,
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
 body {
-  padding: 0;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen, Ubuntu, Cantarell,
-    Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
-
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizelegibility !important;
-  letter-spacing: 0.2px;
-  color-scheme: light dark;
-
   color: var(--color);
   background: var(--background-color);
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+p,
+li {
+  text-wrap: pretty;
 }
 
 a {
@@ -35,20 +69,61 @@ a {
   text-decoration: none;
 }
 
-a.button {
+:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+.button {
   display: inline-block;
-  padding: 10px 20px;
-  margin: 5px;
+  padding: 0.75rem 1.4rem;
   color: var(--background-color);
   background: var(--color);
-  border-radius: 3px;
+  border: 2px solid var(--color);
+  border-radius: 999px;
+  font-weight: 600;
+  line-height: 1.4;
+  transition:
+    color 0.2s,
+    background-color 0.2s;
 }
 
-a.button.inverse {
+.button:hover,
+.button.outline {
   color: var(--color);
-  background: var(--background-color);
+  background: transparent;
 }
 
-* {
-  box-sizing: border-box;
+.button.outline:hover {
+  color: var(--background-color);
+  background: var(--color);
+}
+
+.button.inverse {
+  color: #0a0a0a;
+  background: #fff;
+  border-color: #fff;
+}
+
+.button.inverse:hover,
+.button.inverse.outline {
+  color: #fff;
+  background: transparent;
+}
+
+.button.inverse.outline:hover {
+  color: #0a0a0a;
+  background: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
 }

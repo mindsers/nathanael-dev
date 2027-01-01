@@ -23,24 +23,29 @@ export default function ExperienceList({ namespace, experiences }: Props) {
   const locale = useLocale()
 
   if (experiences.length < 1) {
-    return <p className={styles.call2ActionText}>{t('experience.fallback')}</p>
+    return <p>{t('experience.fallback')}</p>
   }
 
-  return experiences.map(({ end = currentMonth(), ...exp }, index) => (
-    <div className={styles.sectionCard} key={index}>
-      <h3>
-        {exp.title} · {exp.company}
-      </h3>
-      <p className={styles.meta}>
-        {formatMonth(exp.start, locale)} - {formatMonth(end, locale)} ·{' '}
-        {t('experience.duration', getDuration(exp.start, end))}
-      </p>
-      {exp.description.map((paragraph, pIndex) => (
-        <p key={pIndex}>{paragraph}</p>
+  return (
+    <ol className={styles.experiences}>
+      {experiences.map(({ end = currentMonth(), ...exp }, index) => (
+        <li className={styles.experience} key={index}>
+          <div className={styles.period}>
+            {formatMonth(exp.start, locale)} – {formatMonth(end, locale)}{' '}
+            <span>{t('experience.duration', getDuration(exp.start, end))}</span>
+          </div>
+          <div>
+            <h3>{exp.title}</h3>
+            <p className={styles.company}>{exp.company}</p>
+            {exp.description.map((paragraph, pIndex) => (
+              <p key={pIndex}>{paragraph}</p>
+            ))}
+            <p className={styles.skills}>
+              {t('experience.skills')} {exp.skills.join(', ')}
+            </p>
+          </div>
+        </li>
       ))}
-      <p>
-        <span className={styles.skillLabel}>{t('experience.skills')}</span> {exp.skills.join(' · ')}
-      </p>
-    </div>
-  ))
+    </ol>
+  )
 }

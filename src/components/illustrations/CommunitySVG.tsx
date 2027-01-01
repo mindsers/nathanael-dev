@@ -21,8 +21,8 @@ export function CommunitySVG() {
           cy="426.804"
           rx="392.448"
           ry="388.913"
-          fill="#222"
-          stroke="#222"
+          fill="#4a4a4a"
+          stroke="#4a4a4a"
           strokeWidth={1.5}
         />
       </g>
@@ -32,17 +32,21 @@ export function CommunitySVG() {
           cy="440.49"
           rx="308.586"
           ry="315.112"
-          fill="#444"
-          stroke="#444"
+          fill="#6b6b6b"
+          stroke="#6b6b6b"
           strokeWidth={1.5}
         />
       </g>
       <g>
-
         <text
           x="315px"
           y="645px"
-          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: 'white' }}
+          style={{
+            fontFamily: 'var(--font-playfair), serif',
+            fontWeight: 600,
+            fontSize: 36,
+            fill: 'white',
+          }}
         >
           {t('blog')}
         </text>
@@ -62,7 +66,12 @@ export function CommunitySVG() {
         <text
           x="215px"
           y="390px"
-          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: '#222' }}
+          style={{
+            fontFamily: 'var(--font-playfair), serif',
+            fontWeight: 600,
+            fontSize: 36,
+            fill: '#222',
+          }}
         >
           {t('mailingList1')}
         </text>
@@ -70,7 +79,12 @@ export function CommunitySVG() {
         <text
           x="210px"
           y="430px"
-          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: '#222' }}
+          style={{
+            fontFamily: 'var(--font-playfair), serif',
+            fontWeight: 600,
+            fontSize: 36,
+            fill: '#222',
+          }}
         >
           {t('mailingList2')}
         </text>
@@ -79,14 +93,24 @@ export function CommunitySVG() {
         <text
           x="470px"
           y="900px"
-          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: 'white' }}
+          style={{
+            fontFamily: 'var(--font-playfair), serif',
+            fontWeight: 600,
+            fontSize: 36,
+            fill: 'white',
+          }}
         >
           {t('socialMedia1')}
         </text>
         <text
           x="495px"
           y="940px"
-          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: 'white' }}
+          style={{
+            fontFamily: 'var(--font-playfair), serif',
+            fontWeight: 600,
+            fontSize: 36,
+            fill: 'white',
+          }}
         >
           {t('socialMedia2')}
         </text>

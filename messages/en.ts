@@ -1,49 +1,98 @@
 const en = {
   Home: {
-    title: `Senior lead developer, blogger, influencer & entrepreneur`,
+    title: `I've been coding since 2005 and I still love it.`,
+    intro: `I'm Nathanaël. I run MindsersIT, a development studio in Lyon, France, and I still write code myself. If you have an app to build or a team to train, let's talk.`,
+    book: `Book a free call`,
+    seePortfolio: `See my portfolio`,
     meta: {
       title: `Nathanaël Cherrier – Coder, Blogger, Influencer`,
-      desc: 'Nathanaël is a software engineer, passionate about code, business and coffee.',
+      desc: `Developer, trainer, mentor and influencer in Lyon, France. I've been coding since 2005 and I run the MindsersIT studio.`,
     },
-    communitySection: {
-      title: `A community of +15k geeks`,
+    quote: {
+      text: `“Why choose a developer who stupidly uses technology when you can choose one who fully understands it?”`,
+      author: `Sasha, Frontend Developer`,
+    },
+    services: {
+      title: `What I can do for you`,
+      developer: {
+        name: `Developer`,
+        text: `Your web or mobile app, in JavaScript, Swift or Kotlin. From scratch or with your team.`,
+        price: `€700 per day`,
+      },
+      trainer: {
+        name: `Trainer`,
+        text: `Courses in JavaScript, React, mobile and DevOps, for a school or for your developers.`,
+        price: `from €70 per hour`,
+      },
+      mentor: {
+        name: `Mentor`,
+        text: `Starting out, changing careers or launching a company? Ask a senior developer your questions.`,
+        price: `€100 per session`,
+      },
+      influencer: {
+        name: `Influencer`,
+        text: `Your brand in front of 15,000+ geeks who love code, nice setups and coffee.`,
+        price: `on request`,
+      },
+    },
+    about: {
+      title: `How I got here`,
       text: `<p>
-          I share my passion for code and tech via different media (digital and paper magazine, social networks, email, etc.).
+          My story with code started in 2005. Since then I've moved between backend and frontend, web and mobile, desktop software and embedded systems (yes, even boilers in apartment buildings).
         </p>
         <p>
-          All in all, more than fifteen thousand people follow my adventures as a tech entrepreneur and developer.
+          I've worked for a bank, a software company, a consulting firm and a few startups. I specialised in <strong>Swift and JavaScript</strong>, and along the way I became a lead developer, then a CTO.
+        </p>
+        <p>
+          Today I'm a <strong>freelance lead developer</strong> and I run my own studio, with more than 12 years of professional experience in web and mobile development.
+        </p>
+        <p>
+          I also write about it all on my blog, in a digital and paper magazine, by email and on social media. More than 15,000 people follow my adventures as a developer and entrepreneur (and my coffees).
         </p>`,
-      linkText: `Use my influence for your marketing`,
     },
-    coachingSection: {
-      title: `Need to talk to a pro?`,
-      text: `Starting from zero in development or even changing your career path can be scary. Need JavaScript mentor or ask a professional questions? I would be happy to help you.`,
-      linkText: `Schedule a one-time mentoring session`,
+    contact: {
+      title: `Got a project in mind?`,
+      text: `Pick a time and let's talk about it. It's free, and you'll be talking to me.`,
     },
-    experienceSection: {
-      title: `More than 12 years in the mobile and web industry`,
-      text: `<p>
-          My story with code started in 2005. Since then, I have navigated between back and front, web and mobile, desktop and embedded according to my personal and professional projects.
-        </p>
-        <p>
-          I chose to specialize in Swift and JavaScript languages during my professional career.
-        </p>
-        <p>
-          I am now a <strong>Senior lead freelance developer</strong> with over 12 years of professional experience with JavaScript and Swift.
-        </p>`,
-      linkText: `Learn about my coding skills`,
+  },
+  Portfolio: {
+    title: `Portfolio`,
+    technologies: `Technologies:`,
+    saas: {
+      title: `SaaS products`,
+      text: `A SaaS is software you use in your browser, usually with a subscription. The hard part starts after launch: there are accounts and data to protect, and it has to work every single morning.`,
+      unitae: `Congregations of Jehovah's Witnesses use it to run their territories, meetings and reports. The code is open: host it yourself or take a subscription.`,
+      tokens: `Do your students or a contractor need Claude Code, Codex or Gemini CLI? Give them a capped budget without handing over your API key.`,
+      cellier: `Scan your groceries as you put them away, and the app warns you before the yogurt goes off. It keeps track of emergency supplies too.`,
+      ferpection: `Companies used it to test websites and apps with real people. I was lead software engineer there from 2018 to 2023. Ferpection has since been sold to UNGUESS.`,
     },
-    menu: {
-      mentor: `Mentor`,
-      developer: `Developer`,
-      writter: `Writer`,
-      influencer: `Influencer`,
-      entrepreneur: `Entrepreneur`,
-      blogger: `Blogger`,
-      trainer: `Trainer`,
+    sites: {
+      title: `Websites`,
+      text: `People mostly come here to read. A site should open fast, show up on Google, and be easy to update without calling a developer.`,
+      travelAndFood: `Recipes, trips and books by a food stylist and photographer. The site is in French and English.`,
+      blog: `Where I write about code, business and freelance life, in French. And about coffee, obviously.`,
+      mindsersit: `My development studio's website, with our services and products.`,
+      kortek: `My holding company's website. It says who we are and what we invest in.`,
+      codes: `The page behind the link in my profiles. Almost all my projects are on it.`,
+    },
+    cli: {
+      title: `CLI tools`,
+      text: `Programs with no windows or buttons, started by typing a command in a terminal. Mostly of interest to developers.`,
+      ohmyharness: `Run an AI agent on your code without giving it your whole machine. It works in a container, on its own branch, and you review before keeping anything.`,
+      configfile: `Your config files live in a Git repository, and configfile puts them back in place on every new machine (macOS or Linux).`,
+    },
+    games: {
+      title: `Video games`,
+      text: `A game is code, but it's also drawing, sound and a lot of trial and error. These two are still in development.`,
+      daysWeKept: `You wander around Paris, take photos, keep a metro ticket and stick it all in your travel journal. There is nothing to win.`,
+      quietEmpire: `A property game on the real map. You buy plots, improve them, and you have to go out for a walk to play.`,
     },
   },
   Header: {
+    book: `Book a call`,
+    bookMentor: `Book a session`,
+    bookShort: `Book`,
+    language: `Language`,
     menu: {
       mentor: `Mentor`,
       developer: `Developer`,
@@ -55,13 +104,14 @@ const en = {
     },
   },
   Footer: {
+    menu: `Footer`,
     copyright: `{year} Nathanaël Cherrier. All rights reserved.`,
     cookies: `Cookie settings`,
     legal: `Legal notice and privacy`,
   },
   Consent: {
     title: `Cookie settings`,
-    text: `I would like to use Google Analytics cookies to measure how this site is used. They are only set if you accept, and you can change your mind at any time from the bottom of the page.`,
+    text: `Do you accept Google Analytics cookies, used to measure visits? You can change your mind at the bottom of the page.`,
     accept: `Accept`,
     deny: `Decline`,
   },
@@ -124,49 +174,60 @@ const en = {
     },
   },
   DeveloperPage: {
-    title: `I build inspiring web and mobile applications from your thoughts and ideas`,
+    title: `I build web and mobile apps, from the first idea to launch`,
     meta: {
       title: `Nathanaël Cherrier – Senior Lead Developer, Freelance Coder, JavaScript enthusiast`,
-      desc: `Nathanaël is a software engineer, passionate about code who can help you build whatever you want using web and mobile technology. Ask for a quote!`,
+      desc: `Web and mobile apps, at a fixed price or with your team. My past jobs, my projects, my rates and what clients say.`,
     },
     callToAction1: `Work with me!`,
     mobileSection: {
       insight: `
-        <p>+10 iOS apps developed for leading tech companies</p>
-        <p>Master iOS and Android native app development</p>
+        <h2>+10 iOS apps developed for leading companies</h2>
+        <p>Native iOS and Android app development</p>
       `,
       text: `
         <p>
-          I'm primarily an iOS application developer. I first learned Objective-C and then
-          switched to Swift when Apple released it.
+          I've been developing iOS apps since the Objective-C days, and I switched to Swift when Apple released it. Today I build native iOS apps in Swift and native Android apps in Kotlin.
         </p>
         <p>
-          Let's make things clear: I know JavaScript but when it comes to mobile application, I
-          believe in the superiority of native languages like Swift and Kotlin. That's why I
-          recommend my client to go for native technologies rather than hybrid languages.
+          I really love Swift. It takes the best of Python, C++ and JavaScript, with all the Objective-C legacy. I like it so much that I decided to learn it for the backend too.
         </p>
         <p>
-          I really love this language (Swift) which was build on the best of python, C/C++ and
-          JavaScript with all the Objective-C legacy. It is so great that I decided to learn it
-          as a backend language too.
+          Depending on your project and its constraints, I can also use React Native. But let's be clear: for an app that needs performance, or that relies a lot on the phone's own components, I'll almost always recommend going native.
         </p>
       `,
     },
     webSection: {
       insight: `
-        <p>More than 12 years of experience</p>
-        <p>Mastering JavaScript in backend and frontend app</p>
+        <h2>More than 12 years of experience</h2>
+        <p>JavaScript development, backend and frontend</p>
       `,
       text: `
         <p>
-          <strong>I have been designing, coding and maintaining applications using JavaScript since 2015</strong> and the ES6
-          tsunami in the JavaScript world. I'm used to work on small apps using VanillaJS
-          and larger cloud native applications that need to scale up.
+          <strong>I have been designing, coding and maintaining JavaScript applications since 2015</strong>, the year the ES6 tsunami hit the web. I work on small sites in VanillaJS as well as large cloud native applications in React or Angular that need to scale.
         </p>
         <p>
-          I believe that JavaScript is the language that can suit most of the issues my client
-          are facing. That's why I learnt and tried to master it either on the frontend and
-          the backend side of things.
+          To me, JavaScript is the most versatile language: it covers most of what my clients need. That's why I learned to master it on both the frontend and the backend.
+        </p>
+        <p>
+          And since an application has to run somewhere, I also take care of Docker, Kubernetes and continuous deployment.
+        </p>
+      `,
+    },
+    aiSection: {
+      insight: `
+        <h2>AI: I build agents, and I work with them</h2>
+        <p>Custom AI agents and AI-assisted development</p>
+      `,
+      text: `
+        <p>
+          To me, an AI agent is a second frontend: same backend, different needs. Pagination, for example, helps the user and often gets in the agent's way. So I design the API for both.
+        </p>
+        <p>
+          To get accurate answers, I hand everything I can to <strong>deterministic tools</strong> rather than to the model. I've also worked with RAG, MCP, evaluations and fine-tuning. I mostly use Claude Opus and Sonnet, with AWS Bedrock AgentCore.
+        </p>
+        <p>
+          AI also helps me code and prepare my decisions as a CTO, but I review everything and I'm the one who decides. I created <omh>oh my harness</omh> to run agents without giving them my whole machine, and <tom>Tokens On Me</tom> to share access to AI with a capped budget.
         </p>
       `,
     },
@@ -174,30 +235,27 @@ const en = {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>
       insight: `
-        <p>A development studio for your fixed-price projects</p>
+        <h2>A development studio for your fixed-price projects</h2>
         <p>A freelancer available for time-and-materials assignments</p>
       `,
       text: `
         <p>
-          Thanks to my experience as CTO, VP of Engineering, Tech Lead, and Lead Developer,
-          I can adapt to your needs, whether they are strategic or production-related.
+          I've been a CTO, VP of Engineering, tech lead and lead developer. So I can help you with technical strategy, or just sit down and code.
         </p>
         <p>
-          Need a consultant who can support your development teams?
-          I am available for web and mobile development projects, growth support, team structuring, etc. On a managed contract at a negotiable daily rate of €700.
+          <strong>Already have a development team?</strong> I can join it as a consultant or as a developer: web development, mobile development, growth support, team structuring… My daily rate is €700, negotiable.
         </p>
         <p>
-          Don’t have an in-house Tech team or prefer to work with an external expert team?
-          Your needs might include setting up your e-commerce site, developing a specialized plugin for your CMS, creating a website to showcase your business, or designing a complete SaaS application. My web development studio can offer you a turnkey service with a predefined budget.
+          <strong>No tech team, or you'd rather work with an external one?</strong> My web development studio takes care of everything, turnkey, with a budget agreed up front. It can be a website to present your business, an e-commerce site, a custom plugin for your CMS or a complete SaaS application.
         </p>
       `,
       callToAction: "Request a free quote",
       fallbackAction: "Book a free call"
     },
     experience: {
-      title: `Previous Experiences`,
+      title: `Where I've worked`,
       callToAction: {
-        text: `Need a website or an application? I can help you build your next project.`,
+        text: `Got a website or an app to build? Tell me about it.`,
         button: `Book a free call!`,
         fallback: `See more on LinkedIn`,
       },
@@ -206,24 +264,27 @@ const en = {
       fallback: `⚠️ Unable to show the experience list currently. Retry later. ⚠️`,
     },
     feedbacks: {
+      full: `Read more`,
+      close: `Close`,
+      more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to show the feedback list currently. Retry later. ⚠️`,
       title: `Some feedback`,
       callToAction: {
-        text: `Become one of those happy clients and partners. Let's work together!`,
-        button: `Schedule a call`
+        text: `You've read the reviews. All that's left is to talk.`,
+        button: `Book a free call`
       }
     },
   },
   InfluencerPage: {
-    title: `An influencer with a strong and engaged community, passionate about tech and coffee`,
+    title: `I talk about code and coffee with more than 15,000 geeks`,
     meta: {
       title: `Nathanaël Cherrier – Tech influencer sharing about coding and coffee`,
-      desc: `Nathanaël is a tech influencer with a highly engaged community, passionate about code and coffee. Let's promote your brand!`,
+      desc: `More than 15,000 geeks who love code and coffee. The brands I've worked with, and my prices.`,
     },
     callToAction: `Use my influence`,
     brands: {
       title: `Brand partners`,
-      description: `I worked with brands that are leaders in their industry either on one-shot or long-term contracts.`,
+      description: `I've worked with brands that are leaders in their field, for a single post or on long-term contracts.`,
       callToAction: `Add your logo`,
     },
     pricing: {
@@ -261,9 +322,9 @@ const en = {
     },
     instagramSection: {
       insight: `
-        <p>+15k followers
-         on Instagram</p>
-        <p>more than 3%
+        <h2>+15k followers
+         on Instagram</h2>
+        <p>More than 3%
          engagement rate</p>
       `,
       text: `
@@ -284,18 +345,18 @@ const en = {
     },
     engagementSection: {
       insight: `
-        <p>3 levels of engagement</p>
-        <p>non social media dependent</p>
+        <h2>3 levels of engagement</h2>
+        <p>A community that does not depend only on social media</p>
       `,
       text: `
         <p>
-          My community is built on an acquisition funnel that guarantees the most value to the most
-          engaged members. It is designed to work on three levels and make you able to know where
-          you should advertise depending on your needs.
+          My community has three levels. The biggest is social media, where many people discover me. Some of them then come and read the blog. The most loyal ones subscribe to the newsletter, and I keep the best for them.
         </p>
         <p>
-          Each level has its own engagement level, advertising price range and set of actions
-          that help its members to navigate to the upper level.
+          Each level has fewer people, but they pay more attention. So each one has its own engagement and its own price range.
+        </p>
+        <p>
+          That way you can choose where to advertise depending on what you need: being seen by as many people as possible, or talking to readers who have followed me for a long time. If you're not sure, let's talk.
         </p>
       `,
       callToAction: `Advertise in my community`,
@@ -309,50 +370,60 @@ const en = {
     blog: `blog readers`,
   },
   TrainerPage: {
-    title: `A trainer that is actually an active and experienced senior developer!`,
+    title: `I teach JavaScript, Swift and DevOps to your team and your students`,
     meta: {
       title: `Nathanaël Cherrier – Computer Science Trainer`,
-      desc: `Nathanaël is an experienced software engineer, passionate about sharing his knowledge to other developers or students in higher education`,
+      desc: `I teach JavaScript, React, React Native and DevOps to students and teams. My courses, where I've taught and my rates.`,
     },
     callToAction1: `Hire me as a trainer!`,
     teachingExpSection: {
       insight: `
-        <p>External trainer in 3 higher education institutions</p>
-        <p>Trained +70 students in Bachelor of Science</p>
+        <h2>External trainer in 4 higher education institutions</h2>
+        <p>Over 200 students trained, from second year to Master's level</p>
       `,
       text: `
         <p>
-          With several years of teaching experience in higher education and in companies, I believe I am the trainer you are looking for!
+          I've been teaching since 2017, both to students in higher education and to developers in a large company.
         </p>
         <p>
-          My courses are "simple" and "easy" to follow for students. I use a lot of exercises to let the student learn by doing instead of waiting for them 
-          to remember what I said previously in my lecture.
+          My courses are easy to follow, even when the topic looks scary at first. We practise a lot, with exercises at every step. You remember what you did yourself much better than whatever I said in my monologue.
+        </p>
+        <p>
+          I write my own course materials, and I prepare the exams and assessments too.
         </p>
       `,
     },
+    courses: {
+      title: `What I teach`,
+      reactNative: `React Native`,
+      react: `React`,
+      javascript: `JavaScript`,
+      docker: `Docker and CI/CD`,
+      native: `Swift and Kotlin`,
+      git: `Git and Kubernetes`,
+      onRequest: `on request`,
+    },
     topicSection: {
       insight: `
-        <p>More than 10 years of experience</p>
-        <p>Master Fullstack and mobile development</p>
+        <h2>More than 12 years of experience</h2>
+        <p>Fullstack web, mobile and DevOps</p>
       `,
       text: `
         <p>
-          I have been designing, coding and maintaining applications using JavaScript since 2015 and the ES6
-          tsunami in the JavaScript world. I know how web technologies works and I'm able to teach them to your team or your students.
+          I'm a developer first. I have been designing, coding and maintaining JavaScript applications since 2015 and the ES6 tsunami. I teach what I use in my own projects, bugs included.
         </p>
         <p>
-          Before heading to the web development world I started by creating native app using Objective-C and Swift. 
-          Since, I also learn Kotlin with Jetpack Compose and React Native. That's why I also offer mobile development courses and training.
+          On mobile, I've built apps with Objective-C, Swift, Kotlin (and Jetpack Compose) and React Native. I can train your students or your team on all of these technologies.
         </p>
         <p>
-          The last thing I can teach is DevOps technologies for all levels (from Git to Kubernetes and CI/CD pipelines).
+          I've also been a startup CTO, so I can teach DevOps at every level: Git to get started, then Docker, Kubernetes and CI/CD pipelines.
         </p>
       `,
     },
     experience: {
-      title: `Previous Experiences`,
+      title: `Where I've taught`,
       callToAction: {
-        text: `Want to hire a trainer for your school? Looking for a senior mentor for your development team? I can teach mostly anything about JavaScript, Git, mobile development and DevOps.`,
+        text: `Looking for a trainer for your school, or a senior mentor for your development team? I can teach JavaScript, Git, mobile development and DevOps.`,
         button: `Get a quote!`,
         fallback: `See more on LinkedIn`,
       },
@@ -361,21 +432,28 @@ const en = {
       fallback: `⚠️ Unable to show the experience list currently. Retry later. ⚠️`,
     },
     feedbacks: {
+      full: `Read more`,
+      close: `Close`,
+      callToAction: {
+        text: `Need someone for a course or a team? Tell me the topic and the level of the group.`,
+        button: `Ask for a quote`,
+      },
+      more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to show the feedback list currently. Retry later. ⚠️`,
       title: `Some feedback`,
     },
     TJMSection: {
       insight: `
-        <p>The best quote depending on your teaching needs</p>
+        <h2>A quote that fits your training needs</h2>
       `,
       text: `
         <p>
-          Are you a school looking for a trainer or a company that needs to train a group of employee on a specific topic?
+          Are you a school looking for a computer science trainer? Or a company that wants to train its employees on a specific topic?
         </p>
         <p>
-          I know both situation are specific and require a specific quote. Tell me your needs, I can adjust my courses and my pricing to your project.
+          It's not the same work, so it's not the same quote. Tell me what you need: I'll adapt the course and the budget to your project.
         </p>
-        <h4>Indicative Rates:</h4>
+        <h3>Indicative Rates:</h3>
         <ul>
           <li>External trainer for a higher education institution: €70/hour</li>
           <li>Professional training: starting at €700/participant</li>
@@ -385,92 +463,85 @@ const en = {
     },
   },
   MentorPage: {
-    title: `A senior developer and serial entrepreneur you can turn to for advice`,
+    title: `A senior developer you can turn to for advice`,
     meta: {
       title: `Nathanaël Cherrier – Mentor and coach for developer-entrepreneurs`,
-      desc: `Nathanaël is an experienced software engineer coaching developers on their technique, career, and business`,
+      desc: `A question about your code, your career or your company? Let's talk for 30 minutes, or over several months.`,
     },
-    callToAction1: `Book a 30-minute call`,
+    callToAction1: `Book 30 minutes (€100)`,
     teachingExpSection: {
       insight: `
-        <p>Trainer, Developer, Entrepreneur</p>
-        <p>Over 10 years of experience and 3 companies launched</p>
+        <h2>Trainer, developer, entrepreneur</h2>
+        <p>Over 12 years of experience and 3 companies launched</p>
       `,
       text: `
         <p>
-          Throughout my career, I’ve taken on many roles, though my main expertise lies in designing web and mobile applications. 
-          I started as a junior developer at a software company, then explored IT consulting and startups, 
-          staying long enough to eventually create my own. In these roles, I’ve been a developer, lead developer, senior developer, 
-          technical lead, CTO, and more.
+          My job is mostly designing web and mobile applications. I started as a junior developer at a software company. Then came IT consulting, then startups, where I stayed long enough to create my own. In those companies I've been a developer, senior, lead developer, technical lead, then CTO.
         </p>
         <p>
-          Alongside my salaried positions, I quickly ventured into various side entrepreneurial activities: freelancing, e-commerce stores, 
-          content creation, a clothing brand, influencer marketing, book publishing, independent training, an impact-driven tech startup, etc.
+          Next to my jobs, I quickly started quite a few things: freelancing, e-commerce stores, content creation, a clothing brand, influencer marketing, book publishing, independent training, an impact-driven tech startup…
         </p>
         <p>
-          Today, I’m no longer an employee. I’ve closed businesses and dropped activities to focus on a few key ventures 
-          that now sustain me.
+          Today I'm no longer an employee. I closed companies and dropped activities. I focused on a few of them, and I make a living from those.
         </p>
         <p>
-          It’s this <strong>rich and varied experience that I bring to developers</strong> seeking advice, whether to enhance their skills, 
-          navigate their careers, or explore entrepreneurial freedom.
+          <strong>That's the experience I share with developers</strong> who want to improve their skills, think about their career or get more freedom by working for themselves.
         </p>
       `,
     },
     topicSection: {
       insight: `
-        <p>The experience of a senior developer on demand</p>
-        <p>A serial entrepreneur available to discuss business and finance</p>
+        <h2>The experience of a senior developer on demand</h2>
+        <p>A serial entrepreneur to discuss business and finance with</p>
       `,
       text: `
         <p>
-          One of the most frustrating situations I’ve faced in the workplace was needing advice for a specific issue 
-          but not having a senior developer to turn to.
+          One of the most frustrating things I've known at work is needing advice on a specific problem and having no senior developer to ask.
         </p>
         <p>
-          Since becoming self-employed, this situation has occurred even more frequently! Entrepreneurs often experience isolation in their work.
+          Since I started working for myself, it happens even more! You're quickly alone when you run a business.
         </p>
         <p>
-          I aim to be that senior developer or entrepreneur you can talk to about your challenges. While I won’t always 
-          tell you exactly what to do, my goal is to use my experience to help you think differently, change perspectives, 
-          and ultimately solve your problems.
+          Getting into development, or changing careers, can be scary too. Again, it's easier when you have a professional to ask.
         </p>
         <p>
-          With me, you can discuss programming, infrastructure, software architecture, freelancing, career development, 
-          SaaS, personal finance, fundraising, coffee, and even guitars.
+          So I'm offering to be that senior developer, or that entrepreneur, you can talk to about your problem. I won't always tell you what to do. I'll use my experience to help you think, look at it differently and find your own solution.
         </p>
       `,
     },
+    topics: {
+      title: `We can talk about`,
+      list: `programming, architecture, infrastructure, freelancing, career moves, SaaS, personal finance, fundraising, coffee and even guitars.`,
+    },
     TJMSection: {
       insight: `
-        <p>One-off mentoring sessions</p>
-        <p>Ongoing support for up to 6 months</p>
+        <h2>One-off mentoring sessions</h2>
+        <p>Or ongoing support for up to 6 months</p>
       `,
       text: `
         <p>
-          Depending on your situation or the problems you're looking to solve, your mentoring needs will vary. 
-          Do you need a single session to answer a simple question, or are you looking for ongoing support over time?
+          Your mentoring needs depend on your situation. Do you have a simple question that fits in one session? Or would you rather have someone follow you for a few months?
         </p>
         <p>
-          I offer a flexible, on-demand option where you can book a 30-minute session as needed, as well as 
-          a "regular" subscription-based plan that allows us to meet consistently for follow-up discussions:
+          So there is an on-demand option, where you book 30 minutes when you need it, and monthly plans to talk regularly:
         </p>
         <ul>
           <li>On-demand mentoring (one session whenever you need it): €100 per session</li>
           <li>Regular mentoring (4 sessions per month for 1 to 6 months): from €250 per month</li>
           <li>Regular++ mentoring (14 sessions per month for 1 to 6 months): from €700 per month</li>
         </ul>
-        <p>
-          Even if you think you’ll need regular mentoring, our first session together must be an on-demand session.
-        </p>
+        <p>Even if you think you need regular mentoring, we always start with a single on-demand session. That way we'll know if we get along.</p>
       `,
       callToAction: `Book your first session`,
     },
     feedbacks: {
+      full: `Read more`,
+      close: `Close`,
+      more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to display feedback at the moment. Please try again later. ⚠️`,
       title: `What do developers think?`,
       callToAction: {
-        text: `Join the satisfied developers who’ve benefited from my mentoring.`,
+        text: `Something you've been stuck on? Bring it and we'll look at it together.`,
         button: `Book your first session`,
       },
     },

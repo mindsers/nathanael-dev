@@ -1,43 +1,41 @@
-import { useTranslations } from 'next-intl'
+'use client'
+import { useLocale, useTranslations } from 'next-intl'
+
+import { Link, usePathname } from '@/i18n/routing'
+import { BOOKING, SERVICE_PAGES } from '@/lib/booking'
 
 import styles from './header.module.css'
-import { Link } from '@/i18n/routing'
 
 export function Header() {
   const t = useTranslations('Header')
+  const locale = useLocale()
+  const pathname = usePathname()
+  const current = SERVICE_PAGES.find(page => pathname.startsWith(`/${page}`))
+
   return (
-    <div className={styles.menu}>
-      <p className={styles.logo}>
-        <Link href={'/'}>Nathanaël Cherrier</Link>
-      </p>
-      <nav>
-        <ul>
-          <li>
-            <Link href={`/developer/`}>{t('menu.developer')}</Link>
-          </li>
-          <li>
-            <Link href={`/trainer/`}>{t('menu.trainer')}</Link>
-          </li>
-          {/* <li>
-            <a>{t('menu.entrepreneur')}</a>
-          </li>
-          <li>
-            <a>{t('menu.writter')}</a>
-          </li>
-          <li>
-            <a>{t('menu.coach')}</a>
-          </li>
-          <li>
-            <a>{t('menu.blogger')}</a>
-          </li> */}
-          <li>
-            <Link href={`/influencer/`}>{t('menu.influencer')}</Link>
-          </li>
-          <li>
-            <Link href={`/mentor/`}>{t('menu.mentor')}</Link>
-          </li>
-        </ul>
+    <header className={styles.header}>
+      <Link href="/" className={styles.logo}>
+        Nathanaël Cherrier
+      </Link>
+      <nav className={styles.menu}>
+        {SERVICE_PAGES.map(page => (
+          <Link key={page} href={`/${page}/`} aria-current={page === current ? 'page' : undefined}>
+            {t(`menu.${page}`)}
+          </Link>
+        ))}
       </nav>
-    </div>
+      <div className={styles.languages} role="group" aria-label={t('language')}>
+        <Link href={pathname} locale="fr" lang="fr" aria-current={locale === 'fr' || undefined}>
+          FR
+        </Link>
+        <Link href={pathname} locale="en" lang="en" aria-current={locale === 'en' || undefined}>
+          EN
+        </Link>
+      </div>
+      <Link href={BOOKING[current ?? 'developer']} className={`button ${styles.book}`}>
+        <span className={styles.long}>{t(current === 'mentor' ? 'bookMentor' : 'book')}</span>
+        <span className={styles.short}>{t('bookShort')}</span>
+      </Link>
+    </header>
   )
 }
