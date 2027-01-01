@@ -16,33 +16,38 @@ const fr = {
       title: `Ce que je peux faire pour vous`,
       developer: {
         name: `Développeur`,
-        text: `Votre app web ou mobile, en partant de zéro ou avec votre équipe.`,
+        text: `Votre application web ou mobile, en JavaScript, Swift ou Kotlin. En partant de zéro ou avec votre équipe.`,
         price: `700 € par jour`,
       },
       trainer: {
         name: `Formateur`,
-        text: `Du JavaScript au DevOps, dans une école ou chez vous.`,
+        text: `Des formations en JavaScript, React, mobile et DevOps, pour une école ou pour vos développeurs.`,
         price: `dès 70 € HT par heure`,
       },
       mentor: {
         name: `Mentor`,
-        text: `Pour les devs qui ont une question et personne à qui la poser.`,
+        text: `Vous débutez, vous vous reconvertissez ou vous lancez votre boîte ? Posez vos questions à un développeur sénior.`,
         price: `100 € la séance`,
       },
       influencer: {
         name: `Influenceur`,
-        text: `Votre marque devant plus de 15 000 geeks qui aiment le café.`,
+        text: `Votre marque devant plus de 15 000 geeks qui aiment le code, les beaux setups et le café.`,
         price: `sur devis`,
       },
     },
     about: {
       title: `Comment j'en suis arrivé là`,
       text: `<p>
-          Je suis passé par une banque, un éditeur de logiciels, une ESN et des startups. J'ai fait des sites, des apps iOS
-          et même un système embarqué pour des chaudières d'immeuble. En chemin, je suis devenu lead, puis CTO.
+          Mon histoire avec le code a commencé en 2005. Depuis, j'ai navigué entre le back et le front, le web et le mobile, le logiciel de bureau et l'embarqué (oui, même des chaudières d'immeuble).
         </p>
         <p>
-          Aujourd'hui, je dirige mon propre studio. Je code toujours, je donne des cours, et je bois beaucoup de café.
+          Je suis passé par une banque, un éditeur de logiciels, une ESN et des startups. Je me suis spécialisé en <strong>Swift et JavaScript</strong>, et en chemin je suis devenu lead développeur, puis CTO.
+        </p>
+        <p>
+          Aujourd'hui, je suis <strong>lead développeur freelance</strong> et je dirige mon propre studio, avec plus de 12 ans d'expérience professionnelle en développement web et mobile.
+        </p>
+        <p>
+          Je raconte aussi tout ça sur mon blog, dans un magazine numérique et papier, par mail et sur les réseaux sociaux. Plus de 15 000 personnes suivent mes aventures de développeur et d'entrepreneur (et mes cafés).
         </p>`,
     },
     contact: {
@@ -178,32 +183,35 @@ const fr = {
     callToAction1: "Réserver un appel gratuit",
     mobileSection: {
       insight: `
-        <h2>+10 applications iOS développées pour des entreprises connues</h2>
-        <p>iOS et Android</p>
+        <h2>+10 applications iOS développées pour des entreprises leaders de leur industrie</h2>
+        <p>Développement d'applications iOS et Android natives</p>
       `,
       text: `
         <p>
-          Je fais des applications iOS depuis l'époque de l'Objective-C. Aujourd'hui, j'écris en Swift pour iOS et en Kotlin pour Android.
+          Je développe des applications iOS depuis l'époque de l'Objective-C, et je suis passé à Swift quand Apple l'a sorti. Aujourd'hui, je conçois des applications iOS natives en Swift et des applications Android natives en Kotlin.
         </p>
         <p>
-          Si votre projet s'y prête, je peux aussi partir sur React Native.
+          J'aime vraiment beaucoup Swift. On y retrouve le meilleur de Python, du C++ et de JavaScript, avec tout l'héritage de l'Objective-C. Je l'aime tellement que j'ai décidé de l'apprendre aussi pour le backend.
         </p>
         <p>
-          Mais pour une application qui doit être très rapide, ou qui se sert beaucoup du téléphone lui-même, je vous conseillerai presque toujours le natif.
+          Selon les besoins et les contraintes de votre projet, je peux aussi utiliser React Native. Mais soyons clairs : pour une application qui a besoin de performance, ou qui se sert beaucoup des composants du téléphone, je vous conseillerai presque toujours le natif.
         </p>
       `,
     },
     webSection: {
       insight: `
         <h2>Plus de 12 ans d'expérience</h2>
-        <p>JavaScript, côté serveur et côté navigateur</p>
+        <p>Développement JavaScript, backend et frontend</p>
       `,
       text: `
         <p>
-          Je <strong>travaille avec JavaScript depuis 2015</strong>, l'année où ES6 a tout changé. J'ai fait des petits sites sans aucun framework et de grosses applications React ou Angular avec beaucoup de trafic.
+          Je <strong>conçois, développe et maintiens des applications JavaScript depuis 2015</strong>, l'année où le tsunami ES6 est arrivé sur le web. Je travaille autant sur des petits sites en VanillaJS que sur d'énormes applications React ou Angular qui doivent tenir un trafic important.
         </p>
         <p>
-          C'est le langage qui répond à la plupart des besoins de mes clients. Je l'utilise donc autant au front qu'au back.
+          Pour moi, JavaScript est le langage le plus polyvalent : il répond à la plupart des besoins de mes clients. C'est pour ça que j'ai appris à le maîtriser autant au front qu'au back.
+        </p>
+        <p>
+          Et comme une application doit bien tourner quelque part, je m'occupe aussi de Docker, de Kubernetes et du déploiement continu.
         </p>
       `,
     },
@@ -216,13 +224,13 @@ const fr = {
       `,
       text: `
         <p>
-          J'ai été CTO, VP of Engineering, tech lead et lead développeur. Je peux donc vous aider à décider quoi construire, ou simplement m'y mettre et coder.
+          J'ai été CTO, VP of Engineering, tech lead et lead développeur. Je peux donc vous aider sur la stratégie technique, ou simplement m'y mettre et coder.
         </p>
         <p>
-          Vous avez déjà une équipe ? Je la rejoins en régie pour du web, du mobile, ou pour vous aider à la structurer et à la faire grandir. Mon TJM est de 700 €, négociable.
+          <strong>Vous avez déjà une équipe de développement ?</strong> Je la rejoins en régie, comme consultant ou comme développeur : développement web, développement mobile, accompagnement à la croissance, structuration d'équipe… Mon TJM est de 700 €, négociable.
         </p>
         <p>
-          Vous n'avez pas d'équipe tech ? Mon studio s'occupe de tout, avec un budget fixé dès le départ : un site, une boutique en ligne, un plugin pour votre CMS ou un SaaS complet.
+          <strong>Vous n'avez pas d'équipe tech, ou vous préférez une équipe externe ?</strong> Mon studio de développement web s'occupe de tout, clé en main, avec un budget fixé dès le départ. Ça peut être un site pour présenter votre activité, une boutique e-commerce, un plugin métier pour votre CMS ou une application SaaS complète.
         </p>
       `,
       callToAction: "Demander un devis gratuit",
@@ -258,7 +266,7 @@ const fr = {
     callToAction: `Faisons du marketing d'influence ensemble !`,
     brands: {
       title: "Marques partenaires",
-      description: `Des marques que vous connaissez sûrement, pour une seule publication ou sur plusieurs mois.`,
+      description: `J'ai travaillé avec des marques leaders dans leur domaine, pour une seule publication ou sur le long terme.`,
       callToAction: "Ajoutez votre logo à la liste",
     },
     pricing: {
@@ -314,15 +322,18 @@ const fr = {
     },
     engagementSection: {
       insight: `
-        <h2>3 façons de toucher ma communauté</h2>
-        <p>Les réseaux, le blog et la newsletter</p>
+        <h2>3 niveaux d'engagement</h2>
+        <p>Une communauté qui ne dépend pas que des réseaux sociaux</p>
       `,
       text: `
         <p>
-          Beaucoup de gens me découvrent sur les réseaux. Certains viennent ensuite lire le blog, et les plus fidèles s'abonnent à la newsletter.
+          Ma communauté a trois niveaux. Le plus grand, ce sont les réseaux sociaux, où beaucoup de gens me découvrent. Certains viennent ensuite lire le blog. Les plus fidèles s'abonnent à la newsletter, et c'est à eux que je réserve le meilleur.
         </p>
         <p>
-          Plus on avance, moins il y a de monde, mais plus les gens sont attentifs. Les prix ne sont pas les mêmes non plus. Dites-moi ce que vous voulez promouvoir et je vous dirai où le faire.
+          Plus on avance, moins il y a de monde, mais plus les gens sont attentifs. Chaque niveau a donc son engagement et sa gamme de prix.
+        </p>
+        <p>
+          Comme ça, vous pouvez choisir où faire votre publicité selon votre besoin : vous faire connaître d'un maximum de monde, ou parler à des lecteurs qui me suivent depuis longtemps. Si vous hésitez, on en parle.
         </p>
       `,
       callToAction: 'Réserver un appel gratuit',
@@ -336,7 +347,7 @@ const fr = {
     blog: `lecteurs du blog`,
   },
   TrainerPage: {
-    title: `J'apprends à coder à vos équipes et à vos étudiants`,
+    title: `J'apprends JavaScript, Swift et le DevOps à vos équipes et à vos étudiants`,
     meta: {
       title: 'Nathanaël Cherrier – Formateur JavaScript, K8s et Swift expérimenté',
       desc: `Je forme des étudiants et des équipes à JavaScript, React, React Native et au DevOps. Mes cours, les écoles où j'ai enseigné et mes tarifs.`,
@@ -349,10 +360,13 @@ const fr = {
       `,
       text: `
         <p>
-          J'ai formé des étudiants, et aussi des développeurs dans un grand groupe.
+          Je donne des cours depuis 2017, à des étudiants en école supérieure et à des développeurs dans un grand groupe.
         </p>
         <p>
-          Dans mes cours, on pratique beaucoup. On retient mieux ce qu'on a fait soi-même que ce que j'ai pu raconter dans mon monologue.
+          Mes cours sont accessibles à tous, même quand le sujet fait un peu peur au départ. On pratique beaucoup, avec des exercices à chaque étape. On retient mieux ce qu'on a fait soi-même que ce que j'ai pu raconter dans mon monologue.
+        </p>
+        <p>
+          J'écris mes supports de cours moi-même, et je prépare aussi les examens et les évaluations.
         </p>
       `,
     },
@@ -369,30 +383,30 @@ const fr = {
     topicSection: {
       insight: `
         <h2>Plus de 12 ans d'expérience</h2>
-        <p>Web, mobile et DevOps</p>
+        <p>Développement web fullstack, mobile et DevOps</p>
       `,
       text: `
         <p>
-          Je travaille avec JavaScript depuis 2015. J'enseigne ce que j'utilise dans mes propres projets, avec les bugs qui vont avec.
+          Je suis d'abord développeur. Je conçois, développe et maintiens des applications JavaScript depuis 2015 et le tsunami ES6. J'enseigne ce que j'utilise dans mes propres projets, avec les bugs qui vont avec.
         </p>
         <p>
-          Côté mobile, j'ai développé avec Objective-C, Swift, Kotlin et React Native, et je peux former vos équipes à tout ça.
+          Côté mobile, j'ai développé des applications avec Objective-C, Swift, Kotlin (et Jetpack Compose) et React Native. Je peux former vos étudiants ou vos collaborateurs à toutes ces technologies.
         </p>
         <p>
-          J'ai aussi été CTO de startup, alors je peux vous parler de Git, de Docker, de Kubernetes et d'intégration continue.
+          J'ai aussi été CTO de startup, alors je peux enseigner le DevOps, à tous les niveaux : Git pour bien commencer, puis Docker, Kubernetes et les pipelines d'intégration continue (CI/CD).
         </p>
       `,
     },
     TJMSection: {
       insight: `
-        <h2>Combien ça coûte</h2>
+        <h2>Des tarifs adaptés à vos besoins en formation</h2>
       `,
       text: `
         <p>
-          Ça dépend surtout de qui vous êtes : une école qui cherche un intervenant, ou une entreprise qui veut former ses employés sur un sujet précis.
+          Vous êtes une école supérieure qui cherche un formateur en informatique ? Ou une entreprise qui veut former ses employés sur un sujet précis ?
         </p>
         <p>
-          Dites-moi ce qu'il vous faut et je vous fais un devis.
+          Ce n'est pas le même travail, alors ce n'est pas le même devis. Dites-moi ce qu'il vous faut : j'adapte le contenu du cours et le budget à votre projet.
         </p>
         <h3>Tarifs indicatifs :</h3>
         <ul>
@@ -405,7 +419,7 @@ const fr = {
     experience: {
       title: `Où j'ai enseigné`,
       callToAction: {
-        text: `JavaScript, Git, mobile ou DevOps : je peux venir former vos équipes chez vous.`,
+        text: `Vous cherchez un formateur ou un mentor pour vos équipes ? Je peux venir chez vous enseigner JavaScript, Git, le développement mobile et le DevOps.`,
         button: 'Demander un devis !',
         fallback: 'En voir plus sur LinkedIn',
       },
@@ -439,33 +453,36 @@ const fr = {
       `,
       text: `
         <p>
-          J'ai commencé développeur junior chez un éditeur de logiciels. J'ai ensuite connu les ESN, puis les startups, et j'ai fini par en créer moi-même. En route, j'ai été sénior, lead, puis CTO.
+          Mon métier, c'est surtout la conception d'applications web et mobiles. J'ai commencé développeur junior chez un éditeur de logiciels. J'ai ensuite connu les ESN, puis les startups, où je me suis attardé au point d'en créer moi-même. Dans ces boîtes, j'ai été développeur, sénior, lead développeur, lead technique, puis CTO.
         </p>
         <p>
-          À côté de mes emplois, j'ai lancé pas mal de choses : du freelance, des boutiques e-commerce, une marque de vêtements, des livres, du marketing d'influence, des formations, une startup à impact…
+          À côté de mes emplois, j'ai vite monté pas mal de choses : une activité de développeur freelance, des boutiques e-commerce, de la création de contenu, une marque de vêtements, du marketing d'influence, de l'édition de livres, des formations en indépendant, une startup tech à impact…
         </p>
         <p>
-          Aujourd'hui, je ne suis plus salarié. J'ai fermé des boîtes, abandonné des activités, et je vis de celles que j'ai gardées.
+          Aujourd'hui, je ne suis plus salarié. J'ai fermé des boîtes et abandonné des activités. Je me suis concentré sur quelques-unes, et j'en vis.
         </p>
         <p>
-          <strong>Tout ça peut te servir</strong>, que tu veuilles progresser en technique, réfléchir à ta carrière ou te mettre à ton compte.
+          <strong>C'est cette expérience que je partage avec les développeurs</strong> qui veulent améliorer leur technique, réfléchir à leur carrière ou gagner en liberté en se mettant à leur compte.
         </p>
       `,
     },
     topicSection: {
       insight: `
-        <h2>Un développeur sénior quand tu en as besoin</h2>
-        <p>Et un entrepreneur pour parler business et finance</p>
+        <h2>L'expérience d'un développeur sénior à la demande</h2>
+        <p>Un serial entrepreneur pour discuter business et finance</p>
       `,
       text: `
         <p>
-          En entreprise, j'ai souvent eu besoin d'un conseil sans avoir de développeur sénior à qui le demander. C'est très frustrant.
+          Une des situations les plus frustrantes que j'ai connues en entreprise, c'est d'avoir besoin d'un conseil sur un problème précis et de n'avoir aucun développeur sénior à qui le demander.
         </p>
         <p>
           Depuis que je suis à mon compte, ça m'arrive encore plus souvent ! On est vite seul quand on entreprend.
         </p>
         <p>
-          Alors je te propose d'être cette personne. Je ne te dirai pas toujours quoi faire, mais je te poserai des questions et je te raconterai comment ça s'est passé pour moi.
+          Se lancer dans le développement, ou se reconvertir, ça peut faire peur aussi. Là encore, c'est plus simple avec un professionnel à qui poser ses questions.
+        </p>
+        <p>
+          Alors je te propose d'être ce développeur sénior, ou cet entrepreneur, avec qui parler de ton problème. Je ne te dirai pas forcément quoi faire. Je me servirai de mon expérience pour t'aider à réfléchir, à changer d'angle et à trouver ta solution.
         </p>
       `,
     },
@@ -475,18 +492,22 @@ const fr = {
     },
     TJMSection: {
       insight: `
-        <h2>Une séance, ou un suivi jusqu'à 6 mois</h2>
+        <h2>Des séances de mentoring ponctuelles</h2>
+        <p>Ou un suivi sur la durée, jusqu'à 6 mois</p>
       `,
       text: `
         <p>
-          Si tu as une question précise, une séance de 30 min suffit souvent. Si tu préfères avancer avec quelqu'un dans la durée, il y a des formules au mois :
+          Ton besoin en mentorat dépend de ta situation. As-tu une question simple, qui tient en une séance ? Ou préfères-tu être suivi pendant quelques mois ?
+        </p>
+        <p>
+          Il y a donc une formule à la carte, où tu réserves 30 min quand tu en as besoin, et des formules au mois pour se parler régulièrement :
         </p>
         <ul>
           <li>Mentorat à la carte (1 séance quand tu le souhaites) : 100€ / séance</li>
           <li>Mentorat régulier (4 séances par mois pendant 1 à 6 mois) : à partir de 250€ / mois</li>
           <li>Mentorat régulier++ (14 séances par mois pendant 1 à 6 mois) : à partir de 700€ / mois</li>
         </ul>
-        <p>Dans tous les cas, on commence par une séance à la carte. Comme ça, on voit si le courant passe.</p>
+        <p>Même si tu penses avoir besoin d'un mentorat régulier, on commence toujours par une séance à la carte. Comme ça, on voit si le courant passe.</p>
       `,
       callToAction: 'Réserver une première séance',
     },

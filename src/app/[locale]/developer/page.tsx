@@ -141,7 +141,7 @@ function getExperiences(locale: string): Experience[] {
       company: `Ferpection`,
       description: needFrench
         ? [
-            `Développement de la plateforme de recherche utilisateur et des outils internes, en React.`,
+            `Développement de la plateforme de tests et de recherche utilisateur, et des outils internes, avec React et VictoryJS.`,
           ]
         : [
             `Built the frontend of the user research platform and some of the internal tools used at Ferpection.`,
@@ -162,11 +162,11 @@ function getExperiences(locale: string): Experience[] {
       company: `Econocom`,
       description: needFrench
         ? [
-            `Référent mobile et JavaScript du centre de service. J'intervenais sur la conception, le chiffrage, l'architecture et le développement des projets.`,
+            `Référent mobile et JavaScript du centre de service. J'intervenais sur la conception, le chiffrage, l'architecture et le développement des projets iOS et JavaScript (front, back et fullstack).`,
             `Côté DevOps, j'ai mis en place l'intégration et le déploiement continus, et accompagné les développeurs sur Git, Docker et GitLab CI.`,
           ]
         : [
-            `Go-to person for mobile and JavaScript at the service center. I worked on the design, costing, architecture and development of projects.`,
+            `Go-to person for mobile and JavaScript at the service center. I worked on the design, costing, architecture and development of iOS and JavaScript projects (front, back and fullstack).`,
             `On the DevOps side, I set up continuous integration and deployment, and helped developers with Git, Docker and GitLab CI.`,
           ],
       skills: ['Angular', 'Swift', 'Objective-C', architectureSkillLabel, 'JavaScript'],
@@ -178,10 +178,10 @@ function getExperiences(locale: string): Experience[] {
       company: `Winciel`,
       description: needFrench
         ? [
-            `Modules autour du logiciel de l'entreprise, applications pour certains clients, et un système embarqué pour des chaudières d'immeuble.`,
+            `Modules en PHP, C, VB et Access autour du logiciel de l'entreprise, applications pour certains clients, et un système embarqué pour des chaudières d'immeuble.`,
           ]
         : [
-            `Modules for the company's main software, applications for specific customers, and an embedded system for boilers in apartment buildings.`,
+            `PHP, C, VB and Access modules for the company's main software, applications for specific customers, and an embedded system for boilers in apartment buildings.`,
           ],
       skills: ['PHP', 'JavaScript', 'Java', 'C11', 'Python'],
       start: '2013-08',
@@ -191,8 +191,12 @@ function getExperiences(locale: string): Experience[] {
       title: `Web Developer, Web Designer`,
       company: `Crédit Agricole`,
       description: needFrench
-        ? [`Création du site des sociétaires, bannières web et affiches avec le service marketing.`]
-        : [`Built the members' website, and made web banners and posters with the marketing team.`],
+        ? [
+            `Création du site des sociétaires (societaire-reunion.fr) et participation à la vie de ca-reunion.fr. Avec le service marketing, j'ai aussi fait des bannières web et des affiches.`,
+          ]
+        : [
+            `Built the members' website (societaire-reunion.fr) and worked on ca-reunion.fr. I also made web banners and printed posters with the marketing team.`,
+          ],
       skills: ['PHP', 'JavaScript', 'WordPress', 'Photoshop', 'InDesign'],
       start: '2012-02',
       end: '2013-03',

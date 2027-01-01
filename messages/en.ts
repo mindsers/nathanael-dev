@@ -16,33 +16,38 @@ const en = {
       title: `What I can do for you`,
       developer: {
         name: `Developer`,
-        text: `Your web or mobile app, from scratch or with your team.`,
+        text: `Your web or mobile app, in JavaScript, Swift or Kotlin. From scratch or with your team.`,
         price: `€700 per day`,
       },
       trainer: {
         name: `Trainer`,
-        text: `From JavaScript to DevOps, at a school or at your office.`,
+        text: `Courses in JavaScript, React, mobile and DevOps, for a school or for your developers.`,
         price: `from €70 per hour`,
       },
       mentor: {
         name: `Mentor`,
-        text: `For developers with a question and nobody to ask.`,
+        text: `Starting out, changing careers or launching a company? Ask a senior developer your questions.`,
         price: `€100 per session`,
       },
       influencer: {
         name: `Influencer`,
-        text: `Your brand in front of 15,000+ geeks who like coffee.`,
+        text: `Your brand in front of 15,000+ geeks who love code, nice setups and coffee.`,
         price: `on request`,
       },
     },
     about: {
       title: `How I got here`,
       text: `<p>
-          I've worked for a bank, a software company, a consulting firm and a few startups. I've built websites, iOS apps
-          and even an embedded system for boilers in apartment buildings. Along the way I became a lead, then a CTO.
+          My story with code started in 2005. Since then I've moved between backend and frontend, web and mobile, desktop software and embedded systems (yes, even boilers in apartment buildings).
         </p>
         <p>
-          These days I run my own studio. I still code, I teach, and I drink a lot of coffee.
+          I've worked for a bank, a software company, a consulting firm and a few startups. I specialised in <strong>Swift and JavaScript</strong>, and along the way I became a lead developer, then a CTO.
+        </p>
+        <p>
+          Today I'm a <strong>freelance lead developer</strong> and I run my own studio, with more than 12 years of professional experience in web and mobile development.
+        </p>
+        <p>
+          I also write about it all on my blog, in a digital and paper magazine, by email and on social media. More than 15,000 people follow my adventures as a developer and entrepreneur (and my coffees).
         </p>`,
     },
     contact: {
@@ -177,32 +182,35 @@ const en = {
     callToAction1: `Work with me!`,
     mobileSection: {
       insight: `
-        <h2>+10 iOS apps built for well-known companies</h2>
-        <p>iOS and Android</p>
+        <h2>+10 iOS apps developed for leading companies</h2>
+        <p>Native iOS and Android app development</p>
       `,
       text: `
         <p>
-          I started with Objective-C and moved to Swift when Apple released it. These days I write Swift for iOS and Kotlin for Android.
+          I've been developing iOS apps since the Objective-C days, and I switched to Swift when Apple released it. Today I build native iOS apps in Swift and native Android apps in Kotlin.
         </p>
         <p>
-          If it suits your project, I can also use React Native.
+          I really love Swift. It takes the best of Python, C++ and JavaScript, with all the Objective-C legacy. I like it so much that I decided to learn it for the backend too.
         </p>
         <p>
-          But let's be clear: for an app that has to be really fast, or that relies a lot on the phone itself, I'll almost always tell you to go native.
+          Depending on your project and its constraints, I can also use React Native. But let's be clear: for an app that needs performance, or that relies a lot on the phone's own components, I'll almost always recommend going native.
         </p>
       `,
     },
     webSection: {
       insight: `
         <h2>More than 12 years of experience</h2>
-        <p>JavaScript, on the server and in the browser</p>
+        <p>JavaScript development, backend and frontend</p>
       `,
       text: `
         <p>
-          <strong>I've been working with JavaScript since 2015</strong>, the year ES6 changed everything. I've built small sites with no framework at all and big React or Angular applications with a lot of traffic.
+          <strong>I have been designing, coding and maintaining JavaScript applications since 2015</strong>, the year the ES6 tsunami hit the web. I work on small sites in VanillaJS as well as large cloud native applications in React or Angular that need to scale.
         </p>
         <p>
-          It's the language that covers most of what my clients need, so I use it on both the frontend and the backend.
+          To me, JavaScript is the most versatile language: it covers most of what my clients need. That's why I learned to master it on both the frontend and the backend.
+        </p>
+        <p>
+          And since an application has to run somewhere, I also take care of Docker, Kubernetes and continuous deployment.
         </p>
       `,
     },
@@ -211,17 +219,17 @@ const en = {
       // <p>Ou un TJM de 700€ pour les missions en régie</p>
       insight: `
         <h2>A development studio for your fixed-price projects</h2>
-        <p>A freelancer for work with your team</p>
+        <p>A freelancer available for time-and-materials assignments</p>
       `,
       text: `
         <p>
-          I've been a CTO, VP of Engineering, tech lead and lead developer. So I can help you decide what to build, or just sit down and code it.
+          I've been a CTO, VP of Engineering, tech lead and lead developer. So I can help you with technical strategy, or just sit down and code.
         </p>
         <p>
-          Already have a team? I can join it for web or mobile work, or help you organise it and grow it. My rate is €700 a day, negotiable.
+          <strong>Already have a development team?</strong> I can join it as a consultant or as a developer: web development, mobile development, growth support, team structuring… My daily rate is €700, negotiable.
         </p>
         <p>
-          No tech team? My studio can take care of everything, with a budget agreed up front: a website, an online shop, a plugin for your CMS or a complete SaaS.
+          <strong>No tech team, or you'd rather work with an external one?</strong> My web development studio takes care of everything, turnkey, with a budget agreed up front. It can be a website to present your business, an e-commerce site, a custom plugin for your CMS or a complete SaaS application.
         </p>
       `,
       callToAction: "Request a free quote",
@@ -257,7 +265,7 @@ const en = {
     callToAction: `Use my influence`,
     brands: {
       title: `Brand partners`,
-      description: `Brands you probably know, for a single post or over several months.`,
+      description: `I've worked with brands that are leaders in their field, for a single post or on long-term contracts.`,
       callToAction: `Add your logo`,
     },
     pricing: {
@@ -318,15 +326,18 @@ const en = {
     },
     engagementSection: {
       insight: `
-        <h2>3 ways to reach my community</h2>
-        <p>Social media, the blog and the newsletter</p>
+        <h2>3 levels of engagement</h2>
+        <p>A community that does not depend only on social media</p>
       `,
       text: `
         <p>
-          Many people discover me on social media. Some of them then come and read the blog, and the most loyal ones subscribe to the newsletter.
+          My community has three levels. The biggest is social media, where many people discover me. Some of them then come and read the blog. The most loyal ones subscribe to the newsletter, and I keep the best for them.
         </p>
         <p>
-          Each step has fewer people, but they pay more attention. Prices differ too. Tell me what you want to promote and I'll tell you where to do it.
+          Each level has fewer people, but they pay more attention. So each one has its own engagement and its own price range.
+        </p>
+        <p>
+          That way you can choose where to advertise depending on what you need: being seen by as many people as possible, or talking to readers who have followed me for a long time. If you're not sure, let's talk.
         </p>
       `,
       callToAction: `Advertise in my community`,
@@ -340,7 +351,7 @@ const en = {
     blog: `blog readers`,
   },
   TrainerPage: {
-    title: `I teach your team and your students to code`,
+    title: `I teach JavaScript, Swift and DevOps to your team and your students`,
     meta: {
       title: `Nathanaël Cherrier – Computer Science Trainer`,
       desc: `I teach JavaScript, React, React Native and DevOps to students and teams. My courses, where I've taught and my rates.`,
@@ -348,15 +359,18 @@ const en = {
     callToAction1: `Hire me as a trainer!`,
     teachingExpSection: {
       insight: `
-        <h2>Trainer in 3 higher education institutions</h2>
-        <p>Over 70 Bachelor's students taught</p>
+        <h2>External trainer in 3 higher education institutions</h2>
+        <p>Over 70 Bachelor of Science students trained</p>
       `,
       text: `
         <p>
-          I've taught students, and also developers in a large company.
+          I've been teaching since 2017, both to students in higher education and to developers in a large company.
         </p>
         <p>
-          My classes are mostly practice. You remember what you did yourself much better than whatever I said in my monologue.
+          My courses are easy to follow, even when the topic looks scary at first. We practise a lot, with exercises at every step. You remember what you did yourself much better than whatever I said in my monologue.
+        </p>
+        <p>
+          I write my own course materials, and I prepare the exams and assessments too.
         </p>
       `,
     },
@@ -373,24 +387,24 @@ const en = {
     topicSection: {
       insight: `
         <h2>More than 12 years of experience</h2>
-        <p>Web, mobile and DevOps</p>
+        <p>Fullstack web, mobile and DevOps</p>
       `,
       text: `
         <p>
-          I've been working with JavaScript since 2015. I teach what I use in my own projects, bugs included.
+          I'm a developer first. I have been designing, coding and maintaining JavaScript applications since 2015 and the ES6 tsunami. I teach what I use in my own projects, bugs included.
         </p>
         <p>
-          On mobile, I've worked with Objective-C, Swift, Kotlin and React Native, and I can train your team on all of them.
+          On mobile, I've built apps with Objective-C, Swift, Kotlin (and Jetpack Compose) and React Native. I can train your students or your team on all of these technologies.
         </p>
         <p>
-          I've also been a startup CTO, so I can talk to you about Git, Docker, Kubernetes and continuous integration.
+          I've also been a startup CTO, so I can teach DevOps at every level: Git to get started, then Docker, Kubernetes and CI/CD pipelines.
         </p>
       `,
     },
     experience: {
       title: `Where I've taught`,
       callToAction: {
-        text: `JavaScript, Git, mobile or DevOps: I can come and train your team at your office.`,
+        text: `Looking for a trainer for your school, or a senior mentor for your development team? I can teach JavaScript, Git, mobile development and DevOps.`,
         button: `Get a quote!`,
         fallback: `See more on LinkedIn`,
       },
@@ -409,14 +423,14 @@ const en = {
     },
     TJMSection: {
       insight: `
-        <h2>What it costs</h2>
+        <h2>A quote that fits your training needs</h2>
       `,
       text: `
         <p>
-          It mostly depends on who you are: a school looking for a teacher, or a company that wants to train its people on a specific topic.
+          Are you a school looking for a computer science trainer? Or a company that wants to train its employees on a specific topic?
         </p>
         <p>
-          Tell me what you need and I'll send you a quote.
+          It's not the same work, so it's not the same quote. Tell me what you need: I'll adapt the course and the budget to your project.
         </p>
         <h3>Indicative Rates:</h3>
         <ul>
@@ -441,33 +455,36 @@ const en = {
       `,
       text: `
         <p>
-          I started as a junior developer at a software company. Then came consulting firms, then startups, and I ended up creating my own. Along the way I've been a senior, a lead and a CTO.
+          My job is mostly designing web and mobile applications. I started as a junior developer at a software company. Then came IT consulting, then startups, where I stayed long enough to create my own. In those companies I've been a developer, senior, lead developer, technical lead, then CTO.
         </p>
         <p>
-          Next to my jobs, I launched quite a few things: freelancing, online shops, a clothing brand, books, influencer marketing, training, an impact startup…
+          Next to my jobs, I quickly started quite a few things: freelancing, e-commerce stores, content creation, a clothing brand, influencer marketing, book publishing, independent training, an impact-driven tech startup…
         </p>
         <p>
-          Today I'm no longer an employee. I closed companies, dropped some activities, and I live off the ones I kept.
+          Today I'm no longer an employee. I closed companies and dropped activities. I focused on a few of them, and I make a living from those.
         </p>
         <p>
-          <strong>All of that can be useful to you</strong>, whether you want to get better technically, think about your career or go out on your own.
+          <strong>That's the experience I share with developers</strong> who want to improve their skills, think about their career or get more freedom by working for themselves.
         </p>
       `,
     },
     topicSection: {
       insight: `
-        <h2>A senior developer when you need one</h2>
-        <p>And an entrepreneur to talk business and money with</p>
+        <h2>The experience of a senior developer on demand</h2>
+        <p>A serial entrepreneur to discuss business and finance with</p>
       `,
       text: `
         <p>
-          At work, I often needed advice and had no senior developer to ask. It's very frustrating.
+          One of the most frustrating things I've known at work is needing advice on a specific problem and having no senior developer to ask.
         </p>
         <p>
           Since I started working for myself, it happens even more! You're quickly alone when you run a business.
         </p>
         <p>
-          So I'm offering to be that person. I won't always tell you what to do, but I'll ask you questions and tell you how it went for me.
+          Getting into development, or changing careers, can be scary too. Again, it's easier when you have a professional to ask.
+        </p>
+        <p>
+          So I'm offering to be that senior developer, or that entrepreneur, you can talk to about your problem. I won't always tell you what to do. I'll use my experience to help you think, look at it differently and find your own solution.
         </p>
       `,
     },
@@ -477,18 +494,22 @@ const en = {
     },
     TJMSection: {
       insight: `
-        <h2>One session, or up to 6 months together</h2>
+        <h2>One-off mentoring sessions</h2>
+        <p>Or ongoing support for up to 6 months</p>
       `,
       text: `
         <p>
-          If you have a specific question, a 30-minute session is often enough. If you'd rather have someone by your side for longer, there are monthly plans:
+          Your mentoring needs depend on your situation. Do you have a simple question that fits in one session? Or would you rather have someone follow you for a few months?
+        </p>
+        <p>
+          So there is an on-demand option, where you book 30 minutes when you need it, and monthly plans to talk regularly:
         </p>
         <ul>
           <li>On-demand mentoring (one session whenever you need it): €100 per session</li>
           <li>Regular mentoring (4 sessions per month for 1 to 6 months): from €250 per month</li>
           <li>Regular++ mentoring (14 sessions per month for 1 to 6 months): from €700 per month</li>
         </ul>
-        <p>Either way, we start with a single session. That way we'll know if we get along.</p>
+        <p>Even if you think you need regular mentoring, we always start with a single on-demand session. That way we'll know if we get along.</p>
       `,
       callToAction: `Book your first session`,
     },
