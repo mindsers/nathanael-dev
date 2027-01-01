@@ -116,6 +116,28 @@ function getExperiences(locale: string): Experience[] {
 
   return [
     {
+      title: `Senior Full-Stack Engineer, AI Products`,
+      company: `Sanofi`,
+      description: needFrench
+        ? [
+            `Je développe une application interne avec un agent IA sur mesure. Je m'occupe du backend, du frontend, de l'architecture et du DevOps, et je conçois la partie IA avec les data scientists.`,
+            `Je travaille dans une équipe de seniors, avec des profils data, produit et développement.`,
+          ]
+        : [
+            `I'm building an internal application with a custom AI agent. I work on the backend, the frontend, the architecture and the DevOps side, and I design the AI part with the data scientists.`,
+            `I'm part of a team of seniors, with data, product and software engineering profiles.`,
+          ],
+      skills: [
+        needFrench ? 'Agents IA' : 'AI Agents',
+        'SaaS',
+        'Backend',
+        'Frontend',
+        'DevOps',
+        architectureSkillLabel,
+      ],
+      start: '2025-07',
+    },
+    {
       title: `Chief Technology Officer`,
       company: `Steply`,
       description: needFrench
