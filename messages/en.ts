@@ -57,12 +57,71 @@ const en = {
   Footer: {
     copyright: `{year} Nathanaël Cherrier. All rights reserved.`,
     cookies: `Cookie settings`,
+    legal: `Legal notice and privacy`,
   },
   Consent: {
     title: `Cookie settings`,
     text: `I would like to use Google Analytics cookies to measure how this site is used. They are only set if you accept, and you can change your mind at any time from the bottom of the page.`,
     accept: `Accept`,
     deny: `Decline`,
+  },
+  LegalPage: {
+    title: `Legal notice and privacy`,
+    updated: `Last updated: January 2027`,
+    meta: {
+      title: `Nathanaël Cherrier – Legal notice and privacy`,
+      desc: `Publisher, hosting, personal data and cookies on nathanaelcherrier.dev.`,
+    },
+    publisher: {
+      title: `Publisher`,
+      text: `
+        <p>This site is published by MINDSERSIT, a French single-shareholder simplified joint-stock company (SASU) with a share capital of €100.</p>
+        <ul>
+          <li>Registered office: 155B rue Marcel Mérieux, 69007 Lyon, France</li>
+          <li>Registration: RCS Lyon 983 970 245</li>
+          <li>EU VAT number: FR 54 983970245</li>
+          <li>Publication director: Nathanaël Cherrier, President</li>
+          <li>Contact: hello@mindsers.it</li>
+        </ul>
+      `,
+    },
+    hosting: {
+      title: `Hosting`,
+      text: `<p>This site is hosted by Vercel Inc., 440 N Barranca Avenue #4133, Covina, CA 91723, United States (vercel.com).</p>`,
+    },
+    personalData: {
+      title: `Personal data`,
+      text: `
+        <p>MINDSERSIT is the data controller. This site has no form and no user account.</p>
+        <ul>
+          <li>Hosting: Vercel processes technical data, such as your IP address, to deliver and secure the site (legitimate interest).</li>
+          <li>Audience measurement: if you accept, Google Analytics collects data about your visit, such as the pages you view and your type of device (consent).</li>
+          <li>Booking a call: the booking links lead to Cal.com. What you enter there is used to organise our call and answer your request (steps taken before a contract).</li>
+        </ul>
+        <p>Your data is never sold. Some of these providers are based in the United States, so your data may be processed there.</p>
+      `,
+    },
+    cookies: {
+      title: `Cookies`,
+      text: `
+        <ul>
+          <li>NEXT_LOCALE: remembers your language. It is needed for the site to work and does not require consent.</li>
+          <li>_ga and _ga_*: Google Analytics audience measurement. They are only set if you accept.</li>
+        </ul>
+        <p>Your choice is kept in your browser for six months. You can change it at any time with the “Cookie settings” link at the bottom of each page.</p>
+      `,
+    },
+    rights: {
+      title: `Your rights`,
+      text: `
+        <p>You can ask to access, correct, erase, restrict or transfer your data, object to its use, and withdraw your consent at any time. Write to hello@mindsers.it.</p>
+        <p>You can also lodge a complaint with the CNIL, the French data protection authority (www.cnil.fr).</p>
+      `,
+    },
+    property: {
+      title: `Intellectual property`,
+      text: `<p>Unless stated otherwise, the content of this site belongs to MINDSERSIT and may not be reused without prior written permission. The brands and logos shown belong to their respective owners.</p>`,
+    },
   },
   DeveloperPage: {
     title: `I build inspiring web and mobile applications from your thoughts and ideas`,

@@ -13,3 +13,7 @@
   border: 0;
   cursor: pointer;
 }
+
+.legal {
+  text-decoration: underline;
+}

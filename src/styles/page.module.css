@@ -374,3 +374,15 @@
     grid-gap: 0%;
   }
 }
+
+.legal {
+  max-width: 800px;
+  margin: auto;
+  padding: 0 2rem;
+  line-height: 1.5;
+}
+
+.legal h2 {
+  margin-top: 3rem;
+  font-family: var(--font-playfair), serif;
+}

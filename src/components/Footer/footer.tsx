@@ -25,6 +25,10 @@ export function Footer() {
         &copy;{t('copyright', { year: String(new Date().getFullYear()) })}
       </p>
       <p>
+        <Link href="/legal/" className={styles.legal}>
+          {t('legal')}
+        </Link>
+        {' - '}
         <button type="button" className={styles.cookies} onClick={openConsent}>
           {t('cookies')}
         </button>
