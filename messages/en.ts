@@ -54,23 +54,25 @@ const en = {
   Portfolio: {
     title: `Portfolio`,
     saas: {
-      title: `SaaS by MindsersIT`,
-      text: `<p>I run this studio as CEO and CTO: three products, from the idea to the hosting. <a>Discover MindsersIT</a></p>`,
+      title: `SaaS products`,
+      text: `<p>The first three belong to <a>MindsersIT</a>, the studio I run as CEO and CTO.</p>`,
       unitae: `Territories, schedules and reports for a local congregation, in one open source tool.`,
       tokens: `An AI budget to share with a class or a contractor, without giving away your API key.`,
       cellier: `What you have in stock, what is missing and what is about to expire.`,
+      ferpection: `A user research platform, where I was lead software engineer from 2018 to 2023. It has since been sold to UNGUESS.`,
     },
     sites: {
-      title: `Websites and blog`,
-      text: `<p>The websites of my businesses, and the blog where I share what I learn.</p>`,
+      title: `Websites`,
+      text: `<p>For my clients and for my own businesses.</p>`,
+      travelAndFood: `Recipes, travels and books by a food stylist and photographer.`,
       blog: `My articles about code, business and freelance life, in French.`,
       mindsersit: `The website of my development studio.`,
       kortek: `The website of my holding, a family office born in tech.`,
       codes: `My projects and social networks, all on one page.`,
     },
-    openSource: {
-      title: `Open source`,
-      text: `<p>Tools I first made for my own use.</p>`,
+    cli: {
+      title: `CLI tools`,
+      text: `<p>Open source tools to use in the terminal.</p>`,
       ohmyharness: `A ready-made environment for AI coding agents.`,
       configfile: `Your dotfiles in sync on every machine, from Git.`,
     },

@@ -102,12 +102,15 @@
   scale: 1.03;
 }
 
-.unitae {
+.wide {
   grid-column: 1 / -1;
 }
 
-.unitae .visual {
+.wide .visual {
   aspect-ratio: 2 / 1;
+}
+
+.unitae .visual {
   background: #17657d;
 }
 
@@ -115,9 +118,20 @@
   position: absolute;
   top: 12%;
   left: 9%;
-  width: 82%;
+  width: 130%;
+  max-width: none;
   height: auto;
-  border-radius: 12px;
+  border-radius: 10px;
+}
+
+.ferpection .visual {
+  background: #1b1b1b;
+}
+
+.ferpection img {
+  padding: 0 20%;
+  object-fit: contain;
+  object-position: center;
 }
 
 .tokens .visual {
@@ -158,7 +172,7 @@
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .unitae .visual {
+  .wide .visual {
     aspect-ratio: 16 / 10;
   }
 }

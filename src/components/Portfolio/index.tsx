@@ -7,11 +7,13 @@ import cellierEn from '@/images/cellier-en.svg'
 import cellierFr from '@/images/cellier-fr.svg'
 import codes from '@/images/codes.webp'
 import configfile from '@/images/configfile.webp'
+import ferpection from '@/images/ferpection.webp'
 import kortek from '@/images/kortek.webp'
 import mindsersit from '@/images/mindsersit.webp'
 import ohmyharness from '@/images/ohmyharness.webp'
 import tokensEn from '@/images/tokens-en.webp'
 import tokensFr from '@/images/tokens-fr.webp'
+import travelAndFood from '@/images/travel-and-food.webp'
 import unitaeEn from '@/images/unitae-en.webp'
 import unitaeFr from '@/images/unitae-fr.webp'
 
@@ -50,11 +52,26 @@ const GROUPS: { id: string; projects: Project[] }[] = [
         image: { fr: cellierFr, en: cellierEn },
         className: styles.cellier,
       },
+      {
+        id: 'ferpection',
+        name: 'Ferpection',
+        // Redirects to UNGUESS, which bought Ferpection.
+        url: 'https://ferpection.com/',
+        image: ferpection,
+        className: styles.ferpection,
+      },
     ],
   },
   {
     id: 'sites',
     projects: [
+      {
+        id: 'travelAndFood',
+        name: 'Travel & Food',
+        url: 'https://travel-and-food.com/',
+        image: travelAndFood,
+        className: styles.wide,
+      },
       { id: 'blog', name: 'Mindsers Blog', url: 'https://mindsers.blog/', image: blog },
       { id: 'mindsersit', name: 'MindsersIT', url: 'https://mindsers.it/', image: mindsersit },
       { id: 'kortek', name: 'Kørtek Capital', url: 'https://kortek-capital.fr/', image: kortek },
@@ -62,7 +79,7 @@ const GROUPS: { id: string; projects: Project[] }[] = [
     ],
   },
   {
-    id: 'openSource',
+    id: 'cli',
     projects: [
       {
         id: 'ohmyharness',

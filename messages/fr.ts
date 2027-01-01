@@ -54,23 +54,25 @@ const fr = {
   Portfolio: {
     title: `Portfolio`,
     saas: {
-      title: `Les SaaS de MindsersIT`,
-      text: `<p>Je dirige ce studio en tant que CEO et CTO : trois produits, de l'idée à l'hébergement. <a>Découvrir MindsersIT</a></p>`,
+      title: `Produits SaaS`,
+      text: `<p>Les trois premiers sont ceux de <a>MindsersIT</a>, le studio que je dirige en tant que CEO et CTO.</p>`,
       unitae: `Territoires, programmes et rapports d'une assemblée locale, dans un seul outil open source.`,
       tokens: `Un budget IA à partager avec une classe ou un prestataire, sans donner sa clé API.`,
       cellier: `Ce que vous avez en réserve, ce qui manque et ce qui va périmer.`,
+      ferpection: `Une plateforme de recherche utilisateur, dont j'ai été lead software engineer de 2018 à 2023. Elle a depuis été vendue à UNGUESS.`,
     },
     sites: {
-      title: `Sites et blog`,
-      text: `<p>Les sites de mes activités, et le blog où je partage ce que j'apprends.</p>`,
+      title: `Sites web`,
+      text: `<p>Pour mes clients et pour mes propres activités.</p>`,
+      travelAndFood: `Les recettes, les voyages et les livres d'une styliste et photographe culinaire.`,
       blog: `Mes articles sur le code, le business et la vie de freelance.`,
       mindsersit: `Le site de mon studio de développement.`,
       kortek: `Le site de ma holding, un family office né dans la tech.`,
       codes: `Mes projets et mes réseaux, réunis sur une seule page.`,
     },
-    openSource: {
-      title: `Open source`,
-      text: `<p>Des outils que j'ai d'abord créés pour mon propre usage.</p>`,
+    cli: {
+      title: `Outils CLI`,
+      text: `<p>Des outils open source, à utiliser dans le terminal.</p>`,
       ohmyharness: `Un environnement prêt à l'emploi pour les agents de code IA.`,
       configfile: `Ses dotfiles synchronisés sur toutes ses machines, depuis Git.`,
     },
