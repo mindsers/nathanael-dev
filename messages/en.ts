@@ -6,7 +6,7 @@ const en = {
     seePortfolio: `See my portfolio`,
     meta: {
       title: `Nathanaël Cherrier – Coder, Blogger, Influencer`,
-      desc: 'Nathanaël is a software engineer, passionate about code, business and coffee.',
+      desc: `Developer, trainer, mentor and influencer in Lyon, France. I've been coding since 2005 and I run the MindsersIT studio.`,
     },
     quote: {
       text: `“Why choose a developer who stupidly uses technology when you can choose one who fully understands it?”`,
@@ -172,7 +172,7 @@ const en = {
     title: `I build web and mobile apps, from the first idea to launch`,
     meta: {
       title: `Nathanaël Cherrier – Senior Lead Developer, Freelance Coder, JavaScript enthusiast`,
-      desc: `Nathanaël is a software engineer, passionate about code who can help you build whatever you want using web and mobile technology. Ask for a quote!`,
+      desc: `Web and mobile apps, at a fixed price or with your team. My past jobs, my projects, my rates and what clients say.`,
     },
     callToAction1: `Work with me!`,
     mobileSection: {
@@ -249,10 +249,10 @@ const en = {
     },
   },
   InfluencerPage: {
-    title: `An influencer with a strong and engaged community, passionate about tech and coffee`,
+    title: `I talk about code and coffee with more than 15,000 geeks`,
     meta: {
       title: `Nathanaël Cherrier – Tech influencer sharing about coding and coffee`,
-      desc: `Nathanaël is a tech influencer with a highly engaged community, passionate about code and coffee. Let's promote your brand!`,
+      desc: `More than 15,000 geeks who love code and coffee. The brands I've worked with, and my prices.`,
     },
     callToAction: `Use my influence`,
     brands: {
@@ -343,7 +343,7 @@ const en = {
     title: `I teach your team and your students to code`,
     meta: {
       title: `Nathanaël Cherrier – Computer Science Trainer`,
-      desc: `Nathanaël is an experienced software engineer, passionate about sharing his knowledge to other developers or students in higher education`,
+      desc: `I teach JavaScript, React, React Native and DevOps to students and teams. My courses, where I've taught and my rates.`,
     },
     callToAction1: `Hire me as a trainer!`,
     teachingExpSection: {
@@ -431,7 +431,7 @@ const en = {
     title: `A senior developer you can turn to for advice`,
     meta: {
       title: `Nathanaël Cherrier – Mentor and coach for developer-entrepreneurs`,
-      desc: `Nathanaël is an experienced software engineer coaching developers on their technique, career, and business`,
+      desc: `A question about your code, your career or your company? Let's talk for 30 minutes, or over several months.`,
     },
     callToAction1: `Book 30 minutes (€100)`,
     teachingExpSection: {

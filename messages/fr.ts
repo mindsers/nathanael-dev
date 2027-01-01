@@ -6,7 +6,7 @@ const fr = {
     seePortfolio: `Voir mon portfolio`,
     meta: {
       title: "Nathanaël Cherrier – Codeur, Blogueur, Influenceur",
-      desc: `Nathanaël est un ingénieur logiciel passionné de code, d'entrepreneuriat et de café.`,
+      desc: `Développeur, formateur, mentor et influenceur à Lyon. Je code depuis 2005 et je dirige le studio MindsersIT.`,
     },
     quote: {
       text: `« Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ? »`,
@@ -173,7 +173,7 @@ const fr = {
     title: `Je crée des applications web et mobiles, de l'idée à la mise en ligne`,
     meta: {
       title: "Nathanaël Cherrier – Sénior Lead Développeur, Codeur freelance, fan de Swift et JavaScript",
-      desc: "Nathanaël est un ingénieur logiciel, passionné de code qui peut vous aider à construire tout ce que vous voulez en utilisant les technologies web et mobile. Demandez votre devis !",
+      desc: `Applications web et mobiles, au forfait ou avec votre équipe. Mon parcours, mes projets, mes tarifs et l'avis de mes clients.`,
     },
     callToAction1: "Réserver un appel gratuit",
     mobileSection: {
@@ -250,10 +250,10 @@ const fr = {
     },
   },
   InfluencerPage: {
-    title: "Je partage ma passion du code et du café avec une communauté de plus de 15k geeks",
+    title: `Je parle de code et de café à plus de 15 000 geeks`,
     meta: {
       title: "Nathanaël Cherrier – Influenceur tech qui partage sur le codage et le café",
-      desc: "Nathanaël est un influenceur tech avec une communauté très engagée, passionné de code et de café. Faisons la promotion de votre marque !",
+      desc: `Plus de 15 000 geeks qui aiment le code et le café. Les marques avec qui j'ai travaillé, et mes tarifs.`,
     },
     callToAction: `Faisons du marketing d'influence ensemble !`,
     brands: {
@@ -339,7 +339,7 @@ const fr = {
     title: `J'apprends à coder à vos équipes et à vos étudiants`,
     meta: {
       title: 'Nathanaël Cherrier – Formateur JavaScript, K8s et Swift expérimenté',
-      desc: `Nathanaël est un ingénieur logiciel animé par l'envie de partager son savoir grâce à des formations techniques.`,
+      desc: `Je forme des étudiants et des équipes à JavaScript, React, React Native et au DevOps. Mes cours, les écoles où j'ai enseigné et mes tarifs.`,
     },
     callToAction1: 'Me contacter pour un devis gratuit',
     teachingExpSection: {
@@ -429,7 +429,7 @@ const fr = {
     title: `Un développeur sénior à qui tu peux demander conseil`,
     meta: {
       title: 'Nathanaël Cherrier – Mentor et coach pour les développeurs entrepreneurs',
-      desc: 'Nathanaël est un ingénieur logiciel expérimenté qui coache les développeurs sur leur technique, leur carrière et leur business',
+      desc: `Une question sur ton code, ta carrière ou ta boîte ? On en parle pendant 30 min, ou sur plusieurs mois.`,
     },
     callToAction1: `Réserver 30 min (100 €)`,
     teachingExpSection: {

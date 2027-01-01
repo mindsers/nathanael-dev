@@ -7,7 +7,11 @@ export function pageMetadata(
   title: string,
   description: string
 ): Metadata {
-  const images = [{ url: `/${locale}/opengraph-image/`, width: 1200, height: 630, alt: title }]
+  // Each job page has its own picture, because it is often shared on its own.
+  const imagePath = path === 'legal/' ? '' : path
+  const images = [
+    { url: `/${locale}/${imagePath}opengraph-image/`, width: 1200, height: 630, alt: title },
+  ]
 
   return {
     title,
