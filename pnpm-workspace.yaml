@@ -1,0 +1,8 @@
+# Next.js pins a postcss release with known vulnerabilities.
+overrides:
+  postcss: ^8.5.23
+
+# Both work without their install scripts.
+ignoredBuiltDependencies:
+  - '@parcel/watcher'
+  - '@swc/core'

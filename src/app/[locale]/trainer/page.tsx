@@ -1,39 +1,38 @@
-import { getLocale, getTranslations } from 'next-intl/server'
-import { Metadata } from 'next'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
+import type { Metadata } from 'next'
 
+import ExperienceList, { type Experience } from '@/components/ExperienceList'
+import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
 import Footer from '@/components/Footer'
 import Header from '@/components/Header'
+import SocialLinks from '@/components/SocialLinks'
 import { EducatorSVG } from '@/components/illustrations/EducatorSVG'
 import { ExpertTeacherSVG } from '@/components/illustrations/ExpertTeacherSVG'
 import { ProjectionSVG } from '@/components/illustrations/ProjectionSVG'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
+import { pageMetadata } from '@/lib/metadata'
 
-import styles from './trainer.module.css'
+import styles from '@/styles/page.module.css'
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations('TrainerPage')
-  const locale = await getLocale();
+// Current positions run until today, so refresh the static page daily.
+export const revalidate = 86400
 
-  return {
-    title: t('meta.title'),
-    description: t('meta.desc'),
-    alternates: {
-      canonical: `/${locale}/trainer/`,
-      languages: {
-        'en': '/en/trainer/',
-        'fr': '/fr/trainer/',
-        'x-default': '/en/trainer/'
-      },
-    },
-  }
+type Props = { params: Promise<{ locale: string }> }
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'TrainerPage' })
+
+  return pageMetadata(locale, 'trainer/', t('meta.title'), t('meta.desc'))
 }
 
-async function TrainerPage() {
+async function TrainerPage({ params }: Props) {
+  const { locale } = await params
+  setRequestLocale(locale)
   const t = await getTranslations('TrainerPage')
-  const locale = await getLocale();
-  const experiences = await getExperiences(locale)
-  const feedbacks = await getFeedbacks(locale)
+  const experiences = getExperiences(locale)
+  const feedbacks = getFeedbacks(locale)
 
   const callURL = "https://cal.com/nathanael-cherrier/formation"
 
@@ -44,19 +43,7 @@ async function TrainerPage() {
           <Header />
           <h1 className={styles.title}>{t('title')}</h1>
           <div className={styles.socials}>
-            <Link href="https://linkedin.com/in/mindsers/" className={styles.socialLink}>
-              <svg xmlns="http://www.w3.org/2000/svg" height={30} viewBox="0 0 448 512">
-                <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
-              </svg>
-            </Link>
-            <Link
-              href="https://stackoverflow.com/users/3701067/mindsers/"
-              className={styles.socialLink}
-            >
-              <svg xmlns="http://www.w3.org/2000/svg" height={30} viewBox="0 0 384 512">
-                <path d="M290.7 311L95 269.7 86.8 309l195.7 41zm51-87L188.2 95.7l-25.5 30.8 153.5 128.3zm-31.2 39.7L129.2 179l-16.7 36.5L293.7 300zM262 32l-32 24 119.3 160.3 32-24zm20.5 328h-200v39.7h200zm39.7 80H42.7V320h-40v160h359.5V320h-40z" />
-              </svg>
-            </Link>
+            <SocialLinks networks={['linkedin', 'stackoverflow']} />
             <div className={styles.verticalSeparator} />
             <Link href={callURL} className="button">
               {t('callToAction1')}
@@ -84,36 +71,7 @@ async function TrainerPage() {
         <section className={styles.sectionLight}>
           <div className={styles.sectionResume}>
             <h2>{t('experience.title')}</h2>
-            {experiences.map((exp, index) => {
-              const start = new Date(exp.start)
-              const end = new Date(exp.end)
-
-              const interval = end.getTime() - start.getTime()
-              const months = Math.floor((interval / 1000 / 3600 / 24 / 30) % 12) + 1
-              const years = Math.floor(interval / 1000 / 3600 / 24 / 30 / 12)
-
-              return (
-                <div className={styles.sectionCard} key={index}>
-                  <h3>
-                    {exp.title} · {exp.company}
-                  </h3>
-                  <p className={styles.meta}>
-                    {formatDate(start, locale)} - {formatDate(end, locale)} ·{' '}
-                    {t('experience.duration', { years, months })}
-                  </p>
-                  {exp.description.map((paragraph, pIndex) => (
-                    <p key={pIndex}>{paragraph}</p>
-                  ))}
-                  <p>
-                    <span className={styles.skillLabel}>{t('experience.skills')}</span>{' '}
-                    {exp.skills.join(' · ')}
-                  </p>
-                </div>
-              )
-            })}
-            {experiences.length < 1 && (
-              <p className={styles.call2ActionText}>{t('experience.fallback')}</p>
-            )}
+            <ExperienceList namespace="TrainerPage" experiences={experiences} />
             <p className={styles.call2ActionText}>{t('experience.callToAction.text')}</p>
             <div className={styles.actions}>
               <Link href="https://linkedin.com/in/mindsers/" className="button inverse">
@@ -142,27 +100,7 @@ async function TrainerPage() {
         <section className={styles.sectionLight}>
           <div className={styles.feedbackSection}>
             <h2>{t('feedbacks.title')}</h2>
-            <div className={styles.threeColumnGrid}>
-              {feedbacks.map((feedback, fIndex) => (
-                <div
-                  className={styles.sectionCard}
-                  style={{ gridArea: `feedback${fIndex + 1}` }}
-                  key={fIndex}
-                >
-                  {feedback.text.map((peragraph, pIndex) => (
-                    <p key={pIndex}>{peragraph}</p>
-                  ))}
-                  <p className={styles.author}>
-                    <strong>
-                      {feedback.author} · {feedback.role}
-                    </strong>
-                  </p>
-                </div>
-              ))}
-            </div>
-            {feedbacks.length < 1 && (
-              <p className={styles.call2ActionText}>{t('feedbacks.fallback')}</p>
-            )}
+            <FeedbackGrid namespace="TrainerPage" feedbacks={feedbacks} />
           </div>
         </section>
         <Footer />
@@ -173,7 +111,7 @@ async function TrainerPage() {
 
 export default TrainerPage
 
-async function getExperiences(locale = 'en') {
+function getExperiences(locale: string): Experience[] {
   const needFrench = locale === 'fr'
   const conferenceSkillLabel = needFrench ? 'Conférences' : 'Talks'
   const workshopSkillLabel = needFrench ? 'Atelier' : 'Workshop'
@@ -198,8 +136,7 @@ async function getExperiences(locale = 'en') {
             coursSkillLabel,
             trainingSkillLabel
           ],
-          start: new Date(2024, 5).toISOString(),
-          end: new Date().toISOString(),
+          start: '2024-06',
         },
         {
           title: needFrench ? `Formateur React` : `React Trainer`,
@@ -220,8 +157,8 @@ async function getExperiences(locale = 'en') {
             coursSkillLabel,
             trainingSkillLabel
           ],
-          start: new Date(2022, 12).toISOString(),
-          end: new Date(2024, 8).toISOString(),
+          start: '2023-01',
+          end: '2024-09',
         },
         {
           title: `Javascript Trainer & Mentor`,
@@ -242,8 +179,8 @@ async function getExperiences(locale = 'en') {
             workshopSkillLabel,
             conferenceSkillLabel,
           ],
-          start: new Date(2017, 10).toISOString(),
-          end: new Date(2018, 7).toISOString(),
+          start: '2017-11',
+          end: '2018-08',
         },
         {
           title: needFrench ? `Formateur Javascript` : `JavaScript Trainer`,
@@ -269,13 +206,13 @@ async function getExperiences(locale = 'en') {
             coursSkillLabel,
             trainingSkillLabel
           ],
-          start: new Date(2017, 1).toISOString(),
-          end: new Date(2018, 0).toISOString(),
+          start: '2017-02',
+          end: '2018-01',
         },
       ]
 }
 
-async function getFeedbacks(locale = 'en') {
+function getFeedbacks(locale: string): Feedback[] {
   const needFrench = locale === 'fr'
 
   return [
@@ -313,11 +250,4 @@ async function getFeedbacks(locale = 'en') {
           role: `UX Designer`,
         },
       ]
-}
-
-function formatDate(date: Date, locale = 'fr') {
-  return date.toLocaleDateString(locale, {
-    month: 'short',
-    year: 'numeric',
-  })
 }

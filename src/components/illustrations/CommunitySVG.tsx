@@ -42,7 +42,7 @@ export function CommunitySVG() {
         <text
           x="315px"
           y="645px"
-          style={{ fontFamily: 'Playfair Display', fontWeight: 600, fontSize: 36, fill: 'white' }}
+          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: 'white' }}
         >
           {t('blog')}
         </text>
@@ -62,7 +62,7 @@ export function CommunitySVG() {
         <text
           x="215px"
           y="390px"
-          style={{ fontFamily: 'Playfair Display', fontWeight: 600, fontSize: 36, fill: '#222' }}
+          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: '#222' }}
         >
           {t('mailingList1')}
         </text>
@@ -70,7 +70,7 @@ export function CommunitySVG() {
         <text
           x="210px"
           y="430px"
-          style={{ fontFamily: 'Playfair Display', fontWeight: 600, fontSize: 36, fill: '#222' }}
+          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: '#222' }}
         >
           {t('mailingList2')}
         </text>
@@ -79,14 +79,14 @@ export function CommunitySVG() {
         <text
           x="470px"
           y="900px"
-          style={{ fontFamily: 'Playfair Display', fontWeight: 600, fontSize: 36, fill: 'white' }}
+          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: 'white' }}
         >
           {t('socialMedia1')}
         </text>
         <text
           x="495px"
           y="940px"
-          style={{ fontFamily: 'Playfair Display', fontWeight: 600, fontSize: 36, fill: 'white' }}
+          style={{ fontFamily: 'var(--font-playfair), serif', fontWeight: 600, fontSize: 36, fill: 'white' }}
         >
           {t('socialMedia2')}
         </text>

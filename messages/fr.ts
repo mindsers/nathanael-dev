@@ -12,7 +12,7 @@ const fr = {
           numérique et papier, réseaux sociaux, mail, etc).
         </p>
         <p>
-          Tout confondu, ce sont plus de douze mille personnes qui suivent mes aventures
+          Tout confondu, ce sont plus de quinze mille personnes qui suivent mes aventures
           d'entrepreneur tech et de développeur.
         </p>`,
       linkText: `Faire du marketing d'influence`,
@@ -36,7 +36,7 @@ const fr = {
           Swift et JavaScript.
         </p>
         <p>
-          Je suis maintenant <strong>Senior lead développeur freelance</strong> avec plus de +12
+          Je suis maintenant <strong>Senior lead développeur freelance</strong> avec plus de 12
           ans d'expérience professionnelle avec JavaScript et Swift.
         </p>`,
       linkText: "Je développe votre projet",
@@ -63,7 +63,14 @@ const fr = {
     },
   },
   Footer: {
-    copyright: "2022 Nathanaël Cherrier de MindsersIT. Tous droits réservés.",
+    copyright: "{year} Nathanaël Cherrier de MindsersIT. Tous droits réservés.",
+    cookies: "Gérer les cookies",
+  },
+  Consent: {
+    title: `Gestion des cookies`,
+    text: `J'aimerais utiliser les cookies de Google Analytics pour mesurer l'audience de ce site. Ils ne sont déposés que si vous acceptez, et vous pouvez changer d'avis à tout moment en bas de page.`,
+    accept: `Accepter`,
+    deny: `Refuser`,
   },
   DeveloperPage: {
     // title: `Un développeur fullstack spécialisé dans le développement frontend et mobile`,
@@ -135,7 +142,7 @@ const fr = {
           prestation clé en main budgétée dès le départ.
         </p>
       `,
-      callToAction: "Demander pour un devis gratuit",
+      callToAction: "Demander un devis gratuit",
       fallbackAction: "Réserver un appel gratuit"
     },
     experience: {
@@ -237,6 +244,13 @@ const fr = {
       callToAction: 'Réserver un appel gratuit',
     },
   },
+  CommunitySVG: {
+    socialMedia1: `abonnés sur`,
+    socialMedia2: `les réseaux`,
+    mailingList1: `abonnés à la`,
+    mailingList2: `newsletter`,
+    blog: `lecteurs du blog`,
+  },
   TrainerPage: {
     title:
       'Je transmets mon savoir-faire en JavaScript, K8s et Swift à vos équipes ou vos étudiants',
@@ -305,10 +319,9 @@ const fr = {
     experience: {
       title: 'Expériences Précédentes',
       callToAction: {
-        text: `Vous avez besoin d'un formateur ou d'un mentor pour vos équipes ? Je peux intervenir chez vous pour enseigner le JavaScript, Git, le développement mobile et les tecnologies DevOps.`,
+        text: `Vous avez besoin d'un formateur ou d'un mentor pour vos équipes ? Je peux intervenir chez vous pour enseigner le JavaScript, Git, le développement mobile et les technologies DevOps.`,
         button: 'Demander un devis !',
         fallback: 'En voir plus sur LinkedIn',
-        maltURL: 'https://www.malt.fr/profile/nathanaelcherrier',
       },
       skills: 'Compétences :',
       duration:

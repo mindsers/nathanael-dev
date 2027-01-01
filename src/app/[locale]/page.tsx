@@ -1,4 +1,4 @@
-import { getLocale, getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import Footer from '@/components/Footer'
 import ExpertSVG from '@/components/illustrations/ExpertSVG'
@@ -7,29 +7,23 @@ import ExperienceSVG from '@/components/illustrations/ExperienceSVG'
 import StickyHeader from '@/components/StickyHeader/sticky-header';
 import { rawHTMLDefaults } from '@/i18n/utils';
 import { Link } from '@/i18n/routing';
+import { pageMetadata } from '@/lib/metadata'
 
 import styles from './home.module.css'
 import { Metadata } from 'next'
 
-export async function generateMetadata(): Promise<Metadata> {
-  const t = await getTranslations('Home')
-  const locale = await getLocale();
+type Props = { params: Promise<{ locale: string }> }
 
-  return {
-    title: t('meta.title'),
-    description: t('meta.desc'),
-    alternates: {
-      canonical: `/${locale}/`,
-      languages: {
-        'en': '/en/',
-        'fr': '/fr/',
-        'x-default': '/en/'
-      },
-    },
-  }
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'Home' })
+
+  return pageMetadata(locale, '', t('meta.title'), t('meta.desc'))
 }
 
-async function HomePage() {
+async function HomePage({ params }: Props) {
+  const { locale } = await params
+  setRequestLocale(locale)
   const t = await getTranslations('Home')
 
   return (
@@ -38,10 +32,10 @@ async function HomePage() {
         <StickyHeader />
         <section className={styles.hero}>
           <div>
-            <p className={styles.title}>
+            <h1 className={styles.title}>
               Nathanaël Cherrier.
               <br /> {t('title')}
-            </p>
+            </h1>
           </div>
           <div>
             <ul className={styles.menu}>

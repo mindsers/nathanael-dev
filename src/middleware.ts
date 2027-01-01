@@ -4,6 +4,6 @@ import {routing} from './i18n/routing';
 export default createMiddleware(routing);
  
 export const config = {
-  // Match only internationalized pathnames
-  matcher: ['/', '/(fr|en)/:path*']
+  // Every page, with or without a locale, but not Next.js internals or files (which contain a dot)
+  matcher: ['/((?!_next|_vercel|.*/opengraph-image|.*\\..*).*)'],
 };
