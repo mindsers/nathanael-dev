@@ -40,20 +40,28 @@
 
 .socials {
   display: flex;
-  margin: 0 -0.65rem;
-  fill: currentColor;
+  flex-wrap: wrap;
+  gap: 0.25rem;
 }
 
 .socialLink {
   display: grid;
   place-items: center;
-  min-width: 2.75rem;
-  min-height: 2.75rem;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 50%;
+  color: var(--color);
+  fill: currentColor;
+}
+
+.socialLink:hover {
+  color: var(--background-color);
+  background: var(--color);
 }
 
 .socialLink svg {
-  height: 1.6rem;
-  width: auto;
+  width: 2rem;
+  height: 2rem;
 }
 
 /* Heading on the left, text on the right */
