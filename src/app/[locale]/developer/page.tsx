@@ -45,7 +45,6 @@ async function DeveloperPage({ params }: Props) {
           </div>
         </div>
       </header>
-      <Portfolio />
       <section className={styles.section}>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>
@@ -89,6 +88,7 @@ async function DeveloperPage({ params }: Props) {
           </p>
         </div>
       </section>
+      <Portfolio />
       <section className={styles.band}>
         <div>
           <h2>{t('feedbacks.title')}</h2>
