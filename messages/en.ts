@@ -188,7 +188,7 @@ const en = {
       `,
       text: `
         <p>
-          I've been developing iOS apps since the Objective-C days, and I switched to Swift when Apple released it. Today I build native iOS apps in Swift and native Android apps in Kotlin.
+          I've been developing iOS apps since the Objective-C days, and I switched to Swift when Apple released it. Today I build native iOS apps in Swift and native Android apps in Kotlin. For example, I've worked on the <strong>Euronews, Steply and European Converter</strong> apps.
         </p>
         <p>
           I really love Swift. It takes the best of Python, C++ and JavaScript, with all the Objective-C legacy. I like it so much that I decided to learn it for the backend too.

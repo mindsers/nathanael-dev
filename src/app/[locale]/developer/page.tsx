@@ -200,6 +200,7 @@ function getExperiences(locale: string): Experience[] {
         'Remix',
       ],
       start: '2023-02',
+      end: '2026-12',
     },
     {
       title: `Lead Software Engineer`,
@@ -315,21 +316,21 @@ function getFeedbacks(locale: string): Feedback[] {
     },
     {
       highlight: needFrench
-        ? `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`
-        : `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
+        ? `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`
+        : `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
       text: needFrench
         ? [
-            `"Nathanaël est un excellent collègue. Il réfléchit avant de se lancer dans le code, il contribue à la conception des idées et apporte des solutions techniques.`,
-            `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`,
-            `Ce fut un plaisir de travailler avec lui sur des projets de conception UX."`,
+            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
+            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
+            `Nathanaël sait s'adapter au client!"`,
           ]
         : [
-            `"Nathanaël is a great colleague. He thinks things through before leaping into code, he helps design ideas and brings technical solutions to the table.`,
-            `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
-            `It was a pleasure working with him on UX design projects."`,
+            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
+            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+            `Nathanaël knows how to adapt to the customer!"`,
           ],
-      author: `Marie`,
-      role: `Senior Product Designer`,
+      author: `Maëva`,
+      role: `CEO Travel & Food`,
     },
     {
       highlight: needFrench
@@ -363,6 +364,38 @@ function getFeedbacks(locale: string): Feedback[] {
           ],
       author: `Clementine`,
       role: `Software Engineer`,
+    },
+    {
+      highlight: needFrench
+        ? `Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?`
+        : `Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+      text: needFrench
+        ? [
+            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
+          ]
+        : [
+            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+          ],
+      author: `Sasha`,
+      role: `Frontend Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`
+        : `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
+      text: needFrench
+        ? [
+            `"Nathanaël est un excellent collègue. Il réfléchit avant de se lancer dans le code, il contribue à la conception des idées et apporte des solutions techniques.`,
+            `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`,
+            `Ce fut un plaisir de travailler avec lui sur des projets de conception UX."`,
+          ]
+        : [
+            `"Nathanaël is a great colleague. He thinks things through before leaping into code, he helps design ideas and brings technical solutions to the table.`,
+            `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
+            `It was a pleasure working with him on UX design projects."`,
+          ],
+      author: `Marie`,
+      role: `Senior Product Designer`,
     },
     {
       highlight: needFrench
@@ -402,20 +435,6 @@ function getFeedbacks(locale: string): Feedback[] {
     },
     {
       highlight: needFrench
-        ? `Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?`
-        : `Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
-      text: needFrench
-        ? [
-            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
-          ]
-        : [
-            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
-          ],
-      author: `Sasha`,
-      role: `Frontend Developer`,
-    },
-    {
-      highlight: needFrench
         ? `Une collaboration designer-développeur comme on en souhaite !`
         : `A designer-developer collaboration as we wish!`,
       text: needFrench
@@ -434,24 +453,6 @@ function getFeedbacks(locale: string): Feedback[] {
           ],
       author: `Sayuli`,
       role: `UX Designer`,
-    },
-    {
-      highlight: needFrench
-        ? `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`
-        : `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
-      text: needFrench
-        ? [
-            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
-            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
-            `Nathanaël sait s'adapter au client!"`,
-          ]
-        : [
-            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
-            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
-            `Nathanaël knows how to adapt to the customer!"`,
-          ],
-      author: `Maëva`,
-      role: `CEO Travel & Food`,
     },
   ]
 }

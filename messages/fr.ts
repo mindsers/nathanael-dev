@@ -189,7 +189,7 @@ const fr = {
       `,
       text: `
         <p>
-          Je développe des applications iOS depuis l'époque de l'Objective-C, et je suis passé à Swift quand Apple l'a sorti. Aujourd'hui, je conçois des applications iOS natives en Swift et des applications Android natives en Kotlin.
+          Je développe des applications iOS depuis l'époque de l'Objective-C, et je suis passé à Swift quand Apple l'a sorti. Aujourd'hui, je conçois des applications iOS natives en Swift et des applications Android natives en Kotlin. J'ai par exemple travaillé sur les applications <strong>Euronews, Steply et European Converter</strong>.
         </p>
         <p>
           J'aime vraiment beaucoup Swift. On y retrouve le meilleur de Python, du C++ et de JavaScript, avec tout l'héritage de l'Objective-C. Je l'aime tellement que j'ai décidé de l'apprendre aussi pour le backend.
