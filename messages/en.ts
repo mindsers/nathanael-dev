@@ -359,8 +359,8 @@ const en = {
     callToAction1: `Hire me as a trainer!`,
     teachingExpSection: {
       insight: `
-        <h2>External trainer in 3 higher education institutions</h2>
-        <p>Over 70 Bachelor of Science students trained</p>
+        <h2>External trainer in 4 higher education institutions</h2>
+        <p>Over 200 students trained, from second year to Master's level</p>
       `,
       text: `
         <p>

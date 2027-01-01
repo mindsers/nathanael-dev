@@ -355,8 +355,8 @@ const fr = {
     callToAction1: 'Me contacter pour un devis gratuit',
     teachingExpSection: {
       insight: `
-        <h2>Formateur dans 3 écoles supérieures d'informatique</h2>
-        <p>Plus de 70 étudiants formés en Bac +2 et Bac +3</p>
+        <h2>Formateur dans 4 écoles supérieures d'informatique</h2>
+        <p>Plus de 200 étudiants formés, de Bac +2 à Bac +5</p>
       `,
       text: `
         <p>

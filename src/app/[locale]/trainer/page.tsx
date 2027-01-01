@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 const courses: { id: string; places?: string }[] = [
-  { id: 'reactNative', places: 'École Hexagone, UCLy' },
+  { id: 'reactNative', places: 'IIM, École Hexagone, UCLy' },
   { id: 'react', places: 'UCLy' },
   { id: 'javascript', places: 'ORT Lyon, Econocom' },
   { id: 'docker', places: 'Econocom' },
@@ -149,6 +149,19 @@ function getExperiences(locale: string): Experience[] {
   return [
     {
       title: needFrench ? `Formateur React Native` : `React Native Trainer`,
+      company: `IIM School of Technology`,
+      description: needFrench
+        ? [
+            `J'apprends à des classes de 25 à 30 étudiants, en Bac +4 et Bac +5, à créer des applications mobiles avec React Native. Écriture des supports de cours, examens et évaluations.`,
+          ]
+        : [
+            `I teach classes of 25 to 30 Master's level students (4th and 5th year) how to build mobile apps with React Native. Writing of course materials, exams and assessments.`,
+          ],
+      skills: ['React Native', coursSkillLabel, trainingSkillLabel],
+      start: '2025-01',
+    },
+    {
+      title: needFrench ? `Formateur React Native` : `React Native Trainer`,
       company: `École Hexagone`,
       description: needFrench
         ? [
@@ -160,6 +173,7 @@ function getExperiences(locale: string): Experience[] {
           ],
       skills: ['React Native', 'Expo', coursSkillLabel, trainingSkillLabel],
       start: '2024-06',
+      end: '2026-06',
     },
     {
       title: needFrench ? `Formateur React` : `React Trainer`,
