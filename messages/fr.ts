@@ -215,6 +215,23 @@ const fr = {
         </p>
       `,
     },
+    aiSection: {
+      insight: `
+        <h2>L'IA : je construis des agents, et je travaille avec</h2>
+        <p>Agents IA sur mesure et développement assisté par IA</p>
+      `,
+      text: `
+        <p>
+          Pour moi, un agent IA, c'est un deuxième frontend : le même backend, mais d'autres besoins. La pagination, par exemple, aide l'utilisateur et gêne souvent l'agent. Je conçois donc l'API pour les deux.
+        </p>
+        <p>
+          Pour obtenir des réponses justes, je confie tout ce que je peux à des <strong>outils déterministes</strong> plutôt qu'au modèle. J'ai aussi travaillé avec le RAG, MCP, les évaluations et le fine-tuning. J'utilise surtout Claude Opus et Sonnet, avec AWS Bedrock AgentCore.
+        </p>
+        <p>
+          L'IA m'aide aussi à coder et à préparer mes décisions de CTO, mais je relis tout et c'est moi qui décide. J'ai créé <omh>oh my harness</omh> pour lancer des agents sans leur ouvrir toute ma machine, et <tom>Tokens On Me</tom> pour partager un accès à l'IA avec un budget plafonné.
+        </p>
+      `,
+    },
     TJMSection: {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>

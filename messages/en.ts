@@ -214,6 +214,23 @@ const en = {
         </p>
       `,
     },
+    aiSection: {
+      insight: `
+        <h2>AI: I build agents, and I work with them</h2>
+        <p>Custom AI agents and AI-assisted development</p>
+      `,
+      text: `
+        <p>
+          To me, an AI agent is a second frontend: same backend, different needs. Pagination, for example, helps the user and often gets in the agent's way. So I design the API for both.
+        </p>
+        <p>
+          To get accurate answers, I hand everything I can to <strong>deterministic tools</strong> rather than to the model. I've also worked with RAG, MCP, evaluations and fine-tuning. I mostly use Claude Opus and Sonnet, with AWS Bedrock AgentCore.
+        </p>
+        <p>
+          AI also helps me code and prepare my decisions as a CTO, but I review everything and I'm the one who decides. I created <omh>oh my harness</omh> to run agents without giving them my whole machine, and <tom>Tokens On Me</tom> to share access to AI with a capped budget.
+        </p>
+      `,
+    },
     TJMSection: {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>

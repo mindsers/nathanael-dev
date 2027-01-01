@@ -57,6 +57,24 @@ async function DeveloperPage({ params }: Props) {
           {t.rich('mobileSection.text', rawHTMLDefaults)}
         </div>
       </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('aiSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('aiSection.text', {
+            ...rawHTMLDefaults,
+            omh: name => (
+              <Link className={styles.textLink} href="https://ohmyharness.sh/">
+                {name}
+              </Link>
+            ),
+            tom: name => (
+              <Link className={styles.textLink} href="https://tokens-on.me/">
+                {name}
+              </Link>
+            ),
+          })}
+        </div>
+      </section>
       <section className={styles.band}>
         <div>
           <h2>{t('experience.title')}</h2>
