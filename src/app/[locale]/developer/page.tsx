@@ -64,7 +64,7 @@ async function DeveloperPage({ params }: Props) {
           <div className={styles.cta}>
             <p>{t('experience.callToAction.text')}</p>
             <div className={styles.actions}>
-              <Link href="https://linkedin.com/in/mindsers/" className="button inverse">
+              <Link href="https://linkedin.com/in/mindsers/" className="button inverse outline">
                 {t('experience.callToAction.fallback')}
               </Link>
               <Link href={callURL} className="button inverse">
@@ -82,7 +82,7 @@ async function DeveloperPage({ params }: Props) {
             <Link className={'button'} href={'https://mindsers.it/'}>
               {t('TJMSection.callToAction')}
             </Link>
-            <Link className={'button'} href={callURL}>
+            <Link className={'button outline'} href={callURL}>
               {t('TJMSection.fallbackAction')}
             </Link>
           </p>
@@ -120,10 +120,10 @@ function getExperiences(locale: string): Experience[] {
       company: `Steply`,
       description: needFrench
         ? [
-            `Direction technique et développement de la plateforme Steply composé d'une application mobile native et de différents service web géré via Docker et Kubernetes.`,
+            `Direction technique et développement de la plateforme : des applications mobiles natives et plusieurs services web, le tout sur Docker et Kubernetes.`,
           ]
         : [
-            `Design and development of Steply. The full platform is composed of native mobile applications and sereval web services running on kubernetes`,
+            `Design and development of Steply: native mobile applications and several web services running on Kubernetes.`,
           ],
       skills: [
         'Swift',
@@ -141,7 +141,7 @@ function getExperiences(locale: string): Experience[] {
       company: `Ferpection`,
       description: needFrench
         ? [
-            ` Dévelopement de la plateforme de recherche en test utilisateur ansi que les outils interne avec les technos: ES6+, ReactJS, VictoryJS`,
+            `Développement de la plateforme de recherche utilisateur et des outils internes, en React.`,
           ]
         : [
             `Built the frontend of the user research platform and some of the internal tools used at Ferpection.`,
@@ -162,16 +162,12 @@ function getExperiences(locale: string): Experience[] {
       company: `Econocom`,
       description: needFrench
         ? [
-            `Dev : Référent mobilité et technologies Javascript du centre de service Econocom,
-            j'interviens sur les phases de conception, de chiffrage, d'architecture et de
-            développement des projets iOS et des projets front/back/full Javascript.`,
-            `DevOps: Mise en place des plateformes d'intégration / déploiement continue.
-            Automatisation des tâches. Accompagnement des développeurs sur les technologies Git,
-            Docker, GitLab CI, etc...`,
+            `Référent mobile et JavaScript du centre de service. J'intervenais sur la conception, le chiffrage, l'architecture et le développement des projets.`,
+            `Côté DevOps, j'ai mis en place l'intégration et le déploiement continus, et accompagné les développeurs sur Git, Docker et GitLab CI.`,
           ]
         : [
-            `Dev : Mobility and Javascript technologies referent at the Econocom service center, I work on the design, costing, architecture and development phases of iOS projects and front/back/full Javascript projects.`,
-            `DevOps: Implementation of continuous integration / deployment platforms. Automation of tasks. Support for developers on Git, Docker, GitLab CI technologies, etc...`,
+            `Go-to person for mobile and JavaScript at the service center. I worked on the design, costing, architecture and development of projects.`,
+            `On the DevOps side, I set up continuous integration and deployment, and helped developers with Git, Docker and GitLab CI.`,
           ],
       skills: ['Angular', 'Swift', 'Objective-C', architectureSkillLabel, 'JavaScript'],
       start: '2015-11',
@@ -182,13 +178,10 @@ function getExperiences(locale: string): Experience[] {
       company: `Winciel`,
       description: needFrench
         ? [
-            `Développement de modules Php, C, M.Access, Vb, autour de la solution principale
-            vendu par l'entreprise. Développement d'applications spécifiques pour certains
-            clients. Co-développement sur un projet concernant le création d'un système embarqué
-            pour les chaudières d'immeuble.`,
+            `Modules autour du logiciel de l'entreprise, applications pour certains clients, et un système embarqué pour des chaudières d'immeuble.`,
           ]
         : [
-            `Development of Php, C, M.Access, Vb modules, around the main solution sold by the company. Development of specific applications for certain customers. Co-development on a project concerning the creation of an embedded system for building boilers.`,
+            `Modules for the company's main software, applications for specific customers, and an embedded system for boilers in apartment buildings.`,
           ],
       skills: ['PHP', 'JavaScript', 'Java', 'C11', 'Python'],
       start: '2013-08',
@@ -198,17 +191,8 @@ function getExperiences(locale: string): Experience[] {
       title: `Web Developer, Web Designer`,
       company: `Crédit Agricole`,
       description: needFrench
-        ? [
-            `Déploiement et amélioration du site dédiée aux sociétaires. Création du site
-            https://societaire-reunion.fr`,
-            `Création d'une bibliothèque de bannière publicitaire, de site web en collaboration
-            avec le service marketing, d'affiche publicitaire destinées a l'impression.
-            Modification et participation à la vie du site https://ca-reunion.fr`,
-          ]
-        : [
-            `Deployment and improvement of the site dedicated to members. Creation of the website https://societaire-reunion.fr`,
-            `Creation of a library of advertising banners, websites in collaboration with the marketing department, advertising posters intended for printing. Modification and participation in the life of the site https://ca-reunion.fr`,
-          ],
+        ? [`Création du site des sociétaires, bannières web et affiches avec le service marketing.`]
+        : [`Built the members' website, and made web banners and posters with the marketing team.`],
       skills: ['PHP', 'JavaScript', 'WordPress', 'Photoshop', 'InDesign'],
       start: '2012-02',
       end: '2013-03',

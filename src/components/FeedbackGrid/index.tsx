@@ -42,7 +42,7 @@ function Reviews({ feedbacks }: { feedbacks: Feedback[] }) {
         <figure className={styles.review} key={fIndex}>
           <blockquote>
             {feedback.text.map((paragraph, pIndex) => (
-              <p key={pIndex}>{paragraph}</p>
+              <p key={pIndex}>{paragraph.replace(/^"|"$/g, '')}</p>
             ))}
           </blockquote>
           <figcaption>

@@ -16,6 +16,10 @@
   align-items: start;
 }
 
+.group > * {
+  min-width: 0;
+}
+
 .group + .group {
   margin-top: clamp(4rem, 8vw, 7rem);
 }
@@ -66,6 +70,7 @@
 }
 
 .tech {
+  position: relative; /* keeps .srOnly inside the swipe row */
   display: block;
   margin-top: 0.6rem;
   color: var(--muted);
@@ -176,9 +181,22 @@
   }
 }
 
+/* On a phone, each group is a row to swipe instead of a very long column. */
 @media (max-width: 560px) {
   .projects {
-    grid-template-columns: minmax(0, 1fr);
+    display: flex;
+    gap: 1rem;
+    margin: 0 calc(-1 * var(--gutter));
+    padding: 0 var(--gutter);
+    overflow-x: auto;
+    scroll-padding: 0 var(--gutter);
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+  }
+
+  .projects li {
+    flex: 0 0 82%;
+    scroll-snap-align: start;
   }
 
   .wide .visual {

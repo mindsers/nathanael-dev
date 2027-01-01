@@ -19,11 +19,7 @@ export function Header() {
       </Link>
       <nav className={styles.menu}>
         {SERVICE_PAGES.map(page => (
-          <Link
-            key={page}
-            href={`/${page}/`}
-            aria-current={page === current ? 'page' : undefined}
-          >
+          <Link key={page} href={`/${page}/`} aria-current={page === current ? 'page' : undefined}>
             {t(`menu.${page}`)}
           </Link>
         ))}
@@ -37,7 +33,8 @@ export function Header() {
         </Link>
       </div>
       <Link href={BOOKING[current ?? 'developer']} className={`button ${styles.book}`}>
-        {t('book')}
+        <span className={styles.long}>{t(current === 'mentor' ? 'bookMentor' : 'book')}</span>
+        <span className={styles.short}>{t('bookShort')}</span>
       </Link>
     </header>
   )

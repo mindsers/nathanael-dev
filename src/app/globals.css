@@ -105,9 +105,15 @@ a {
   border-color: #fff;
 }
 
-.button.inverse:hover {
+.button.inverse:hover,
+.button.inverse.outline {
   color: #fff;
   background: transparent;
+}
+
+.button.inverse.outline:hover {
+  color: #0a0a0a;
+  background: #fff;
 }
 
 @media (prefers-reduced-motion: reduce) {

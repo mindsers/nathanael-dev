@@ -24,6 +24,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return pageMetadata(locale, 'trainer/', t('meta.title'), t('meta.desc'))
 }
 
+const courses: { id: string; places?: string }[] = [
+  { id: 'reactNative', places: 'École Hexagone, UCLy' },
+  { id: 'react', places: 'UCLy' },
+  { id: 'javascript', places: 'ORT Lyon, Econocom' },
+  { id: 'docker', places: 'Econocom' },
+  { id: 'native' },
+  { id: 'git' },
+]
+
 async function TrainerPage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
@@ -64,6 +73,19 @@ async function TrainerPage({ params }: Props) {
         </div>
       </section>
       <section className={styles.section}>
+        <div>
+          <h2>{t('courses.title')}</h2>
+          <dl className={styles.courses}>
+            {courses.map(({ id, places }) => (
+              <div key={id}>
+                <dt>{t(`courses.${id}`)}</dt>
+                <dd>{places ?? t('courses.onRequest')}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </section>
+      <section className={styles.section}>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>{t.rich('topicSection.insight', rawHTMLDefaults)}</div>
           {t.rich('topicSection.text', rawHTMLDefaults)}
@@ -76,7 +98,7 @@ async function TrainerPage({ params }: Props) {
           <div className={styles.cta}>
             <p>{t('experience.callToAction.text')}</p>
             <div className={styles.actions}>
-              <Link href="https://linkedin.com/in/mindsers/" className="button inverse">
+              <Link href="https://linkedin.com/in/mindsers/" className="button inverse outline">
                 {t('experience.callToAction.fallback')}
               </Link>
               <Link href={callURL} className="button inverse">
@@ -101,6 +123,14 @@ async function TrainerPage({ params }: Props) {
         <div>
           <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="TrainerPage" feedbacks={feedbacks} />
+          <div className={styles.cta}>
+            <p>{t('feedbacks.callToAction.text')}</p>
+            <div className={styles.actions}>
+              <Link className="button inverse" href={callURL}>
+                {t('feedbacks.callToAction.button')}
+              </Link>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -122,7 +152,7 @@ function getExperiences(locale: string): Experience[] {
       company: `École Hexagone`,
       description: needFrench
         ? [
-            `Formateur React Native pour des classes de Bac +3. Ecriture des supports de cours. Examens & évaluation des notions acquises.`,
+            `Formateur React Native pour des classes de Bac +3. Écriture des supports de cours, examens et évaluations.`,
           ]
         : [
             `React Native Trainer for Bachelor of Science (Computer Science) students.
@@ -136,7 +166,7 @@ function getExperiences(locale: string): Experience[] {
       company: `UCLy`,
       description: needFrench
         ? [
-            `Formateur React.js et React Native pour des classes de Bac +2 et Bac +3. Ecriture des supports de cours. Examens & évaluation des notions acquises.`,
+            `Formateur React.js et React Native pour des classes de Bac +2 et Bac +3. Écriture des supports de cours, examens et évaluations.`,
           ]
         : [
             `React and React Native Trainer for Associate of Science and Bachelor of Science (Computer Science) students.
@@ -151,8 +181,7 @@ function getExperiences(locale: string): Experience[] {
       company: `Econocom`,
       description: needFrench
         ? [
-            `Rataché à la direction technique du centre de service lyonnais, je participais à la formation continue 
-                des développeurs via des atelier, mini-conférence, contenu technique et des formation organisé autour des sujets lié au JavaScript, à l'intégration continue, etc`,
+            `Rattaché à la direction technique du centre de service lyonnais, je formais les développeurs au JavaScript et à l'intégration continue, avec des ateliers, des mini-conférences et du contenu technique.`,
           ]
         : [
             `I was in charge of helping developers learn and grow in their expertise using workshops, technical content and training about JavaScript, continuous integration, etc.`,
@@ -173,12 +202,10 @@ function getExperiences(locale: string): Experience[] {
       company: `ORT Lyon`,
       description: needFrench
         ? [
-            `Formateur d'une classe de 14 élèves en 3Csi (Concepteur de systèmes d’Information -
-              Bac +3). Ecriture des supports de cours. Examens & évaluation des notions acquises.`,
+            `Formateur d'une classe de 14 élèves en 3CSI (Concepteur de systèmes d'information, Bac +3). Écriture des supports de cours, examens et évaluations.`,
           ]
         : [
-            `Trainer of a class of 14 students in Bachelor of Science (Computer Science).
-            Writing of course materials. Reviews & evaluation of acquired knowledge.`,
+            `Trainer of a class of 14 students in Bachelor of Science (Computer Science). Writing of course materials. Reviews & evaluation of acquired knowledge.`,
           ],
       skills: [
         'Javascript ES3-5',

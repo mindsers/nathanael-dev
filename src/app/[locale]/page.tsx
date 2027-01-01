@@ -28,11 +28,8 @@ export default async function HomePage({ params }: Props) {
     <main>
       <section className={styles.hero}>
         <h1>
-          <span>
-            {t('title1')}
-            <Image className={styles.face} src={portrait} alt="" priority sizes="260px" />
-          </span>{' '}
-          <span>{t('title2')}</span>
+          {t('title')}
+          <Image className={styles.face} src={portrait} alt="" priority sizes="260px" />
         </h1>
         <div className={styles.heroText}>
           <p>{t('intro')}</p>

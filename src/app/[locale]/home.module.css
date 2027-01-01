@@ -12,11 +12,7 @@
   font-size: clamp(3.1rem, 10.5vw, 10.5rem);
   line-height: 0.98;
   letter-spacing: -0.035em;
-  text-wrap: wrap;
-}
-
-.hero h1 span {
-  display: block;
+  text-wrap: balance;
 }
 
 .face {
@@ -87,7 +83,7 @@
   @media (prefers-reduced-motion: no-preference) {
     .quote p {
       color: transparent;
-      background: linear-gradient(to bottom, var(--band-color) 45%, #5a5a5a 55%) 0 100% / 100% 220%;
+      background: linear-gradient(to bottom, var(--band-color) 45%, #8c8c8c 55%) 0 100% / 100% 220%;
       background-clip: text;
       animation: light-up linear both;
       animation-timeline: view();

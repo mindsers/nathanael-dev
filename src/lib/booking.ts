@@ -1,3 +1,5 @@
+export const EMAIL = 'hello@mindsers.it'
+
 const CAL = 'https://cal.com/nathanael-cherrier'
 
 export const BOOKING = {

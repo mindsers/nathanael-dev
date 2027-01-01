@@ -1,8 +1,7 @@
 const fr = {
   Home: {
-    title1: `Développeur dans l'âme.`,
-    title2: `CTO de métier.`,
-    intro: `Je suis Nathanaël Cherrier, CEO et CTO du studio MindsersIT à Lyon. J'aide les entreprises à construire leurs applications web et mobiles, et les développeurs à progresser.`,
+    title: `Je code depuis 2005 et j'aime toujours ça.`,
+    intro: `Moi, c'est Nathanaël. Je dirige MindsersIT, un studio de développement à Lyon, et je code encore moi-même. Si vous avez une app à construire ou une équipe à former, on peut en parler.`,
     book: `Réserver un appel gratuit`,
     seePortfolio: `Voir mon portfolio`,
     meta: {
@@ -10,45 +9,45 @@ const fr = {
       desc: `Nathanaël est un ingénieur logiciel passionné de code, d'entrepreneuriat et de café.`,
     },
     quote: {
-      text: `« Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ? »`,
+      text: `« Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ? »`,
       author: `Sasha, Frontend Developer`,
     },
     services: {
-      title: `Travaillons ensemble`,
+      title: `Ce que je peux faire pour vous`,
       developer: {
         name: `Développeur`,
-        text: `Je crée votre app web ou mobile, seul ou avec votre équipe.`,
+        text: `Votre app web ou mobile, en partant de zéro ou avec votre équipe.`,
         price: `700 € par jour`,
       },
       trainer: {
         name: `Formateur`,
-        text: `J'enseigne JavaScript, le mobile et le DevOps aux équipes et aux étudiants.`,
+        text: `Du JavaScript au DevOps, dans une école ou chez vous.`,
         price: `dès 70 € HT par heure`,
       },
       mentor: {
         name: `Mentor`,
-        text: `J'accompagne les développeurs : technique, carrière et business.`,
+        text: `Pour les devs qui ont une question et personne à qui la poser.`,
         price: `100 € la séance`,
       },
       influencer: {
         name: `Influenceur`,
-        text: `Je présente votre marque à une communauté de plus de 15k geeks.`,
-        price: `dès 50 €`,
+        text: `Votre marque devant plus de 15 000 geeks qui aiment le café.`,
+        price: `sur devis`,
       },
     },
     about: {
-      title: `Je code depuis 2005`,
+      title: `Comment j'en suis arrivé là`,
       text: `<p>
-          Depuis, j'ai navigué entre le back et le front, le web et le mobile, le logiciel de bureau et l'embarqué.
-          J'ai été développeur, lead technique et CTO, en ESN comme en startup.
+          Je suis passé par une banque, un éditeur de logiciels, une ESN et des startups. J'ai fait des sites, des apps iOS
+          et même un système embarqué pour des chaudières d'immeuble. En chemin, je suis devenu lead, puis CTO.
         </p>
         <p>
-          Aujourd'hui, je dirige MindsersIT, mon studio de développement. Je garde les mains dans le code, et c'est cette double expérience que je mets au service de vos projets.
+          Aujourd'hui, je dirige mon propre studio. Je code toujours, je donne des cours, et je bois beaucoup de café.
         </p>`,
     },
     contact: {
       title: `Un projet en tête ?`,
-      text: `Racontez-le-moi en quelques minutes. L'appel est gratuit et vous parlez directement avec moi.`,
+      text: `Choisissez un créneau et on en discute. C'est gratuit, et c'est moi au bout du fil.`,
     },
   },
   Portfolio: {
@@ -56,36 +55,38 @@ const fr = {
     technologies: `Technologies :`,
     saas: {
       title: `Produits SaaS`,
-      text: `Un SaaS est une application complète, qu'on utilise en ligne et souvent par abonnement. Il faut gérer les comptes, protéger les données et faire tourner le service tous les jours.`,
-      unitae: `Une application de gestion pour les assemblées de Témoins de Jéhovah : territoires, programmes des réunions, rapports et tableau d'affichage. Elle est open source, avec une version hébergée par abonnement.`,
-      tokens: `Un service pour partager un budget IA avec une classe ou un prestataire. Chacun utilise Claude Code, Codex ou Gemini CLI avec son propre plafond, sans jamais voir la clé API.`,
-      cellier: `Une application web installable pour gérer son garde-manger et ses réserves d'urgence. On scanne ses courses, et elle prévient avant les dates de péremption.`,
-      ferpection: `Une plateforme pour tester des sites et des applications auprès de vrais utilisateurs. J'y ai été lead software engineer de 2018 à 2023. Elle a depuis été vendue à UNGUESS.`,
+      text: `Un SaaS, c'est un logiciel qu'on utilise dans son navigateur, souvent avec un abonnement. Le plus dur commence après la mise en ligne : il y a des comptes et des données à protéger, et il faut que ça marche tous les matins.`,
+      unitae: `Des assemblées de Témoins de Jéhovah s'en servent pour gérer leurs territoires, leurs réunions et leurs rapports. Le code est ouvert : on peut l'héberger soi-même ou prendre un abonnement.`,
+      tokens: `Vos élèves ou votre prestataire ont besoin de Claude Code, Codex ou Gemini CLI ? Vous leur ouvrez un budget plafonné, sans donner votre clé API.`,
+      cellier: `On scanne ses courses en les rangeant, et l'appli prévient avant que le yaourt ne soit périmé. Elle suit aussi les réserves d'urgence.`,
+      ferpection: `On y testait des sites et des applis avec de vrais utilisateurs. J'y ai été lead software engineer de 2018 à 2023. Depuis, Ferpection a été vendue à UNGUESS.`,
     },
     sites: {
       title: `Sites web`,
-      text: `Un site web présente une activité ou publie du contenu. On vient surtout pour lire : il doit être clair, rapide, bien référencé et facile à mettre à jour.`,
-      travelAndFood: `Le blog d'une styliste et photographe culinaire, en français et en anglais. Il réunit ses recettes, ses récits de voyage et ses livres.`,
-      blog: `Mon blog sur le code, le business et la vie de freelance, avec des articles, des formations et une newsletter.`,
-      mindsersit: `Le site de mon studio de développement : ses offres, ses produits et ses clients.`,
-      kortek: `Le site vitrine de ma holding, un family office né dans la tech.`,
-      codes: `Une page unique qui réunit mes projets et mes réseaux, pour le lien de mes profils.`,
+      text: `Ici, on vient surtout pour lire. Un site doit s'ouvrir vite, se trouver sur Google et pouvoir être mis à jour sans appeler un développeur.`,
+      travelAndFood: `Des recettes, des voyages et les livres d'une styliste et photographe culinaire. Le site existe en français et en anglais.`,
+      blog: `J'y écris sur le code, le business et la vie de freelance. Et sur le café, forcément.`,
+      mindsersit: `Le site de mon studio de développement, avec nos offres et nos produits.`,
+      kortek: `Le site de ma holding. Il dit qui on est et dans quoi on investit.`,
+      codes: `La page derrière le lien de mes profils. Mes projets y sont presque tous.`,
     },
     cli: {
       title: `Outils CLI`,
-      text: `Un outil CLI s'utilise en tapant des commandes dans un terminal, sans interface graphique. Il s'adresse surtout aux développeurs, pour automatiser leur travail.`,
-      ohmyharness: `Un outil open source qui lance un agent de code IA dans un environnement isolé, avec ses règles et ses outils déjà en place. Chaque session a sa propre branche, à relire avant de la garder.`,
-      configfile: `Un outil open source qui garde ses fichiers de configuration dans un dépôt Git et les installe sur toutes ses machines, sous macOS et Linux.`,
+      text: `Des programmes sans fenêtre ni bouton, qu'on lance en tapant une commande dans un terminal. Ça parle surtout aux développeurs.`,
+      ohmyharness: `Pour lancer un agent IA sur son code sans lui ouvrir toute sa machine. Il travaille dans un conteneur, sur sa propre branche, et on relit avant de garder quoi que ce soit.`,
+      configfile: `Vos fichiers de configuration vivent dans un dépôt Git, et configfile les remet à leur place sur chaque nouvelle machine (macOS ou Linux).`,
     },
     games: {
       title: `Jeux vidéo`,
-      text: `Un jeu vidéo ne répond pas à un besoin, il fait vivre une expérience. Le code y compte autant que l'image, le son et le rythme. Ces deux jeux sont en cours de développement.`,
-      daysWeKept: `Un jeu PC contemplatif en 2D isométrique. On se promène dans Paris, on prend des photos et on compose son carnet de voyage, sans score ni mission.`,
-      quietEmpire: `Un jeu mobile d'investissement immobilier, sur la carte du monde réel. On acquiert des parcelles, on les aménage, et on parcourt son territoire à pied.`,
+      text: `Un jeu, c'est du code, mais aussi du dessin, du son et beaucoup d'essais. Ces deux-là sont encore en développement.`,
+      daysWeKept: `On flâne dans Paris, on prend des photos, on garde un ticket de métro et on colle le tout dans son carnet de voyage. Il n'y a rien à gagner.`,
+      quietEmpire: `Un jeu d'investissement immobilier sur la vraie carte. On achète des parcelles, on les aménage, et il faut sortir marcher pour jouer.`,
     },
   },
   Header: {
     book: `Réserver un appel`,
+    bookMentor: `Réserver une séance`,
+    bookShort: `Réserver`,
     language: `Langue`,
     menu: {
       mentor: "Mentor",
@@ -98,6 +99,7 @@ const fr = {
     },
   },
   Footer: {
+    menu: `Pied de page`,
     copyright: "{year} Nathanaël Cherrier de MindsersIT. Tous droits réservés.",
     cookies: "Gérer les cookies",
     legal: `Mentions légales et confidentialité`,
@@ -168,7 +170,7 @@ const fr = {
   },
   DeveloperPage: {
     // title: `Un développeur fullstack spécialisé dans le développement frontend et mobile`,
-    title: "Je transforme vos idées les plus folles en apps inspirantes et performantes",
+    title: `Je crée des applications web et mobiles, de l'idée à la mise en ligne`,
     meta: {
       title: "Nathanaël Cherrier – Sénior Lead Développeur, Codeur freelance, fan de Swift et JavaScript",
       desc: "Nathanaël est un ingénieur logiciel, passionné de code qui peut vous aider à construire tout ce que vous voulez en utilisant les technologies web et mobile. Demandez votre devis !",
@@ -176,37 +178,32 @@ const fr = {
     callToAction1: "Réserver un appel gratuit",
     mobileSection: {
       insight: `
-        <h2>+10 applications iOS développées pour des entreprises leaders de leur industrie</h2>
-        <p>Maîtrise du développement d'applications iOS et Android</p>
+        <h2>+10 applications iOS développées pour des entreprises connues</h2>
+        <p>iOS et Android</p>
       `,
       text: `
         <p>
-          Développeur d'application pour iOS depuis l'époque de l'Objective-C, je conçois maintenant des applications iOS natives en Swift 
-          ainsi que des applications Android natives en Kotlin.
+          Je fais des applications iOS depuis l'époque de l'Objective-C. Aujourd'hui, j'écris en Swift pour iOS et en Kotlin pour Android.
         </p>
         <p>
-          Selon les besoins et les contraintes de votre projet, je peux utiliser React Native comme technologie alternative. 
+          Si votre projet s'y prête, je peux aussi partir sur React Native.
         </p>
         <p>
-          Malgré tout, dans beaucoup de cas, je vous conseillerais l'utilisation de langages et solutions natives comme Swift ou Kotlin. 
-          Notamment pour des applications qui ont besoin de performance ou d'interaction avec des composants spécifiques du système.
+          Mais pour une application qui doit être très rapide, ou qui se sert beaucoup du téléphone lui-même, je vous conseillerai presque toujours le natif.
         </p>
       `,
     },
     webSection: {
       insight: `
         <h2>Plus de 12 ans d'expérience</h2>
-        <p>Maîtrise du développement JavaScript backend et frontend</p>
+        <p>JavaScript, côté serveur et côté navigateur</p>
       `,
       text: `
         <p>
-          Je <strong>conçois, développe et maintiens des applications JavaScript depuis 2015</strong> et l'avènement du tsunami
-          ES6 dans le monde du web. Je suis habitué à travailler autant sur des sites web simples utilisant du VanillaJS
-          que d'énormes applications React/Angular qui supportent des contraintes de trafic importantes.
+          Je <strong>travaille avec JavaScript depuis 2015</strong>, l'année où ES6 a tout changé. J'ai fait des petits sites sans aucun framework et de grosses applications React ou Angular avec beaucoup de trafic.
         </p>
         <p>
-          Je pense que JavaScript est le langage le plus polyvalent qui permet de répondre à la plupart des besoins de mes clients.
-          C'est pour cela que j'ai choisi de le maîtriser autant au front qu'au back.
+          C'est le langage qui répond à la plupart des besoins de mes clients. Je l'utilise donc autant au front qu'au back.
         </p>
       `,
     },
@@ -219,30 +216,22 @@ const fr = {
       `,
       text: `
         <p>
-          Grâce à mes expériences en tant que CTO, VP of Engineering, Tech Lead et Lead développeur,
-          je suis capable de m'adapter à vos besoins, qu'ils soient stratégiques ou de production.
+          J'ai été CTO, VP of Engineering, tech lead et lead développeur. Je peux donc vous aider à décider quoi construire, ou simplement m'y mettre et coder.
         </p>
         <p>
-          Besoin d'un consultant capable de soutenir vos équipes de développement ?
-          Je suis disponible pour des missions de développement web, de développement mobile, 
-          d'accompagnement à la croissance, de structuration d'équipe, etc. En régie, 
-          à un TJM de 700 € négociable.
+          Vous avez déjà une équipe ? Je la rejoins en régie pour du web, du mobile, ou pour vous aider à la structurer et à la faire grandir. Mon TJM est de 700 €, négociable.
         </p>
         <p>
-          Vous n'avez pas d'équipe Tech interne ou vous préférez passer par une équipe externe experte ?
-          Vos besoins concernent la mise en place de votre site e-commerce, le développement d'un plugin 
-          métier pour votre CMS, le développement d'un site présentant votre activité ou la conception 
-          d'une application SaaS complète. Mon studio de développement web peut vous proposer une 
-          prestation clé en main budgétée dès le départ.
+          Vous n'avez pas d'équipe tech ? Mon studio s'occupe de tout, avec un budget fixé dès le départ : un site, une boutique en ligne, un plugin pour votre CMS ou un SaaS complet.
         </p>
       `,
       callToAction: "Demander un devis gratuit",
       fallbackAction: "Réserver un appel gratuit"
     },
     experience: {
-      title: "Expériences Précédentes",
+      title: `Où j'ai travaillé`,
       callToAction: {
-        text: `Vous avez besoin d'une application ou d'un site web ? Je peux vous aider à construire vos prochains projets.`,
+        text: `Un site ou une application à construire ? Racontez-moi.`,
         button: "Réserver un appel gratuit",
         fallback: "En voir plus sur LinkedIn",
       },
@@ -255,8 +244,8 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: "Quelques avis",
       callToAction: {
-        text: "Rejoignez mes clients et mes collaborateurs satisfaits. Travaillons ensemble !",
-        button: "Prendre RDV gratuitement pour en parler",
+        text: `Vous avez lu les avis, il ne reste plus qu'à se parler.`,
+        button: `Réserver un appel gratuit`,
       },
     },
   },
@@ -269,7 +258,7 @@ const fr = {
     callToAction: `Faisons du marketing d'influence ensemble !`,
     brands: {
       title: "Marques partenaires",
-      description: `J'ai travaillé avec des marques qui sont leaders dans leur industrie sur des contrats ponctuels ou à long terme.`,
+      description: `Des marques que vous connaissez sûrement, pour une seule publication ou sur plusieurs mois.`,
       callToAction: "Ajoutez votre logo à la liste",
     },
     pricing: {
@@ -325,15 +314,15 @@ const fr = {
     },
     engagementSection: {
       insight: `
-        <h2>3 niveaux d'engagement</h2>
-        <p>Une communauté indépendante des médias sociaux</p>
+        <h2>3 façons de toucher ma communauté</h2>
+        <p>Les réseaux, le blog et la newsletter</p>
       `,
       text: `
         <p>
-          Ma communauté est construite sur un entonnoir d'acquisition qui garantit le plus de valeur aux membres les plus engagés. Il est conçu pour fonctionner sur trois niveaux et vous permettre de savoir où vous devez faire de la publicité en fonction de vos besoins.
+          Beaucoup de gens me découvrent sur les réseaux. Certains viennent ensuite lire le blog, et les plus fidèles s'abonnent à la newsletter.
         </p>
         <p>
-          Chaque niveau a son propre niveau d'engagement, une gamme de prix publicitaire et un ensemble d'actions qui aident ses membres à naviguer vers le niveau supérieur.
+          Plus on avance, moins il y a de monde, mais plus les gens sont attentifs. Les prix ne sont pas les mêmes non plus. Dites-moi ce que vous voulez promouvoir et je vous dirai où le faire.
         </p>
       `,
       callToAction: 'Réserver un appel gratuit',
@@ -347,8 +336,7 @@ const fr = {
     blog: `lecteurs du blog`,
   },
   TrainerPage: {
-    title:
-      'Je transmets mon savoir-faire en JavaScript, K8s et Swift à vos équipes ou vos étudiants',
+    title: `J'apprends à coder à vos équipes et à vos étudiants`,
     meta: {
       title: 'Nathanaël Cherrier – Formateur JavaScript, K8s et Swift expérimenté',
       desc: `Nathanaël est un ingénieur logiciel animé par l'envie de partager son savoir grâce à des formations techniques.`,
@@ -357,51 +345,54 @@ const fr = {
     teachingExpSection: {
       insight: `
         <h2>Formateur dans 3 écoles supérieures d'informatique</h2>
-        <p>Plus de 70 étudiants formés en Bac +2 et Bac +3</p>
+        <p>Plus de 70 étudiants formés en Bac +2 et Bac +3</p>
       `,
       text: `
         <p>
-          Avec de nombreuses années d'expérience à former des étudiants ou des employés de grand groupe, 
-          je pense être le formateur qui saura faire progresser votre organisation.
+          J'ai formé des étudiants, et aussi des développeurs dans un grand groupe.
         </p>
         <p>
-          Mes cours sont accessibles à tous. Ils sont axés sur le savoir-faire avec des exercices pratiques
-          pour vous faire apprendre en faisant plutôt qu'en essayant de vous rappeler ce que j'ai pu raconter dans mon monologue.
+          Dans mes cours, on pratique beaucoup. On retient mieux ce qu'on a fait soi-même que ce que j'ai pu raconter dans mon monologue.
         </p>
       `,
     },
+    courses: {
+      title: `Ce que j'enseigne`,
+      reactNative: `React Native`,
+      react: `React`,
+      javascript: `JavaScript`,
+      docker: `Docker et CI/CD`,
+      native: `Swift et Kotlin`,
+      git: `Git et Kubernetes`,
+      onRequest: `sur demande`,
+    },
     topicSection: {
       insight: `
-        <h2>Plus de 10 ans d'expérience</h2>
-        <p>Maîtrise du développement web fullstack et mobile</p>
+        <h2>Plus de 12 ans d'expérience</h2>
+        <p>Web, mobile et DevOps</p>
       `,
       text: `
         <p>
-          Je conçois, développe et maintiens des applications JavaScript depuis 2015 et l'avènement du tsunami
-          ES6 dans le monde du web. Je sais comment fonctionnent les technologies web et je pourrais les enseigner à vos équipes ou à vos étudiants.
+          Je travaille avec JavaScript depuis 2015. J'enseigne ce que j'utilise dans mes propres projets, avec les bugs qui vont avec.
         </p>
         <p>
-          Avant de commencer à coder pour le web, je développais des applications mobiles avec Objective-C, Swift, Kotlin et React Native.
-          Je serais ravi de pouvoir former vos collaborateurs à ces technologies mobiles.
+          Côté mobile, j'ai développé avec Objective-C, Swift, Kotlin et React Native, et je peux former vos équipes à tout ça.
         </p>
         <p>
-          Grâce à mes années d'expérience en tant que CTO de startup, je peux aussi enseigner certaines technologies DevOps.
-          Par exemple, Docker et Kubernetes, ou encore Git et les pipelines d'intégration continue.
+          J'ai aussi été CTO de startup, alors je peux vous parler de Git, de Docker, de Kubernetes et d'intégration continue.
         </p>
       `,
     },
     TJMSection: {
       insight: `
-        <h2>Des tarifs adaptés à vos besoins en formation</h2>
+        <h2>Combien ça coûte</h2>
       `,
       text: `
         <p>
-          Êtes-vous une école supérieure qui cherche un nouveau formateur ? 
-          Ou plutôt une entreprise qui souhaite former ses employés sur un sujet spécifique ?
+          Ça dépend surtout de qui vous êtes : une école qui cherche un intervenant, ou une entreprise qui veut former ses employés sur un sujet précis.
         </p>
         <p>
-          Ces situations ont chacune leurs propres défis et enjeux. 
-          Je saurais m'adapter et vous proposer un budget correspondant à vos besoins spécifiques de formation.
+          Dites-moi ce qu'il vous faut et je vous fais un devis.
         </p>
         <h3>Tarifs indicatifs :</h3>
         <ul>
@@ -412,9 +403,9 @@ const fr = {
       callToAction: 'Demander un devis gratuit',
     },
     experience: {
-      title: 'Expériences Précédentes',
+      title: `Où j'ai enseigné`,
       callToAction: {
-        text: `Vous avez besoin d'un formateur ou d'un mentor pour vos équipes ? Je peux intervenir chez vous pour enseigner le JavaScript, Git, le développement mobile et les technologies DevOps.`,
+        text: `JavaScript, Git, mobile ou DevOps : je peux venir former vos équipes chez vous.`,
         button: 'Demander un devis !',
         fallback: 'En voir plus sur LinkedIn',
       },
@@ -424,6 +415,10 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des expériences pour l'instant. Réessayer plus tard. ⚠️`,
     },
     feedbacks: {
+      callToAction: {
+        text: `Un cours à donner, une équipe à former ? Dites-moi le sujet et le niveau du groupe.`,
+        button: `Demander un devis gratuit`,
+      },
       more: `Lire les {count} autres avis`,
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: 'Quelques avis',
@@ -431,86 +426,67 @@ const fr = {
   },
   MentorPage: {
     // title: `Un développeur sénior, serial entrepreneur à qui tu peux demander conseil`,
-    title: `J'aide les développeurs à améliorer leur technique, leur carrière et leur business`,
+    title: `Un développeur sénior à qui tu peux demander conseil`,
     meta: {
       title: 'Nathanaël Cherrier – Mentor et coach pour les développeurs entrepreneurs',
       desc: 'Nathanaël est un ingénieur logiciel expérimenté qui coache les développeurs sur leur technique, leur carrière et leur business',
     },
-    callToAction1: 'Réserver un call de 30 min',
+    callToAction1: `Réserver 30 min (100 €)`,
     teachingExpSection: {
       insight: `
-        <h2>Formateur, Développeur, Entrepreneur</h2>
-        <p>Plus de 10 ans d'expérience et 3 sociétés lancées</p>
+        <h2>Formateur, développeur, entrepreneur</h2>
+        <p>Plus de 12 ans d'expérience et 3 sociétés lancées</p>
       `,
       text: `
         <p>
-          Au cours de ma carrière, j'ai été amené à occuper beaucoup de postes même 
-          si mon expertise principale est la conception d'applications web ou mobiles. J'ai commencé
-          en tant que développeur junior chez un éditeur de logiciel mais j'ai également exploré 
-          les ESN puis les startups où je me suis attardé au point d'en créer moi-même. 
-          Dans ces boîtes, j'ai été développeur, lead développeur, développeur sénior, lead technique, directeur technique (CTO), etc.
+          J'ai commencé développeur junior chez un éditeur de logiciels. J'ai ensuite connu les ESN, puis les startups, et j'ai fini par en créer moi-même. En route, j'ai été sénior, lead, puis CTO.
         </p>
         <p>
-          En parallèle de mes emplois salariés, j'ai rapidement monté plusieurs types d'entreprises : 
-          une activité de développeur freelance, des boutiques e-commerce, de la création de contenu, 
-          une marque de vêtement, du marketing d'influence, de l'édition de livres,
-          une activité de formateur indépendant, une startup tech à impact, etc.
+          À côté de mes emplois, j'ai lancé pas mal de choses : du freelance, des boutiques e-commerce, une marque de vêtements, des livres, du marketing d'influence, des formations, une startup à impact…
         </p>
         <p>
-          Aujourd'hui je ne suis plus salarié. J'ai fermé des boîtes et abandonné des activités. 
-          Je me suis concentré sur quelques activités seulement et je vis de celles-ci.
+          Aujourd'hui, je ne suis plus salarié. J'ai fermé des boîtes, abandonné des activités, et je vis de celles que j'ai gardées.
         </p>
         <p>
-          C'est de <strong>cette expérience riche et variée que je fais profiter les développeurs</strong> qui ont besoin de conseil
-          que ce soit pour améliorer leur technique, réfléchir à leur carrière ou même explorer des possibilités d'émancipation grâce à l'entrepreneuriat.
+          <strong>Tout ça peut te servir</strong>, que tu veuilles progresser en technique, réfléchir à ta carrière ou te mettre à ton compte.
         </p>
       `,
     },
     topicSection: {
       insight: `
-        <h2>L'expérience d'un développeur sénior à la demande</h2>
-        <p>Un serial entrepreneur disponible pour discuter business et finance</p>
+        <h2>Un développeur sénior quand tu en as besoin</h2>
+        <p>Et un entrepreneur pour parler business et finance</p>
       `,
       text: `
         <p>
-          Une des situations les plus frustrantes que j'ai connues en entreprise, c'est de sentir que j'ai besoin d'un conseil pour une situation spécifique et de ne pas avoir de développeur sénior auprès de qui aller chercher ce conseil.
+          En entreprise, j'ai souvent eu besoin d'un conseil sans avoir de développeur sénior à qui le demander. C'est très frustrant.
         </p>
         <p>
-          Depuis que je suis à mon compte, cette situation arrive encore plus souvent qu'avant ! Les entrepreneurs souffrent de la solitude dans leur travail.
+          Depuis que je suis à mon compte, ça m'arrive encore plus souvent ! On est vite seul quand on entreprend.
         </p>
         <p>
-          Je propose de devenir ce développeur sénior ou cet entrepreneur avec qui tu pourras discuter 
-          de ton problème. Sans forcément te dire exactement quoi faire, 
-          mon idée est d'utiliser mon expérience pour t'aider à réfléchir, te permettre de changer 
-          d'angle de réflexion et au maximum t'aider à résoudre tes problèmes.
-        </p>
-        <p>
-          Avec moi tu pourras parler programmation, infra et architecture logicielle, freelance, 
-          évolution de carrière, SaaS, finance personnelle, levée de fond, café et même de guitare.
+          Alors je te propose d'être cette personne. Je ne te dirai pas toujours quoi faire, mais je te poserai des questions et je te raconterai comment ça s'est passé pour moi.
         </p>
       `,
     },
+    topics: {
+      title: `On peut parler de`,
+      list: `programmation, architecture, infra, freelance, évolution de carrière, SaaS, finances perso, levée de fonds, café et même guitare.`,
+    },
     TJMSection: {
       insight: `
-        <h2>Des séances de mentoring ponctuelles</h2>
-        <p>Un suivi sur la durée jusqu'à 6 mois</p>
+        <h2>Une séance, ou un suivi jusqu'à 6 mois</h2>
       `,
       text: `
         <p>
-          En fonction de votre situation ou des problèmes que vous cherchez à résoudre, votre besoin en mentorat 
-          ne sera pas le même. Avez-vous besoin d'une seule séance pour répondre à une question simple 
-          ou plutôt d'un suivi sur la durée ?
-        </p>
-        <p>
-          Je propose donc une formule à la carte où il est possible de réserver 30 min en fonction 
-          de vos besoins et puis une formule "régulière" mensualisée qui permet d'échanger régulièrement pour faire un suivi :
+          Si tu as une question précise, une séance de 30 min suffit souvent. Si tu préfères avancer avec quelqu'un dans la durée, il y a des formules au mois :
         </p>
         <ul>
-          <li>Mentorat à la carte (1 séance quand vous le souhaitez) : 100€ / séance</li>
+          <li>Mentorat à la carte (1 séance quand tu le souhaites) : 100€ / séance</li>
           <li>Mentorat régulier (4 séances par mois pendant 1 à 6 mois) : à partir de 250€ / mois</li>
           <li>Mentorat régulier++ (14 séances par mois pendant 1 à 6 mois) : à partir de 700€ / mois</li>
         </ul>
-        <p>Même si vous pensez avoir besoin d'un mentorat régulier, la première séance que nous faisons ensemble doit obligatoirement être une séance à la carte.</p>
+        <p>Dans tous les cas, on commence par une séance à la carte. Comme ça, on voit si le courant passe.</p>
       `,
       callToAction: 'Réserver une première séance',
     },
@@ -519,7 +495,7 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: `Qu'en pensent les développeurs ?`,
       callToAction: {
-        text: 'Rejoignez les développeurs satisfaits qui ont profité du mentorat avec moi.',
+        text: 'Une question qui traîne ? Viens avec, on la regarde ensemble.',
         button: 'Prendre RDV pour une première séance',
       },
     },

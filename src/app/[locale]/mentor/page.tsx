@@ -64,6 +64,12 @@ async function MentorPage({ params }: Props) {
           {t.rich('topicSection.text', rawHTMLDefaults)}
         </div>
       </section>
+      <section className={styles.section}>
+        <div className={styles.topics}>
+          <h2>{t('topics.title')}</h2>
+          <p>{t('topics.list')}</p>
+        </div>
+      </section>
       <section className={styles.band}>
         <div>
           <h2>{t('feedbacks.title')}</h2>

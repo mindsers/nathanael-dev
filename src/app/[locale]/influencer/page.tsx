@@ -85,6 +85,27 @@ async function InfluencerPage({ params }: Props) {
           </div>
         </div>
       </header>
+      <section className={styles.band}>
+        <div>
+          <h2>{t('brands.title')}</h2>
+          <p>{t('brands.description')}</p>
+          <ul className={styles.brandGrid}>
+            {brands.map(({ name, logo }) => (
+              <li key={name}>
+                <span className={styles.logoTile}>
+                  <Image src={logo} alt="" />
+                </span>
+                {name}
+              </li>
+            ))}
+            <li>
+              <Link href={quoteURL} className={styles.logoTile}>
+                {t('brands.callToAction')}
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
       <section className={styles.section}>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>
@@ -110,27 +131,6 @@ async function InfluencerPage({ params }: Props) {
               {t('engagementSection.callToAction')}
             </Link>
           </p>
-        </div>
-      </section>
-      <section className={styles.band}>
-        <div>
-          <h2>{t('brands.title')}</h2>
-          <p>{t('brands.description')}</p>
-          <ul className={styles.brandGrid}>
-            {brands.map(({ name, logo }) => (
-              <li key={name}>
-                <span className={styles.logoTile}>
-                  <Image src={logo} alt="" />
-                </span>
-                {name}
-              </li>
-            ))}
-            <li>
-              <Link href={quoteURL} className={styles.logoTile}>
-                {t('brands.callToAction')}
-              </Link>
-            </li>
-          </ul>
         </div>
       </section>
       <section className={styles.section}>

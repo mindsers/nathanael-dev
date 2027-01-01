@@ -23,8 +23,7 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
           color: 'white',
         }}
       >
-        <div style={{ fontSize: 88 }}>{t('title1')}</div>
-        <div style={{ fontSize: 88 }}>{t('title2')}</div>
+        <div style={{ fontSize: 88 }}>{t('title')}</div>
         <div style={{ fontSize: 40, marginTop: 48, color: '#b9b9b9' }}>Nathanaël Cherrier</div>
       </div>
     ),
