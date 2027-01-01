@@ -264,6 +264,8 @@ const en = {
       fallback: `⚠️ Unable to show the experience list currently. Retry later. ⚠️`,
     },
     feedbacks: {
+      full: `Read more`,
+      close: `Close`,
       more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to show the feedback list currently. Retry later. ⚠️`,
       title: `Some feedback`,
@@ -430,6 +432,8 @@ const en = {
       fallback: `⚠️ Unable to show the experience list currently. Retry later. ⚠️`,
     },
     feedbacks: {
+      full: `Read more`,
+      close: `Close`,
       callToAction: {
         text: `Need someone for a course or a team? Tell me the topic and the level of the group.`,
         button: `Ask for a quote`,
@@ -531,6 +535,8 @@ const en = {
       callToAction: `Book your first session`,
     },
     feedbacks: {
+      full: `Read more`,
+      close: `Close`,
       more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to display feedback at the moment. Please try again later. ⚠️`,
       title: `What do developers think?`,

@@ -109,7 +109,6 @@ async function DeveloperPage({ params }: Props) {
       <Portfolio />
       <section className={styles.band}>
         <div>
-          <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="DeveloperPage" feedbacks={feedbacks} />
           <div className={styles.cta}>
             <p>{t('feedbacks.callToAction.text')}</p>
@@ -249,21 +248,9 @@ function getFeedbacks(locale: string): Feedback[] {
 
   return [
     {
-      text: needFrench
-        ? [
-            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
-            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
-            `Nathanaël sait s'adapter au client!"`,
-          ]
-        : [
-            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
-            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
-            `Nathanaël knows how to adapt to the customer!"`,
-          ],
-      author: `Maëva`,
-      role: `CEO Travel & Food`,
-    },
-    {
+      highlight: needFrench
+        ? `Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité.`
+        : `Nathanaël is a developer like no other: passionate, precise, and very mature.`,
       text: needFrench
         ? [
             `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
@@ -279,62 +266,9 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Software Engineer`,
     },
     {
-      text: needFrench
-        ? [
-            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
-          ]
-        : [
-            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
-          ],
-      author: `Sasha`,
-      role: `Frontend Developer`,
-    },
-    {
-      text: needFrench
-        ? [
-            `"Nathanaël est une personne passionnée par son métier, pédagogue et très
-            sympathique. J'ai travaillé avec lui sur plusieurs projets. Il témoigne d'une
-            grande curiosité, même en design.`,
-            `Son calme, ses connaissances approfondies et sa bonne humeur en font un collègue
-            apprécié.`,
-            `Une collaboration designer-développeur comme on en souhaite !"`,
-          ]
-        : [
-            `"Nathanaël is a person passionate about his job, a teacher and very friendly. I worked with him on several projects. He shows great curiosity, even in design.`,
-            `His calm, in-depth knowledge and good humor make him a valued colleague.`,
-            `A designer-developer collaboration as we wish!"`,
-          ],
-      author: `Sayuli`,
-      role: `UX Designer`,
-    },
-    {
-      text: needFrench
-        ? [
-            `"Nathanaël est un développeur passionné avec un très haut niveau d'exigence et des
-            capacités hors norme. J'ai été ravi de travailler avec lui."`,
-          ]
-        : [
-            `"Nathanaël is a passionate developer with very high standards and exceptional abilities. I was delighted to work with him."`,
-          ],
-      author: `Antonio`,
-      role: `Senior Developer`,
-    },
-    {
-      text: needFrench
-        ? [
-            `"Un honneur d’avoir pu travailler avec lui. Une personne avec qui j’ai énormément appris.`,
-            `Que cela soit sur le plan technique ou organisationnel, Nathanael m’a fait évoluer.`,
-            `Une personne très professionnelle qui va au bout de ses missions et que j’ai eu plaisir à rencontrer et qui enrichit une équipe. Toujours de bons conseils pour aller de l’avant sur un projet."`,
-          ]
-        : [
-            `"An honor to have been able to work with him. A person with whom I learned a lot.`,
-            `Whether on a technical or organizational level, Nathanaël made me evolve.`,
-            `A very professional person who goes to the end of his missions and whom I had the pleasure of meeting and who enriches a team. Always good advice to move forward on a project."`,
-          ],
-      author: `Paul`,
-      role: `Backend Developer`,
-    },
-    {
+      highlight: needFrench
+        ? `Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`
+        : `Working with Nathanaël is an immense pleasure: curious, passionate, guarantor of good practices, he pushes an entire team to its best.`,
       text: needFrench
         ? [
             `"Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`,
@@ -350,6 +284,9 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Lead Developer`,
     },
     {
+      highlight: needFrench
+        ? `Je recommande complètement Nathanael, il est pour moi, un véritable atout au sein d’une équipe.`
+        : `I wholeheartedly recommend Nathanaël; he is, in my opinion, a true asset to any team.`,
       text: needFrench
         ? [
             `"Nathanael, au delà de ses compétences techniques, a la capacité à comprendre les enjeux business du produit et à les intégrer dans sa réflexion pour développer en prenant en compte l’ensemble des besoins clients/ utilisateurs mais aussi les enjeux liés à l’entreprise. Il sait prendre du recul sur son travail et notamment le faire challenger par les utilisateurs afin de l’améliorer en continu.`,
@@ -369,6 +306,56 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Head of Operation`,
     },
     {
+      highlight: needFrench
+        ? `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`
+        : `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+      text: needFrench
+        ? [
+            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
+            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
+            `Nathanaël sait s'adapter au client!"`,
+          ]
+        : [
+            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
+            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+            `Nathanaël knows how to adapt to the customer!"`,
+          ],
+      author: `Maëva`,
+      role: `CEO Travel & Food`,
+    },
+    {
+      highlight: needFrench
+        ? `Nathanaël est un développeur passionné avec un très haut niveau d'exigence et des capacités hors norme.`
+        : `Nathanaël is a passionate developer with very high standards and exceptional abilities.`,
+      text: needFrench
+        ? [
+            `"Nathanaël est un développeur passionné avec un très haut niveau d'exigence et des
+            capacités hors norme. J'ai été ravi de travailler avec lui."`,
+          ]
+        : [
+            `"Nathanaël is a passionate developer with very high standards and exceptional abilities. I was delighted to work with him."`,
+          ],
+      author: `Antonio`,
+      role: `Senior Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?`
+        : `Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+      text: needFrench
+        ? [
+            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
+          ]
+        : [
+            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+          ],
+      author: `Sasha`,
+      role: `Frontend Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`
+        : `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
       text: needFrench
         ? [
             `"Nathanaël est un excellent collègue. Il réfléchit avant de se lancer dans le code, il contribue à la conception des idées et apporte des solutions techniques.`,
@@ -384,6 +371,27 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Senior Product Designer`,
     },
     {
+      highlight: needFrench
+        ? `Que cela soit sur le plan technique ou organisationnel, Nathanael m’a fait évoluer.`
+        : `Whether on a technical or organizational level, Nathanaël made me evolve.`,
+      text: needFrench
+        ? [
+            `"Un honneur d’avoir pu travailler avec lui. Une personne avec qui j’ai énormément appris.`,
+            `Que cela soit sur le plan technique ou organisationnel, Nathanael m’a fait évoluer.`,
+            `Une personne très professionnelle qui va au bout de ses missions et que j’ai eu plaisir à rencontrer et qui enrichit une équipe. Toujours de bons conseils pour aller de l’avant sur un projet."`,
+          ]
+        : [
+            `"An honor to have been able to work with him. A person with whom I learned a lot.`,
+            `Whether on a technical or organizational level, Nathanaël made me evolve.`,
+            `A very professional person who goes to the end of his missions and whom I had the pleasure of meeting and who enriches a team. Always good advice to move forward on a project."`,
+          ],
+      author: `Paul`,
+      role: `Backend Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `C'est une personne à l'écoute, qui prend le temps de comprendre vos besoins afin de produire les systèmes/fonctionnalités qui y répondent au mieux.`
+        : `He is a great listener who takes the time to understand your needs in order to deliver systems and features that best meet them.`,
       text: needFrench
         ? [
             `"J'ai eu le plaisir de travailler avec Nathanaël durant quelques mois au sein de l'entreprise Ferpection.`,
@@ -397,6 +405,27 @@ function getFeedbacks(locale: string): Feedback[] {
           ],
       author: `Clara`,
       role: `UX Research Consultant`,
+    },
+    {
+      highlight: needFrench
+        ? `Une collaboration designer-développeur comme on en souhaite !`
+        : `A designer-developer collaboration as we wish!`,
+      text: needFrench
+        ? [
+            `"Nathanaël est une personne passionnée par son métier, pédagogue et très
+            sympathique. J'ai travaillé avec lui sur plusieurs projets. Il témoigne d'une
+            grande curiosité, même en design.`,
+            `Son calme, ses connaissances approfondies et sa bonne humeur en font un collègue
+            apprécié.`,
+            `Une collaboration designer-développeur comme on en souhaite !"`,
+          ]
+        : [
+            `"Nathanaël is a person passionate about his job, a teacher and very friendly. I worked with him on several projects. He shows great curiosity, even in design.`,
+            `His calm, in-depth knowledge and good humor make him a valued colleague.`,
+            `A designer-developer collaboration as we wish!"`,
+          ],
+      author: `Sayuli`,
+      role: `UX Designer`,
     },
   ]
 }

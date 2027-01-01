@@ -121,7 +121,6 @@ async function TrainerPage({ params }: Props) {
       </section>
       <section className={styles.band}>
         <div>
-          <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="TrainerPage" feedbacks={feedbacks} />
           <div className={styles.cta}>
             <p>{t('feedbacks.callToAction.text')}</p>
@@ -244,6 +243,9 @@ function getFeedbacks(locale: string): Feedback[] {
 
   return [
     {
+      highlight: needFrench
+        ? `Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`
+        : `Very pedagogical, he knew how to supervise me during my internship, and allowed me to develop my skills quickly and efficiently.`,
       text: needFrench
         ? [
             `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
@@ -259,6 +261,9 @@ function getFeedbacks(locale: string): Feedback[] {
       role: `Software Engineer`,
     },
     {
+      highlight: needFrench
+        ? `Nathanaël est une personne passionnée par son métier, pédagogue et très sympathique.`
+        : `Nathanaël is a person passionate about his job, a teacher and very friendly.`,
       text: needFrench
         ? [
             `"Nathanaël est une personne passionnée par son métier, pédagogue et très

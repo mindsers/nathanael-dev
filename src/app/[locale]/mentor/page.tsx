@@ -72,7 +72,6 @@ async function MentorPage({ params }: Props) {
       </section>
       <section className={styles.band}>
         <div>
-          <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="MentorPage" feedbacks={feedbacks} />
           <div className={styles.cta}>
             <p>{t('feedbacks.callToAction.text')}</p>
@@ -106,6 +105,9 @@ function getFeedbacks(locale: string): Feedback[] {
 
   return [
     {
+      highlight: needFrench
+        ? `Ces discussions sont toujours enrichissantes et me permettent d’affiner mon expertise.`
+        : `These discussions are always enriching and help me refine my expertise.`,
       text: needFrench
         ? [
             `"J’ai eu le plaisir d’échanger avec Nathanaël Cherrier sur des sujets tech passionnants : 1/ le choix des technologies les plus adaptées à mon projet, 2/ l’architecture logicielle et ses impacts sur la scalabilité, 3/ aligner le code à 100 % avec les besoins du client. Ces discussions sont toujours enrichissantes et me permettent d’affiner mon expertise. Être entouré de développeurs qualifiés et bienveillants, c’est une vraie force pour progresser continuellement."`,
@@ -117,6 +119,9 @@ function getFeedbacks(locale: string): Feedback[] {
       role: 'Freelance Developer',
     },
     {
+      highlight: needFrench
+        ? `Je trouve que tu as su cerner la posture dans laquelle je suis dans l’équipe et l’environnement actuel.`
+        : `I feel that you were able to understand my current role within the team and the surrounding environment.`,
       text: needFrench
         ? [
             `"J’ai beaucoup apprécié la session de mentoring. Je trouve que tu as su cerner la posture dans laquelle je suis dans l’équipe et l’environnement actuel."`,

@@ -265,6 +265,8 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des expériences pour l'instant. Réessayer plus tard. ⚠️`,
     },
     feedbacks: {
+      full: `Lire la suite`,
+      close: `Replier`,
       more: `Lire les {count} autres avis`,
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: "Quelques avis",
@@ -446,6 +448,8 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des expériences pour l'instant. Réessayer plus tard. ⚠️`,
     },
     feedbacks: {
+      full: `Lire la suite`,
+      close: `Replier`,
       callToAction: {
         text: `Un cours à donner, une équipe à former ? Dites-moi le sujet et le niveau du groupe.`,
         button: `Demander un devis gratuit`,
@@ -529,6 +533,8 @@ const fr = {
       callToAction: 'Réserver une première séance',
     },
     feedbacks: {
+      full: `Lire la suite`,
+      close: `Replier`,
       more: `Lire les {count} autres avis`,
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: `Qu'en pensent les développeurs ?`,
