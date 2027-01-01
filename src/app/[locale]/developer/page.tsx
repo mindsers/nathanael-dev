@@ -14,6 +14,9 @@ import styles from '@/styles/page.module.css'
 // Current positions run until today, so refresh the static page daily.
 export const revalidate = 86400
 
+// Most posts exist in one language only, so the links are in the messages too.
+const ARTICLES = ['first', 'second', 'third'] as const
+
 type Props = { params: Promise<{ locale: string }> }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -73,6 +76,29 @@ async function DeveloperPage({ params }: Props) {
               </Link>
             ),
           })}
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>
+            <h2>{t('articles.title')}</h2>
+            <p>{t('articles.text')}</p>
+          </div>
+          <ul className={styles.articles}>
+            {ARTICLES.map(id => (
+              <li key={id}>
+                <a href={t(`articles.${id}.url`)}>
+                  <strong>{t(`articles.${id}.name`)}</strong>
+                  <span>{t(`articles.${id}.text`)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a className={styles.textLink} href="https://mindsers.blog/">
+              {t('articles.all')}
+            </a>
+          </p>
         </div>
       </section>
       <section className={styles.band}>
@@ -249,26 +275,8 @@ function getFeedbacks(locale: string): Feedback[] {
   return [
     {
       highlight: needFrench
-        ? `Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité.`
-        : `Nathanaël is a developer like no other: passionate, precise, and very mature.`,
-      text: needFrench
-        ? [
-            `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
-            `En ne perdant jamais de vue les bonnes pratiques, il permet à toute l'équipe d'atteindre un code de qualité, et d'utiliser au mieux tous les outils.`,
-            `Ressource pour toute l'équipe et même pour d'autres équipes, il prend le temps de toujours faire bien, et a à cœur la réussite des projets."`,
-          ]
-        : [
-            `"Nathanaël is a developer like no other: passionate, precise, and very mature. Very pedagogical, he knew how to supervise me during my internship, and allowed me to develop my skills quickly and efficiently.`,
-            `By never losing sight of good practices, he allows the whole team to achieve quality code, and to make the best use of all the tools.`,
-            `A resource for the whole team and even for other teams, he takes the time to always do well, and takes the success of projects to heart."`,
-          ],
-      author: `Clementine`,
-      role: `Software Engineer`,
-    },
-    {
-      highlight: needFrench
-        ? `Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`
-        : `Working with Nathanaël is an immense pleasure: curious, passionate, guarantor of good practices, he pushes an entire team to its best.`,
+        ? `Excellent développeur iOS et JS, n'hésitez pas à lire son blog qui est une pépite technique.`
+        : `Excellent iOS and JS developer, do not hesitate to read his blog which is a technical nugget.`,
       text: needFrench
         ? [
             `"Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`,
@@ -307,21 +315,21 @@ function getFeedbacks(locale: string): Feedback[] {
     },
     {
       highlight: needFrench
-        ? `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`
-        : `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+        ? `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`
+        : `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
       text: needFrench
         ? [
-            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
-            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
-            `Nathanaël sait s'adapter au client!"`,
+            `"Nathanaël est un excellent collègue. Il réfléchit avant de se lancer dans le code, il contribue à la conception des idées et apporte des solutions techniques.`,
+            `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`,
+            `Ce fut un plaisir de travailler avec lui sur des projets de conception UX."`,
           ]
         : [
-            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
-            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
-            `Nathanaël knows how to adapt to the customer!"`,
+            `"Nathanaël is a great colleague. He thinks things through before leaping into code, he helps design ideas and brings technical solutions to the table.`,
+            `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
+            `It was a pleasure working with him on UX design projects."`,
           ],
-      author: `Maëva`,
-      role: `CEO Travel & Food`,
+      author: `Marie`,
+      role: `Senior Product Designer`,
     },
     {
       highlight: needFrench
@@ -340,35 +348,21 @@ function getFeedbacks(locale: string): Feedback[] {
     },
     {
       highlight: needFrench
-        ? `Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?`
-        : `Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+        ? `Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité.`
+        : `Nathanaël is a developer like no other: passionate, precise, and very mature.`,
       text: needFrench
         ? [
-            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
+            `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
+            `En ne perdant jamais de vue les bonnes pratiques, il permet à toute l'équipe d'atteindre un code de qualité, et d'utiliser au mieux tous les outils.`,
+            `Ressource pour toute l'équipe et même pour d'autres équipes, il prend le temps de toujours faire bien, et a à cœur la réussite des projets."`,
           ]
         : [
-            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+            `"Nathanaël is a developer like no other: passionate, precise, and very mature. Very pedagogical, he knew how to supervise me during my internship, and allowed me to develop my skills quickly and efficiently.`,
+            `By never losing sight of good practices, he allows the whole team to achieve quality code, and to make the best use of all the tools.`,
+            `A resource for the whole team and even for other teams, he takes the time to always do well, and takes the success of projects to heart."`,
           ],
-      author: `Sasha`,
-      role: `Frontend Developer`,
-    },
-    {
-      highlight: needFrench
-        ? `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`
-        : `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
-      text: needFrench
-        ? [
-            `"Nathanaël est un excellent collègue. Il réfléchit avant de se lancer dans le code, il contribue à la conception des idées et apporte des solutions techniques.`,
-            `Il a une vision globale, non seulement de la structure technique, mais aussi du projet et de la stratégie globale.`,
-            `Ce fut un plaisir de travailler avec lui sur des projets de conception UX."`,
-          ]
-        : [
-            `"Nathanaël is a great colleague. He thinks things through before leaping into code, he helps design ideas and brings technical solutions to the table.`,
-            `He has an overall vision of not only the technical structure, but also of the project and global strategy.`,
-            `It was a pleasure working with him on UX design projects."`,
-          ],
-      author: `Marie`,
-      role: `Senior Product Designer`,
+      author: `Clementine`,
+      role: `Software Engineer`,
     },
     {
       highlight: needFrench
@@ -408,6 +402,20 @@ function getFeedbacks(locale: string): Feedback[] {
     },
     {
       highlight: needFrench
+        ? `Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?`
+        : `Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+      text: needFrench
+        ? [
+            `"Développeur rare, qui regarde et comprend comment fonctionnent les différentes technos et les frameworks. Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ?"`,
+          ]
+        : [
+            `Rare developer, who watches and understands how different technologies and frameworks work. Why choose a developer who stupidly uses technology when you can choose one who fully understands it?`,
+          ],
+      author: `Sasha`,
+      role: `Frontend Developer`,
+    },
+    {
+      highlight: needFrench
         ? `Une collaboration designer-développeur comme on en souhaite !`
         : `A designer-developer collaboration as we wish!`,
       text: needFrench
@@ -426,6 +434,24 @@ function getFeedbacks(locale: string): Feedback[] {
           ],
       author: `Sayuli`,
       role: `UX Designer`,
+    },
+    {
+      highlight: needFrench
+        ? `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`
+        : `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+      text: needFrench
+        ? [
+            `"Nathanaël a effectué le développement de mon site internet, la migration des données et l'installation de serveur sécurisé dans le cloud.`,
+            `La prestation a été effectuée rapidement, la communication a été facile et mes attentes bien prises en compte même pour des changements de dernière minute.`,
+            `Nathanaël sait s'adapter au client!"`,
+          ]
+        : [
+            `Nathanaël carried out the development of my website, the migration of data and the installation of a secure server in the cloud.`,
+            `The service was carried out quickly, communication was easy and my expectations were well taken into account, even for last minute changes.`,
+            `Nathanaël knows how to adapt to the customer!"`,
+          ],
+      author: `Maëva`,
+      role: `CEO Travel & Food`,
     },
   ]
 }

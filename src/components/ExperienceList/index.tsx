@@ -28,11 +28,14 @@ export default function ExperienceList({ namespace, experiences }: Props) {
 
   return (
     <ol className={styles.experiences}>
-      {experiences.map(({ end = currentMonth(), ...exp }, index) => (
+      {experiences.map((exp, index) => (
         <li className={styles.experience} key={index}>
           <div className={styles.period}>
-            {formatMonth(exp.start, locale)} – {formatMonth(end, locale)}{' '}
-            <span>{t('experience.duration', getDuration(exp.start, end))}</span>
+            {formatMonth(exp.start, locale)} –{' '}
+            {exp.end ? formatMonth(exp.end, locale) : t('experience.today')}{' '}
+            <span>
+              {t('experience.duration', getDuration(exp.start, exp.end ?? currentMonth()))}
+            </span>
           </div>
           <div>
             <h3>{exp.title}</h3>

@@ -4,6 +4,7 @@ import Image, { type StaticImageData } from 'next/image'
 import blog from '@/images/blog.webp'
 import cellierEn from '@/images/cellier-en.svg'
 import cellierFr from '@/images/cellier-fr.svg'
+import changelog from '@/images/changelog-reader.webp'
 import codes from '@/images/codes.webp'
 import configfile from '@/images/configfile.webp'
 import daysWeKept from '@/images/days-we-kept.webp'
@@ -125,6 +126,14 @@ const GROUPS: { id: string; projects: Project[] }[] = [
         tech: 'TypeScript, Node.js, Git',
         url: 'https://configfile.sh/',
         image: configfile,
+      },
+      {
+        id: 'changelog',
+        name: 'Changelog Reader',
+        tech: 'TypeScript, Node.js, GitHub Actions',
+        url: 'https://github.com/mindsers/changelog-reader-action',
+        image: changelog,
+        className: styles.wide,
       },
     ],
   },

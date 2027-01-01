@@ -1,11 +1,11 @@
 const en = {
   Home: {
     title: `I've been coding since 2005 and I still love it.`,
-    intro: `I'm Nathanaël. I run MindsersIT, a development studio in Lyon, France, and I still write code myself. If you have an app to build or a team to train, let's talk.`,
+    intro: `I'm Nathanaël, a senior developer and CTO. I build web apps, mobile apps and AI agents. I also run MindsersIT, a development studio in Lyon, France, and I still write code myself. If you have an app to build or a team to train, let's talk.`,
     book: `Book a free call`,
     seePortfolio: `See my portfolio`,
     meta: {
-      title: `Nathanaël Cherrier – Coder, Blogger, Influencer`,
+      title: `Nathanaël Cherrier – Senior developer, CTO and trainer in Lyon`,
       desc: `Developer, trainer, mentor and influencer in Lyon, France. I've been coding since 2005 and I run the MindsersIT studio.`,
     },
     quote: {
@@ -79,6 +79,7 @@ const en = {
       title: `CLI tools`,
       text: `Programs with no windows or buttons, started by typing a command in a terminal. Mostly of interest to developers.`,
       ohmyharness: `Run an AI agent on your code without giving it your whole machine. It works in a container, on its own branch, and you review before keeping anything.`,
+      changelog: `The only one you don't start by hand: it runs in GitHub Actions. It reads a project's changelog, checks it and returns the release notes to publish. It has more than 100 stars on GitHub.`,
       configfile: `Your config files live in a Git repository, and configfile puts them back in place on every new machine (macOS or Linux).`,
     },
     games: {
@@ -176,7 +177,7 @@ const en = {
   DeveloperPage: {
     title: `I build web and mobile apps, from the first idea to launch`,
     meta: {
-      title: `Nathanaël Cherrier – Senior Lead Developer, Freelance Coder, JavaScript enthusiast`,
+      title: `Nathanaël Cherrier – Freelance lead developer: JavaScript, Swift and AI agents`,
       desc: `Web and mobile apps, at a fixed price or with your team. My past jobs, my projects, my rates and what clients say.`,
     },
     callToAction1: `Work with me!`,
@@ -231,6 +232,26 @@ const en = {
         </p>
       `,
     },
+    articles: {
+      title: `I also write about what I learn`,
+      text: `Three posts from my blog, to see how I think.`,
+      first: {
+        url: `https://mindsers.blog/en/post/optimize-your-swiftui-code-two-ways-to-avoid-duplication/`,
+        name: `Two ways to avoid duplication in SwiftUI`,
+        text: `What I do in my iOS apps so I don't copy the same code everywhere.`,
+      },
+      second: {
+        url: `https://mindsers.blog/en/post/deploying-containerized-app-production-simply/`,
+        name: `Deploying a containerized app in production simply`,
+        text: `How I put a Node.js application in the cloud with containers.`,
+      },
+      third: {
+        url: `https://mindsers.blog/en/post/advice-great-code-review/`,
+        name: `Some advice to do a great code review`,
+        text: `Bugs often get through because of how we work together, not because of the tools.`,
+      },
+      all: `See all the posts`,
+    },
     TJMSection: {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>
@@ -253,6 +274,7 @@ const en = {
       fallbackAction: "Book a free call"
     },
     experience: {
+      today: `today`,
       title: `Where I've worked`,
       callToAction: {
         text: `Got a website or an app to build? Tell me about it.`,
@@ -421,6 +443,7 @@ const en = {
       `,
     },
     experience: {
+      today: `today`,
       title: `Where I've taught`,
       callToAction: {
         text: `Looking for a trainer for your school, or a senior mentor for your development team? I can teach JavaScript, Git, mobile development and DevOps.`,
