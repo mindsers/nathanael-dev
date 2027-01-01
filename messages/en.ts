@@ -1,10 +1,10 @@
 const en = {
   Home: {
-    title1: `I build my own products.`,
-    title2: `And yours.`,
-    intro: `I'm Nathanaël Cherrier, a CTO and senior fullstack developer in Lyon, France. I design, build and ship web and mobile apps, from the idea to the hosting.`,
+    title1: `Developer at heart.`,
+    title2: `CTO by trade.`,
+    intro: `I'm Nathanaël Cherrier, CEO and CTO of the MindsersIT studio in Lyon, France. I help companies build their web and mobile apps, and developers get better at their job.`,
     book: `Book a free call`,
-    seeProducts: `See my products`,
+    seePortfolio: `See my portfolio`,
     meta: {
       title: `Nathanaël Cherrier – Coder, Blogger, Influencer`,
       desc: 'Nathanaël is a software engineer, passionate about code, business and coffee.',
@@ -43,27 +43,43 @@ const en = {
           I have been a developer, a tech lead and a CTO, in consulting firms and in startups.
         </p>
         <p>
-          Today I create my own products and keep them running every day. I bring the same standards to your projects.
+          Today I run MindsersIT, my development studio. I still write code myself, and I bring both sides of that experience to your projects.
         </p>`,
-      sideProjects: `My other projects`,
-      daysWeKept: `A cozy PC game about putting together a scrapbook of memories.`,
-      quietEmpire: `A location-based mobile game played on the real world map.`,
-      ohMyHarness: `An open source tool to run AI coding agents in Docker.`,
-      configfile: `An open source tool to keep dotfiles in sync between machines.`,
     },
     contact: {
       title: `Got a project in mind?`,
-      text: `Tell me about it in a few minutes. The call is free, and you talk directly to the person who will build your product.`,
+      text: `Tell me about it in a few minutes. The call is free, and you talk directly to me.`,
     },
   },
-  Products: {
-    title: `Three products online`,
-    text: `Designed, built and shipped by me and my studio MindsersIT, which keeps them running every day.`,
-    visit: `See {name}`,
-    screenshot: `Preview of the {name} interface`,
-    unitae: `Territories, schedules and reports for a local congregation, together in one open source tool.`,
-    tokens: `An AI budget to share with a class or a contractor, with a cap per person and without ever giving away your API key.`,
-    cellier: `Your everyday pantry and your emergency supplies: what you have, what is missing, what is about to expire.`,
+  Portfolio: {
+    title: `Portfolio`,
+    saas: {
+      title: `SaaS by MindsersIT`,
+      text: `<p>I run this studio as CEO and CTO: three products, from the idea to the hosting. <a>Discover MindsersIT</a></p>`,
+      unitae: `Territories, schedules and reports for a local congregation, in one open source tool.`,
+      tokens: `An AI budget to share with a class or a contractor, without giving away your API key.`,
+      cellier: `What you have in stock, what is missing and what is about to expire.`,
+    },
+    sites: {
+      title: `Websites and blog`,
+      text: `<p>The websites of my businesses, and the blog where I share what I learn.</p>`,
+      blog: `My articles about code, business and freelance life, in French.`,
+      mindsersit: `The website of my development studio.`,
+      kortek: `The website of my holding, a family office born in tech.`,
+      codes: `My projects and social networks, all on one page.`,
+    },
+    openSource: {
+      title: `Open source`,
+      text: `<p>Tools I first made for my own use.</p>`,
+      ohmyharness: `A ready-made environment for AI coding agents.`,
+      configfile: `Your dotfiles in sync on every machine, from Git.`,
+    },
+    games: {
+      title: `Video games`,
+      text: `<p>Currently in development.</p>`,
+      daysWeKept: `A cozy PC game about putting together a scrapbook of memories.`,
+      quietEmpire: `A location-based mobile game played on the real world map.`,
+    },
   },
   Header: {
     book: `Book a call`,

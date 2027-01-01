@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import ExperienceList, { type Experience } from '@/components/ExperienceList'
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
-import Products from '@/components/Products'
+import Portfolio from '@/components/Portfolio'
 import SocialLinks from '@/components/SocialLinks'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
@@ -45,7 +45,7 @@ async function DeveloperPage({ params }: Props) {
           </div>
         </div>
       </header>
-      <Products />
+      <Portfolio />
       <section className={styles.section}>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>

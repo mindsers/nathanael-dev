@@ -190,8 +190,8 @@
   display: grid;
   grid-template-columns: 5fr 7fr;
   gap: 2.5rem clamp(2rem, 7vw, 6.5rem);
-  align-items: start;
-  padding: 0 var(--gutter) clamp(4rem, 10vw, 8rem);
+  align-items: center;
+  padding: clamp(4rem, 10vw, 8rem) var(--gutter);
 }
 
 .about > img {
@@ -212,30 +212,6 @@
   max-width: 38rem;
   margin: 0 0 1em;
   font-size: 1.15rem;
-}
-
-.about h3 {
-  margin: 3rem 0 0.75rem;
-  font-size: 1.5rem;
-}
-
-.about ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.about li {
-  padding: 0.9rem 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.about a {
-  margin-right: 0.5rem;
-  font-weight: 700;
-  text-decoration: underline;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.25em;
 }
 
 /* Contact */

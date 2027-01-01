@@ -1,10 +1,10 @@
 const fr = {
   Home: {
-    title1: `Je construis mes produits.`,
-    title2: `Et les vôtres.`,
-    intro: `Je suis Nathanaël Cherrier, CTO et développeur fullstack senior à Lyon. Je conçois, développe et mets en ligne des applications web et mobiles, de l'idée à l'hébergement.`,
+    title1: `Développeur dans l'âme.`,
+    title2: `CTO de métier.`,
+    intro: `Je suis Nathanaël Cherrier, CEO et CTO du studio MindsersIT à Lyon. J'aide les entreprises à construire leurs applications web et mobiles, et les développeurs à progresser.`,
     book: `Réserver un appel gratuit`,
-    seeProducts: `Voir mes produits`,
+    seePortfolio: `Voir mon portfolio`,
     meta: {
       title: "Nathanaël Cherrier – Codeur, Blogueur, Influenceur",
       desc: `Nathanaël est un ingénieur logiciel passionné de code, d'entrepreneuriat et de café.`,
@@ -43,27 +43,43 @@ const fr = {
           J'ai été développeur, lead technique et CTO, en ESN comme en startup.
         </p>
         <p>
-          Aujourd'hui, je crée mes propres produits et je les fais tourner au quotidien. C'est cette exigence que je mets au service de vos projets.
+          Aujourd'hui, je dirige MindsersIT, mon studio de développement. Je garde les mains dans le code, et c'est cette double expérience que je mets au service de vos projets.
         </p>`,
-      sideProjects: `Mes autres projets`,
-      daysWeKept: `Un jeu cozy sur PC, où l'on compose un carnet de souvenirs.`,
-      quietEmpire: `Un jeu mobile géolocalisé dont le plateau est le monde réel.`,
-      ohMyHarness: `Un outil open source pour faire tourner des agents de code IA dans Docker.`,
-      configfile: `Un outil open source pour synchroniser ses dotfiles entre machines.`,
     },
     contact: {
       title: `Un projet en tête ?`,
-      text: `Racontez-le-moi en quelques minutes. L'appel est gratuit et vous parlez directement à la personne qui construira votre produit.`,
+      text: `Racontez-le-moi en quelques minutes. L'appel est gratuit et vous parlez directement avec moi.`,
     },
   },
-  Products: {
-    title: `Trois produits en ligne`,
-    text: `Conçus, développés et mis en ligne par moi et mon studio MindsersIT, qui les fait tourner au quotidien.`,
-    visit: `Voir {name}`,
-    screenshot: `Aperçu de l'interface de {name}`,
-    unitae: `Territoires, programmes et rapports d'une assemblée locale, réunis dans un seul outil open source.`,
-    tokens: `Un budget IA à partager avec une classe ou un prestataire, avec un plafond par personne et sans jamais donner sa clé API.`,
-    cellier: `Le garde-manger du quotidien et les réserves d'urgence : ce que vous avez, ce qui manque, ce qui va périmer.`,
+  Portfolio: {
+    title: `Portfolio`,
+    saas: {
+      title: `Les SaaS de MindsersIT`,
+      text: `<p>Je dirige ce studio en tant que CEO et CTO : trois produits, de l'idée à l'hébergement. <a>Découvrir MindsersIT</a></p>`,
+      unitae: `Territoires, programmes et rapports d'une assemblée locale, dans un seul outil open source.`,
+      tokens: `Un budget IA à partager avec une classe ou un prestataire, sans donner sa clé API.`,
+      cellier: `Ce que vous avez en réserve, ce qui manque et ce qui va périmer.`,
+    },
+    sites: {
+      title: `Sites et blog`,
+      text: `<p>Les sites de mes activités, et le blog où je partage ce que j'apprends.</p>`,
+      blog: `Mes articles sur le code, le business et la vie de freelance.`,
+      mindsersit: `Le site de mon studio de développement.`,
+      kortek: `Le site de ma holding, un family office né dans la tech.`,
+      codes: `Mes projets et mes réseaux, réunis sur une seule page.`,
+    },
+    openSource: {
+      title: `Open source`,
+      text: `<p>Des outils que j'ai d'abord créés pour mon propre usage.</p>`,
+      ohmyharness: `Un environnement prêt à l'emploi pour les agents de code IA.`,
+      configfile: `Ses dotfiles synchronisés sur toutes ses machines, depuis Git.`,
+    },
+    games: {
+      title: `Jeux vidéo`,
+      text: `<p>En cours de développement.</p>`,
+      daysWeKept: `Un jeu cozy sur PC, où l'on compose un carnet de souvenirs.`,
+      quietEmpire: `Un jeu mobile géolocalisé dont le plateau est le monde réel.`,
+    },
   },
   Header: {
     book: `Réserver un appel`,
