@@ -240,6 +240,49 @@
   text-underline-offset: 0.2em;
 }
 
+/* Articles */
+
+.sectionColumn .articles {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.sectionColumn .articles li {
+  padding: 0;
+  border: 0;
+  font-weight: inherit;
+}
+
+.articles a {
+  display: block;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.articles li:first-child a {
+  padding-top: 0;
+}
+
+.articles strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.articles span {
+  color: var(--muted);
+}
+
+.articles a:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+
 /* Courses */
 
 .courses {

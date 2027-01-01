@@ -14,6 +14,9 @@ import styles from '@/styles/page.module.css'
 // Current positions run until today, so refresh the static page daily.
 export const revalidate = 86400
 
+// Most posts exist in one language only, so the links are in the messages too.
+const ARTICLES = ['first', 'second', 'third'] as const
+
 type Props = { params: Promise<{ locale: string }> }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
@@ -73,6 +76,29 @@ async function DeveloperPage({ params }: Props) {
               </Link>
             ),
           })}
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>
+            <h2>{t('articles.title')}</h2>
+            <p>{t('articles.text')}</p>
+          </div>
+          <ul className={styles.articles}>
+            {ARTICLES.map(id => (
+              <li key={id}>
+                <a href={t(`articles.${id}.url`)}>
+                  <strong>{t(`articles.${id}.name`)}</strong>
+                  <span>{t(`articles.${id}.text`)}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <p>
+            <a className={styles.textLink} href="https://mindsers.blog/">
+              {t('articles.all')}
+            </a>
+          </p>
         </div>
       </section>
       <section className={styles.band}>
@@ -174,6 +200,7 @@ function getExperiences(locale: string): Experience[] {
         'Remix',
       ],
       start: '2023-02',
+      end: '2026-12',
     },
     {
       title: `Lead Software Engineer`,
@@ -249,26 +276,8 @@ function getFeedbacks(locale: string): Feedback[] {
   return [
     {
       highlight: needFrench
-        ? `Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité.`
-        : `Nathanaël is a developer like no other: passionate, precise, and very mature.`,
-      text: needFrench
-        ? [
-            `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
-            `En ne perdant jamais de vue les bonnes pratiques, il permet à toute l'équipe d'atteindre un code de qualité, et d'utiliser au mieux tous les outils.`,
-            `Ressource pour toute l'équipe et même pour d'autres équipes, il prend le temps de toujours faire bien, et a à cœur la réussite des projets."`,
-          ]
-        : [
-            `"Nathanaël is a developer like no other: passionate, precise, and very mature. Very pedagogical, he knew how to supervise me during my internship, and allowed me to develop my skills quickly and efficiently.`,
-            `By never losing sight of good practices, he allows the whole team to achieve quality code, and to make the best use of all the tools.`,
-            `A resource for the whole team and even for other teams, he takes the time to always do well, and takes the success of projects to heart."`,
-          ],
-      author: `Clementine`,
-      role: `Software Engineer`,
-    },
-    {
-      highlight: needFrench
-        ? `Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`
-        : `Working with Nathanaël is an immense pleasure: curious, passionate, guarantor of good practices, he pushes an entire team to its best.`,
+        ? `Excellent développeur iOS et JS, n'hésitez pas à lire son blog qui est une pépite technique.`
+        : `Excellent iOS and JS developer, do not hesitate to read his blog which is a technical nugget.`,
       text: needFrench
         ? [
             `"Travailler avec Nathanaël est un immense plaisir : curieux, passionné, garant des bonnes pratiques, il pousse toute une équipe à son meilleur.`,
@@ -337,6 +346,24 @@ function getFeedbacks(locale: string): Feedback[] {
           ],
       author: `Antonio`,
       role: `Senior Developer`,
+    },
+    {
+      highlight: needFrench
+        ? `Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité.`
+        : `Nathanaël is a developer like no other: passionate, precise, and very mature.`,
+      text: needFrench
+        ? [
+            `"Nathanaël est un développeur comme on n'en fait plus : passionné, précis, et d'une grande maturité. Très pédagogue, il a su m'encadrer pendant mon stage, et me permettre de monter en compétence rapidement et efficacement.`,
+            `En ne perdant jamais de vue les bonnes pratiques, il permet à toute l'équipe d'atteindre un code de qualité, et d'utiliser au mieux tous les outils.`,
+            `Ressource pour toute l'équipe et même pour d'autres équipes, il prend le temps de toujours faire bien, et a à cœur la réussite des projets."`,
+          ]
+        : [
+            `"Nathanaël is a developer like no other: passionate, precise, and very mature. Very pedagogical, he knew how to supervise me during my internship, and allowed me to develop my skills quickly and efficiently.`,
+            `By never losing sight of good practices, he allows the whole team to achieve quality code, and to make the best use of all the tools.`,
+            `A resource for the whole team and even for other teams, he takes the time to always do well, and takes the success of projects to heart."`,
+          ],
+      author: `Clementine`,
+      role: `Software Engineer`,
     },
     {
       highlight: needFrench

@@ -1,11 +1,11 @@
 const fr = {
   Home: {
     title: `Je code depuis 2005 et j'aime toujours ça.`,
-    intro: `Moi, c'est Nathanaël. Je dirige MindsersIT, un studio de développement à Lyon, et je code encore moi-même. Si vous avez une app à construire ou une équipe à former, on peut en parler.`,
+    intro: `Moi, c'est Nathanaël, développeur senior et CTO. Je conçois des applications web, des applications mobiles et des agents IA. Je dirige aussi MindsersIT, un studio de développement à Lyon, et je code encore moi-même. Si vous avez une app à construire ou une équipe à former, on peut en parler.`,
     book: `Réserver un appel gratuit`,
     seePortfolio: `Voir mon portfolio`,
     meta: {
-      title: "Nathanaël Cherrier – Codeur, Blogueur, Influenceur",
+      title: "Nathanaël Cherrier – Développeur senior, CTO et formateur à Lyon",
       desc: `Développeur, formateur, mentor et influenceur à Lyon. Je code depuis 2005 et je dirige le studio MindsersIT.`,
     },
     quote: {
@@ -79,6 +79,7 @@ const fr = {
       title: `Outils CLI`,
       text: `Des programmes sans fenêtre ni bouton, qu'on lance en tapant une commande dans un terminal. Ça parle surtout aux développeurs.`,
       ohmyharness: `Pour lancer un agent IA sur son code sans lui ouvrir toute sa machine. Il travaille dans un conteneur, sur sa propre branche, et on relit avant de garder quoi que ce soit.`,
+      changelog: `Le seul qui ne se lance pas à la main : il tourne dans GitHub Actions. Il lit le changelog d'un projet, le vérifie et donne les notes de version à publier. Il a plus de 100 étoiles sur GitHub.`,
       configfile: `Vos fichiers de configuration vivent dans un dépôt Git, et configfile les remet à leur place sur chaque nouvelle machine (macOS ou Linux).`,
     },
     games: {
@@ -177,7 +178,7 @@ const fr = {
     // title: `Un développeur fullstack spécialisé dans le développement frontend et mobile`,
     title: `Je crée des applications web et mobiles, de l'idée à la mise en ligne`,
     meta: {
-      title: "Nathanaël Cherrier – Sénior Lead Développeur, Codeur freelance, fan de Swift et JavaScript",
+      title: "Nathanaël Cherrier – Lead développeur freelance : JavaScript, Swift et agents IA",
       desc: `Applications web et mobiles, au forfait ou avec votre équipe. Mon parcours, mes projets, mes tarifs et l'avis de mes clients.`,
     },
     callToAction1: "Réserver un appel gratuit",
@@ -188,7 +189,7 @@ const fr = {
       `,
       text: `
         <p>
-          Je développe des applications iOS depuis l'époque de l'Objective-C, et je suis passé à Swift quand Apple l'a sorti. Aujourd'hui, je conçois des applications iOS natives en Swift et des applications Android natives en Kotlin.
+          Je développe des applications iOS depuis l'époque de l'Objective-C, et je suis passé à Swift quand Apple l'a sorti. Aujourd'hui, je conçois des applications iOS natives en Swift et des applications Android natives en Kotlin. J'ai par exemple travaillé sur les applications <strong>Euronews, Steply et European Converter</strong>.
         </p>
         <p>
           J'aime vraiment beaucoup Swift. On y retrouve le meilleur de Python, du C++ et de JavaScript, avec tout l'héritage de l'Objective-C. Je l'aime tellement que j'ai décidé de l'apprendre aussi pour le backend.
@@ -232,6 +233,26 @@ const fr = {
         </p>
       `,
     },
+    articles: {
+      title: `J'écris aussi sur ce que j'apprends`,
+      text: `Trois articles de mon blog, pour voir comment je raisonne.`,
+      first: {
+        url: `https://mindsers.blog/fr/post/partager-abonnement-claude-code/`,
+        name: `J'ai construit un produit que je ne pouvais pas lancer`,
+        text: `On voulait se partager Claude Code entre collègues, puis j'ai lu les conditions d'utilisation. C'est l'histoire de Tokens On Me.`,
+      },
+      second: {
+        url: `https://mindsers.blog/fr/post/ecrire-injecteur-dependance-javascript/`,
+        name: `Écrire son propre injecteur de dépendances en TypeScript`,
+        text: `Beaucoup de développeurs trouvent ça magique. J'en écris un, étape par étape, pour montrer ce qu'il y a dedans.`,
+      },
+      third: {
+        url: `https://mindsers.blog/fr/post/optimisez-votre-code-swiftui-deux-methodes-pour-eviter-la-duplication/`,
+        name: `Deux méthodes pour éviter la duplication en SwiftUI`,
+        text: `Ce que je fais dans mes applications iOS pour ne pas recopier le même code partout.`,
+      },
+      all: `Voir tous les articles`,
+    },
     TJMSection: {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>
@@ -254,6 +275,7 @@ const fr = {
       fallbackAction: "Réserver un appel gratuit"
     },
     experience: {
+      today: `aujourd'hui`,
       title: `Où j'ai travaillé`,
       callToAction: {
         text: `Un site ou une application à construire ? Racontez-moi.`,
@@ -436,6 +458,7 @@ const fr = {
       callToAction: 'Demander un devis gratuit',
     },
     experience: {
+      today: `aujourd'hui`,
       title: `Où j'ai enseigné`,
       callToAction: {
         text: `Vous cherchez un formateur ou un mentor pour vos équipes ? Je peux venir chez vous enseigner JavaScript, Git, le développement mobile et le DevOps.`,
