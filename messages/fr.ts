@@ -1,63 +1,72 @@
 const fr = {
   Home: {
-    title: "Sénior lead développeur, blogueur, influenceur & entrepreneur",
+    title1: `Je construis mes produits.`,
+    title2: `Et les vôtres.`,
+    intro: `Je suis Nathanaël Cherrier, CTO et développeur fullstack senior à Lyon. Je conçois, développe et mets en ligne des applications web et mobiles, de l'idée à l'hébergement.`,
+    book: `Réserver un appel gratuit`,
+    seeProducts: `Voir mes produits`,
     meta: {
       title: "Nathanaël Cherrier – Codeur, Blogueur, Influenceur",
       desc: `Nathanaël est un ingénieur logiciel passionné de code, d'entrepreneuriat et de café.`,
     },
-    communitySection: {
-      title: "Une communauté de plus de 15k de geeks",
+    quote: {
+      text: `« Pourquoi choisir un développeur qui utilise bêtement une techno quand on peut en choisir un qui la comprend pleinement ? »`,
+      author: `Sasha, Frontend Developer`,
+    },
+    services: {
+      title: `Travaillons ensemble`,
+      developer: {
+        name: `Développeur`,
+        text: `Je crée votre app web ou mobile, seul ou avec votre équipe.`,
+        price: `700 € par jour`,
+      },
+      trainer: {
+        name: `Formateur`,
+        text: `J'enseigne JavaScript, le mobile et le DevOps aux équipes et aux étudiants.`,
+        price: `dès 70 € HT par heure`,
+      },
+      mentor: {
+        name: `Mentor`,
+        text: `J'accompagne les développeurs : technique, carrière et business.`,
+        price: `100 € la séance`,
+      },
+      influencer: {
+        name: `Influenceur`,
+        text: `Je présente votre marque à une communauté de plus de 15k geeks.`,
+        price: `dès 50 €`,
+      },
+    },
+    about: {
+      title: `Je code depuis 2005`,
       text: `<p>
-          Je partage ma passion du code et de la tech via différents médias (magazine
-          numérique et papier, réseaux sociaux, mail, etc).
+          Depuis, j'ai navigué entre le back et le front, le web et le mobile, le logiciel de bureau et l'embarqué.
+          J'ai été développeur, lead technique et CTO, en ESN comme en startup.
         </p>
         <p>
-          Tout confondu, ce sont plus de quinze mille personnes qui suivent mes aventures
-          d'entrepreneur tech et de développeur.
+          Aujourd'hui, je crée mes propres produits et je les fais tourner au quotidien. C'est cette exigence que je mets au service de vos projets.
         </p>`,
-      linkText: `Faire du marketing d'influence`,
+      sideProjects: `Mes autres projets`,
+      daysWeKept: `Un jeu cozy sur PC, où l'on compose un carnet de souvenirs.`,
+      quietEmpire: `Un jeu mobile géolocalisé dont le plateau est le monde réel.`,
+      ohMyHarness: `Un outil open source pour faire tourner des agents de code IA dans Docker.`,
+      configfile: `Un outil open source pour synchroniser ses dotfiles entre machines.`,
     },
-    coachingSection: {
-      title: "Besoin de discuter avec un expert ?",
-      text: `Se lancer dans le développement ou même une reconversion professionnelle peut faire
-      peur. Besoin d'un mentor JavaScript ou de poser des questions à un professionnel ?
-      Je peux vous aider.`,
-      linkText: "Programmer une séance de mentoring",
-    },
-    experienceSection: {
-      title: `Plus de 12 ans d'expérience en développement web et mobile`,
-      text: `<p>
-          Mon histoire avec le code a commencé en 2005. Et, depuis, j'ai navigué entre le back
-          et le front, le web et le mobile, le logiciel de bureau et l'embarqué en fonction de
-          mes projets personnels et professionnels.
-        </p>
-        <p>
-          J'ai choisi durant ma carrière professionnelle de me spécialiser dans les langages
-          Swift et JavaScript.
-        </p>
-        <p>
-          Je suis maintenant <strong>Senior lead développeur freelance</strong> avec plus de 12
-          ans d'expérience professionnelle avec JavaScript et Swift.
-        </p>`,
-      linkText: "Je développe votre projet",
-    },
-    menu: {
-      mentor: "Mentor",
-      developer: "Développeur",
-      writter: "Auteur",
-      influencer: "Influenceur",
-      entrepreneur: "Entrepreneur",
-      blogger: "Blogueur",
-      trainer: "Formateur",
+    contact: {
+      title: `Un projet en tête ?`,
+      text: `Racontez-le-moi en quelques minutes. L'appel est gratuit et vous parlez directement à la personne qui construira votre produit.`,
     },
   },
-  HomeMenu: {
-    developer: `Je crée des apps web et mobiles, seul ou avec votre équipe.`,
-    trainer: `J'enseigne JavaScript, le mobile et le DevOps aux équipes et aux étudiants.`,
-    influencer: `Je présente votre marque à plus de 15k geeks.`,
-    mentor: `J'accompagne les développeurs : technique, carrière et business.`,
+  Products: {
+    title: `Trois produits en ligne`,
+    text: `Conçus, développés et mis en ligne par moi et mon studio MindsersIT, qui les fait tourner au quotidien.`,
+    visit: `Voir {name}`,
+    screenshot: `Aperçu de l'interface de {name}`,
+    unitae: `Territoires, programmes et rapports d'une assemblée locale, réunis dans un seul outil open source.`,
+    tokens: `Un budget IA à partager avec une classe ou un prestataire, avec un plafond par personne et sans jamais donner sa clé API.`,
+    cellier: `Le garde-manger du quotidien et les réserves d'urgence : ce que vous avez, ce qui manque, ce qui va périmer.`,
   },
   Header: {
+    book: `Réserver un appel`,
     language: `Langue`,
     menu: {
       mentor: "Mentor",
@@ -76,7 +85,7 @@ const fr = {
   },
   Consent: {
     title: `Gestion des cookies`,
-    text: `J'aimerais utiliser les cookies de Google Analytics pour mesurer l'audience de ce site. Ils ne sont déposés que si vous acceptez, et vous pouvez changer d'avis à tout moment en bas de page.`,
+    text: `Acceptez-vous les cookies de Google Analytics, pour mesurer l'audience du site ? Vous pourrez changer d'avis en bas de page.`,
     accept: `Accepter`,
     deny: `Refuser`,
   },
@@ -223,6 +232,7 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des expériences pour l'instant. Réessayer plus tard. ⚠️`,
     },
     feedbacks: {
+      more: `Lire les {count} autres avis`,
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: "Quelques avis",
       callToAction: {
@@ -395,6 +405,7 @@ const fr = {
       fallback: `⚠️ Impossible de montrer la liste des expériences pour l'instant. Réessayer plus tard. ⚠️`,
     },
     feedbacks: {
+      more: `Lire les {count} autres avis`,
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: 'Quelques avis',
     },
@@ -485,6 +496,7 @@ const fr = {
       callToAction: 'Réserver une première séance',
     },
     feedbacks: {
+      more: `Lire les {count} autres avis`,
       fallback: `⚠️ Impossible de montrer la liste des avis pour l'instant. Réessayer plus tard. ⚠️`,
       title: `Qu'en pensent les développeurs ?`,
       callToAction: {

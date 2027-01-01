@@ -1,13 +1,12 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server'
+import Image from 'next/image'
 import type { Metadata } from 'next'
 
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
 import SocialLinks from '@/components/SocialLinks'
-import { SharingKnowledgeSVG } from '@/components/illustrations/SharingKnowledgeSVG'
-import { SolutionMindsetSVG } from '@/components/illustrations/SolutionMindsetSVG'
-import { FinancialDataSVG } from '@/components/illustrations/FinancialDataSVG'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
+import portrait from '@/images/portrait.jpg'
 import { pageMetadata } from '@/lib/metadata'
 
 import styles from '@/styles/page.module.css'
@@ -32,20 +31,26 @@ async function MentorPage({ params }: Props) {
   return (
     <main>
       <header className={styles.hero}>
-        <h1 className={styles.title}>{t('title')}</h1>
-        <div className={styles.heroActions}>
-          <Link href={callURL} className="button">
-            {t('callToAction1')}
-          </Link>
-          <div className={styles.socials}>
-            <SocialLinks networks={['linkedin', 'stackoverflow']} />
+        <div>
+          <h1 className={styles.title}>{t('title')}</h1>
+          <div className={styles.heroActions}>
+            <Link href={callURL} className="button">
+              {t('callToAction1')}
+            </Link>
+            <div className={styles.socials}>
+              <SocialLinks networks={['linkedin', 'stackoverflow']} />
+            </div>
           </div>
         </div>
+        <Image
+          className={styles.portrait}
+          src={portrait}
+          alt="Nathanaël Cherrier"
+          priority
+          sizes="(max-width: 900px) 50vw, 360px"
+        />
       </header>
       <section className={styles.section}>
-        <div className={styles.svgContainer}>
-          <SharingKnowledgeSVG />
-        </div>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>
             {t.rich('teachingExpSection.insight', rawHTMLDefaults)}
@@ -58,12 +63,9 @@ async function MentorPage({ params }: Props) {
           <div className={styles.insights}>{t.rich('topicSection.insight', rawHTMLDefaults)}</div>
           {t.rich('topicSection.text', rawHTMLDefaults)}
         </div>
-        <div className={styles.svgContainer}>
-          <SolutionMindsetSVG />
-        </div>
       </section>
       <section className={styles.band}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="MentorPage" feedbacks={feedbacks} />
           <div className={styles.cta}>
@@ -85,9 +87,6 @@ async function MentorPage({ params }: Props) {
               {t('TJMSection.callToAction')}
             </Link>
           </p>
-        </div>
-        <div className={styles.svgContainer}>
-          <FinancialDataSVG />
         </div>
       </section>
     </main>

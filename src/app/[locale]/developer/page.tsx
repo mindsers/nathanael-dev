@@ -3,10 +3,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import ExperienceList, { type Experience } from '@/components/ExperienceList'
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
+import Products from '@/components/Products'
 import SocialLinks from '@/components/SocialLinks'
-import { FreelanceSVG } from '@/components/illustrations/FreelanceSVG'
-import { MobileSVG } from '@/components/illustrations/MobileSVG'
-import { WebSVG } from '@/components/illustrations/WebSVG'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
 import { pageMetadata } from '@/lib/metadata'
@@ -47,26 +45,21 @@ async function DeveloperPage({ params }: Props) {
           </div>
         </div>
       </header>
+      <Products />
       <section className={styles.section}>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>
           {t.rich('webSection.text', rawHTMLDefaults)}
         </div>
-        <div className={styles.svgContainer}>
-          <WebSVG />
-        </div>
       </section>
       <section className={styles.section}>
-        <div className={styles.svgContainer}>
-          <MobileSVG />
-        </div>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>{t.rich('mobileSection.insight', rawHTMLDefaults)}</div>
           {t.rich('mobileSection.text', rawHTMLDefaults)}
         </div>
       </section>
       <section className={styles.band}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('experience.title')}</h2>
           <ExperienceList namespace="DeveloperPage" experiences={experiences} />
           <div className={styles.cta}>
@@ -95,12 +88,9 @@ async function DeveloperPage({ params }: Props) {
             </Link>
           </p>
         </div>
-        <div className={styles.svgContainer}>
-          <FreelanceSVG />
-        </div>
       </section>
       <section className={styles.band}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="DeveloperPage" feedbacks={feedbacks} />
           <div className={styles.cta}>

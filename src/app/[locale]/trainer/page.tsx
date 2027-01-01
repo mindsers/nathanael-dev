@@ -1,14 +1,13 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server'
+import Image from 'next/image'
 import type { Metadata } from 'next'
 
 import ExperienceList, { type Experience } from '@/components/ExperienceList'
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
 import SocialLinks from '@/components/SocialLinks'
-import { EducatorSVG } from '@/components/illustrations/EducatorSVG'
-import { ExpertTeacherSVG } from '@/components/illustrations/ExpertTeacherSVG'
-import { ProjectionSVG } from '@/components/illustrations/ProjectionSVG'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
+import portrait from '@/images/portrait.jpg'
 import { pageMetadata } from '@/lib/metadata'
 
 import styles from '@/styles/page.module.css'
@@ -37,20 +36,26 @@ async function TrainerPage({ params }: Props) {
   return (
     <main>
       <header className={styles.hero}>
-        <h1 className={styles.title}>{t('title')}</h1>
-        <div className={styles.heroActions}>
-          <Link href={callURL} className="button">
-            {t('callToAction1')}
-          </Link>
-          <div className={styles.socials}>
-            <SocialLinks networks={['linkedin', 'stackoverflow']} />
+        <div>
+          <h1 className={styles.title}>{t('title')}</h1>
+          <div className={styles.heroActions}>
+            <Link href={callURL} className="button">
+              {t('callToAction1')}
+            </Link>
+            <div className={styles.socials}>
+              <SocialLinks networks={['linkedin', 'stackoverflow']} />
+            </div>
           </div>
         </div>
+        <Image
+          className={styles.portrait}
+          src={portrait}
+          alt="Nathanaël Cherrier"
+          priority
+          sizes="(max-width: 900px) 50vw, 360px"
+        />
       </header>
       <section className={styles.section}>
-        <div className={styles.svgContainer}>
-          <EducatorSVG />
-        </div>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>
             {t.rich('teachingExpSection.insight', rawHTMLDefaults)}
@@ -63,12 +68,9 @@ async function TrainerPage({ params }: Props) {
           <div className={styles.insights}>{t.rich('topicSection.insight', rawHTMLDefaults)}</div>
           {t.rich('topicSection.text', rawHTMLDefaults)}
         </div>
-        <div className={styles.svgContainer}>
-          <ExpertTeacherSVG />
-        </div>
       </section>
       <section className={styles.band}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('experience.title')}</h2>
           <ExperienceList namespace="TrainerPage" experiences={experiences} />
           <div className={styles.cta}>
@@ -94,12 +96,9 @@ async function TrainerPage({ params }: Props) {
             </Link>
           </p>
         </div>
-        <div className={styles.svgContainer}>
-          <ProjectionSVG />
-        </div>
       </section>
       <section className={styles.band}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('feedbacks.title')}</h2>
           <FeedbackGrid namespace="TrainerPage" feedbacks={feedbacks} />
         </div>

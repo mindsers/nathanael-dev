@@ -2,15 +2,15 @@
 import { useLocale, useTranslations } from 'next-intl'
 
 import { Link, usePathname } from '@/i18n/routing'
+import { BOOKING, SERVICE_PAGES } from '@/lib/booking'
 
 import styles from './header.module.css'
-
-const PAGES = ['developer', 'trainer', 'influencer', 'mentor'] as const
 
 export function Header() {
   const t = useTranslations('Header')
   const locale = useLocale()
   const pathname = usePathname()
+  const current = SERVICE_PAGES.find(page => pathname.startsWith(`/${page}`))
 
   return (
     <header className={styles.header}>
@@ -18,11 +18,11 @@ export function Header() {
         Nathanaël Cherrier
       </Link>
       <nav className={styles.menu}>
-        {PAGES.map(page => (
+        {SERVICE_PAGES.map(page => (
           <Link
             key={page}
             href={`/${page}/`}
-            aria-current={pathname.startsWith(`/${page}`) ? 'page' : undefined}
+            aria-current={page === current ? 'page' : undefined}
           >
             {t(`menu.${page}`)}
           </Link>
@@ -36,6 +36,9 @@ export function Header() {
           EN
         </Link>
       </div>
+      <Link href={BOOKING[current ?? 'developer']} className={`button ${styles.book}`}>
+        {t('book')}
+      </Link>
     </header>
   )
 }

@@ -4,7 +4,6 @@ import Image from 'next/image'
 
 import SocialLinks from '@/components/SocialLinks'
 import { CommunitySVG } from '@/components/illustrations/CommunitySVG'
-import { InstagramSVG } from '@/components/illustrations/InstagramSVG'
 import { Link } from '@/i18n/routing'
 import { rawHTMLDefaults } from '@/i18n/utils'
 import { pageMetadata } from '@/lib/metadata'
@@ -98,17 +97,12 @@ async function InfluencerPage({ params }: Props) {
             </Link>
           </p>
         </div>
-        <div className={styles.svgContainer}>
-          <InstagramSVG />
-        </div>
       </section>
       <section className={styles.section}>
-        <div className={styles.svgContainer}>
-          <CommunitySVG />
-        </div>
         <div className={styles.sectionColumn}>
           <div className={styles.insights}>
             {t.rich('engagementSection.insight', rawHTMLDefaults)}
+            <CommunitySVG />
           </div>
           {t.rich('engagementSection.text', rawHTMLDefaults)}
           <p className={styles.actions}>
@@ -119,7 +113,7 @@ async function InfluencerPage({ params }: Props) {
         </div>
       </section>
       <section className={styles.band}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('brands.title')}</h2>
           <p>{t('brands.description')}</p>
           <ul className={styles.brandGrid}>
@@ -140,7 +134,7 @@ async function InfluencerPage({ params }: Props) {
         </div>
       </section>
       <section className={styles.section}>
-        <div className={styles.wide}>
+        <div>
           <h2>{t('pricing.title')}</h2>
           <div className={styles.twoColumnGrid}>
             <ul>

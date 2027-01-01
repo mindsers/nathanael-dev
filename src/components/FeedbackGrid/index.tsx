@@ -4,6 +4,9 @@ import styles from '@/styles/page.module.css'
 
 export type Feedback = { text: string[]; author: string; role: string }
 
+// The others stay one click away, so the page does not get too long.
+const VISIBLE = 4
+
 type Props = {
   namespace: 'DeveloperPage' | 'TrainerPage' | 'MentorPage'
   feedbacks: Feedback[]
@@ -16,8 +19,25 @@ export default function FeedbackGrid({ namespace, feedbacks }: Props) {
     return <p>{t('feedbacks.fallback')}</p>
   }
 
+  const first = feedbacks.slice(0, VISIBLE)
+  const others = feedbacks.slice(VISIBLE)
+
   return (
-    <div className={`${styles.reviews} ${feedbacks.length < 3 ? styles.fewReviews : ''}`}>
+    <>
+      <Reviews feedbacks={first} />
+      {others.length > 0 && (
+        <details className={styles.moreReviews}>
+          <summary>{t('feedbacks.more', { count: others.length })}</summary>
+          <Reviews feedbacks={others} />
+        </details>
+      )}
+    </>
+  )
+}
+
+function Reviews({ feedbacks }: { feedbacks: Feedback[] }) {
+  return (
+    <div className={styles.reviews}>
       {feedbacks.map((feedback, fIndex) => (
         <figure className={styles.review} key={fIndex}>
           <blockquote>

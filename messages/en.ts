@@ -1,55 +1,72 @@
 const en = {
   Home: {
-    title: `Senior lead developer, blogger, influencer & entrepreneur`,
+    title1: `I build my own products.`,
+    title2: `And yours.`,
+    intro: `I'm Nathanaël Cherrier, a CTO and senior fullstack developer in Lyon, France. I design, build and ship web and mobile apps, from the idea to the hosting.`,
+    book: `Book a free call`,
+    seeProducts: `See my products`,
     meta: {
       title: `Nathanaël Cherrier – Coder, Blogger, Influencer`,
       desc: 'Nathanaël is a software engineer, passionate about code, business and coffee.',
     },
-    communitySection: {
-      title: `A community of +15k geeks`,
+    quote: {
+      text: `“Why choose a developer who stupidly uses technology when you can choose one who fully understands it?”`,
+      author: `Sasha, Frontend Developer`,
+    },
+    services: {
+      title: `Let's work together`,
+      developer: {
+        name: `Developer`,
+        text: `I build your web or mobile app, alone or with your team.`,
+        price: `€700 per day`,
+      },
+      trainer: {
+        name: `Trainer`,
+        text: `I teach JavaScript, mobile and DevOps to teams and students.`,
+        price: `from €70 per hour`,
+      },
+      mentor: {
+        name: `Mentor`,
+        text: `I advise developers on code, career and business.`,
+        price: `€100 per session`,
+      },
+      influencer: {
+        name: `Influencer`,
+        text: `I introduce your brand to a community of more than 15k geeks.`,
+        price: `from €50`,
+      },
+    },
+    about: {
+      title: `I have been coding since 2005`,
       text: `<p>
-          I share my passion for code and tech via different media (digital and paper magazine, social networks, email, etc.).
+          Since then, I have moved between back end and front end, web and mobile, desktop and embedded software.
+          I have been a developer, a tech lead and a CTO, in consulting firms and in startups.
         </p>
         <p>
-          All in all, more than fifteen thousand people follow my adventures as a tech entrepreneur and developer.
+          Today I create my own products and keep them running every day. I bring the same standards to your projects.
         </p>`,
-      linkText: `Use my influence for your marketing`,
+      sideProjects: `My other projects`,
+      daysWeKept: `A cozy PC game about putting together a scrapbook of memories.`,
+      quietEmpire: `A location-based mobile game played on the real world map.`,
+      ohMyHarness: `An open source tool to run AI coding agents in Docker.`,
+      configfile: `An open source tool to keep dotfiles in sync between machines.`,
     },
-    coachingSection: {
-      title: `Need to talk to a pro?`,
-      text: `Starting from zero in development or even changing your career path can be scary. Need JavaScript mentor or ask a professional questions? I would be happy to help you.`,
-      linkText: `Schedule a one-time mentoring session`,
-    },
-    experienceSection: {
-      title: `More than 12 years in the mobile and web industry`,
-      text: `<p>
-          My story with code started in 2005. Since then, I have navigated between back and front, web and mobile, desktop and embedded according to my personal and professional projects.
-        </p>
-        <p>
-          I chose to specialize in Swift and JavaScript languages during my professional career.
-        </p>
-        <p>
-          I am now a <strong>Senior lead freelance developer</strong> with over 12 years of professional experience with JavaScript and Swift.
-        </p>`,
-      linkText: `Learn about my coding skills`,
-    },
-    menu: {
-      mentor: `Mentor`,
-      developer: `Developer`,
-      writter: `Writer`,
-      influencer: `Influencer`,
-      entrepreneur: `Entrepreneur`,
-      blogger: `Blogger`,
-      trainer: `Trainer`,
+    contact: {
+      title: `Got a project in mind?`,
+      text: `Tell me about it in a few minutes. The call is free, and you talk directly to the person who will build your product.`,
     },
   },
-  HomeMenu: {
-    developer: `I build web and mobile apps, alone or with your team.`,
-    trainer: `I teach JavaScript, mobile and DevOps to teams and students.`,
-    influencer: `I introduce your brand to more than 15k geeks.`,
-    mentor: `I advise developers on code, career and business.`,
+  Products: {
+    title: `Three products online`,
+    text: `Designed, built and shipped by me and my studio MindsersIT, which keeps them running every day.`,
+    visit: `See {name}`,
+    screenshot: `Preview of the {name} interface`,
+    unitae: `Territories, schedules and reports for a local congregation, together in one open source tool.`,
+    tokens: `An AI budget to share with a class or a contractor, with a cap per person and without ever giving away your API key.`,
+    cellier: `Your everyday pantry and your emergency supplies: what you have, what is missing, what is about to expire.`,
   },
   Header: {
+    book: `Book a call`,
     language: `Language`,
     menu: {
       mentor: `Mentor`,
@@ -68,7 +85,7 @@ const en = {
   },
   Consent: {
     title: `Cookie settings`,
-    text: `I would like to use Google Analytics cookies to measure how this site is used. They are only set if you accept, and you can change your mind at any time from the bottom of the page.`,
+    text: `Do you accept Google Analytics cookies, used to measure visits? You can change your mind at the bottom of the page.`,
     accept: `Accept`,
     deny: `Decline`,
   },
@@ -213,6 +230,7 @@ const en = {
       fallback: `⚠️ Unable to show the experience list currently. Retry later. ⚠️`,
     },
     feedbacks: {
+      more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to show the feedback list currently. Retry later. ⚠️`,
       title: `Some feedback`,
       callToAction: {
@@ -368,6 +386,7 @@ const en = {
       fallback: `⚠️ Unable to show the experience list currently. Retry later. ⚠️`,
     },
     feedbacks: {
+      more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to show the feedback list currently. Retry later. ⚠️`,
       title: `Some feedback`,
     },
@@ -474,6 +493,7 @@ const en = {
       callToAction: `Book your first session`,
     },
     feedbacks: {
+      more: `Read {count} more reviews`,
       fallback: `⚠️ Unable to display feedback at the moment. Please try again later. ⚠️`,
       title: `What do developers think?`,
       callToAction: {

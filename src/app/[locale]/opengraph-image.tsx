@@ -19,12 +19,13 @@ export default async function OpengraphImage({ params }: { params: Promise<{ loc
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'center',
-          background: '#222',
+          background: '#0a0a0a',
           color: 'white',
         }}
       >
-        <div style={{ fontSize: 84 }}>Nathanaël Cherrier.</div>
-        <div style={{ fontSize: 48, marginTop: 32, color: '#d6ad60' }}>{t('title')}</div>
+        <div style={{ fontSize: 88 }}>{t('title1')}</div>
+        <div style={{ fontSize: 88 }}>{t('title2')}</div>
+        <div style={{ fontSize: 40, marginTop: 48, color: '#b9b9b9' }}>Nathanaël Cherrier</div>
       </div>
     ),
     size
