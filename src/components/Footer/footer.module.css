@@ -27,9 +27,8 @@
 
 .socials {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.25rem;
-  margin: 0 -0.6rem;
+  margin: 0 -0.65rem;
+  fill: currentColor;
 }
 
 .footer p {
