@@ -51,7 +51,14 @@ const fr = {
       trainer: "Formateur",
     },
   },
+  HomeMenu: {
+    developer: `Je crée des apps web et mobiles, seul ou avec votre équipe.`,
+    trainer: `J'enseigne JavaScript, le mobile et le DevOps aux équipes et aux étudiants.`,
+    influencer: `Je présente votre marque à plus de 15k geeks.`,
+    mentor: `J'accompagne les développeurs : technique, carrière et business.`,
+  },
   Header: {
+    language: `Langue`,
     menu: {
       mentor: "Mentor",
       developer: "Développeur",
@@ -141,7 +148,7 @@ const fr = {
     callToAction1: "Réserver un appel gratuit",
     mobileSection: {
       insight: `
-        <p>+10 applications iOS développées pour des entreprises leaders de leur industrie</p>
+        <h2>+10 applications iOS développées pour des entreprises leaders de leur industrie</h2>
         <p>Maîtrise du développement d'applications iOS et Android</p>
       `,
       text: `
@@ -160,7 +167,7 @@ const fr = {
     },
     webSection: {
       insight: `
-        <p>Plus de 12 ans d'expérience</p>
+        <h2>Plus de 12 ans d'expérience</h2>
         <p>Maîtrise du développement JavaScript backend et frontend</p>
       `,
       text: `
@@ -179,7 +186,7 @@ const fr = {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>
       insight: `
-        <p>Un studio de développement pour vos projets au forfait</p>
+        <h2>Un studio de développement pour vos projets au forfait</h2>
         <p>Un freelance disponible pour des missions en régie</p>
       `,
       text: `
@@ -271,8 +278,8 @@ const fr = {
     },
     instagramSection: {
       insight: `
-        <p>+15k abonnés sur Instagram</p>
-        <p>plus de 3 % de taux d'engagement</p>
+        <h2>+15k abonnés sur Instagram</h2>
+        <p>Plus de 3 % de taux d'engagement</p>
       `,
       text: `
         <p>
@@ -289,8 +296,8 @@ const fr = {
     },
     engagementSection: {
       insight: `
-        <p>3 niveaux d'engagement</p>
-        <p>indépendante des médias sociaux</p>
+        <h2>3 niveaux d'engagement</h2>
+        <p>Une communauté indépendante des médias sociaux</p>
       `,
       text: `
         <p>
@@ -320,7 +327,7 @@ const fr = {
     callToAction1: 'Me contacter pour un devis gratuit',
     teachingExpSection: {
       insight: `
-        <p>Formateur dans 3 écoles supérieures d'informatique</p>
+        <h2>Formateur dans 3 écoles supérieures d'informatique</h2>
         <p>Plus de 70 étudiants formés en Bac +2 et Bac +3</p>
       `,
       text: `
@@ -336,7 +343,7 @@ const fr = {
     },
     topicSection: {
       insight: `
-        <p>Plus de 10 ans d'expérience</p>
+        <h2>Plus de 10 ans d'expérience</h2>
         <p>Maîtrise du développement web fullstack et mobile</p>
       `,
       text: `
@@ -356,7 +363,7 @@ const fr = {
     },
     TJMSection: {
       insight: `
-        <p>Des tarifs adaptés à vos besoins en formation</p>
+        <h2>Des tarifs adaptés à vos besoins en formation</h2>
       `,
       text: `
         <p>
@@ -367,7 +374,7 @@ const fr = {
           Ces situations ont chacune leurs propres défis et enjeux. 
           Je saurais m'adapter et vous proposer un budget correspondant à vos besoins spécifiques de formation.
         </p>
-        <h4>Tarifs indicatifs :</h4>
+        <h3>Tarifs indicatifs :</h3>
         <ul>
           <li>Formateur externe pour une école supérieure : 70€ HT / heure</li>
           <li>Formations professionnelles : à partir de 700€ HT / participant</li>
@@ -402,7 +409,7 @@ const fr = {
     callToAction1: 'Réserver un call de 30 min',
     teachingExpSection: {
       insight: `
-        <p>Formateur, Développeur, Entrepreneur</p>
+        <h2>Formateur, Développeur, Entrepreneur</h2>
         <p>Plus de 10 ans d'expérience et 3 sociétés lancées</p>
       `,
       text: `
@@ -431,7 +438,7 @@ const fr = {
     },
     topicSection: {
       insight: `
-        <p>L'expérience d'un développeur sénior à la demande</p>
+        <h2>L'expérience d'un développeur sénior à la demande</h2>
         <p>Un serial entrepreneur disponible pour discuter business et finance</p>
       `,
       text: `
@@ -455,7 +462,7 @@ const fr = {
     },
     TJMSection: {
       insight: `
-        <p>Des séances de mentoring ponctuelles</p>
+        <h2>Des séances de mentoring ponctuelles</h2>
         <p>Un suivi sur la durée jusqu'à 6 mois</p>
       `,
       text: `

@@ -1,388 +1,367 @@
-.container {
-  color: var(--color);
-  background: var(--background-color);
+/* Hero */
+
+.hero {
+  padding: clamp(3rem, 9vh, 6.5rem) var(--gutter) clamp(2rem, 6vh, 4rem);
 }
 
 .title {
-  font-family: var(--font-playfair), serif;
-  font-weight: 900;
-  font-size: 4em;
-  width: 700px;
-  margin: 7rem auto;
-  text-align: center;
-}
-
-.section {
-  display: flex;
-  margin: 5rem 0;
-  padding: 0 5rem;
-}
-
-.sectionLight {
-  display: flex;
-  margin: 5rem 0;
-  padding: 0 5rem;
-  color: var(--background-color);
-  background: var(--color);
-}
-
-.section h2,
-.sectionLight h2 {
-  font-family: var(--font-playfair), serif;
-  font-size: 2.5em;
-  font-weight: 800;
-  margin-bottom: 3rem;
-}
-
-.section h3,
-.sectionLight h3 {
-  font-family: var(--font-playfair), serif;
-  font-size: 1.9em;
-  font-weight: 700;
-  margin-bottom: 2rem;
-}
-
-.sectionColumn {
-  width: 50%;
-}
-
-.svgContainer {
-  width: 50%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 10px;
-}
-
-.insights {
-  font-family: var(--font-playfair), serif;
-  font-weight: 900;
-  font-size: 2em;
-  margin: 1rem 0;
-  height: 200px;
-  display: flex;
-  justify-content: space-around;
-}
-
-.insights p {
-  max-width: 50%;
-  align-self: flex-end;
-  text-align: center;
-}
-
-.insights p:nth-child(2) {
-  align-self: flex-start;
-}
-
-.actions {
-  padding: 30px 10px;
-  display: flex;
-  justify-content: center;
-}
-
-@media screen and (max-width: 1280px) {
-  .insights {
-    height: 250px;
-  }
-}
-
-@media screen and (max-width: 1080px) {
-  .insights {
-    font-size: 1.65em;
-    font-weight: 700;
-  }
-}
-
-@media screen and (max-width: 750px) {
-  .title {
-    font-size: 3em;
-    margin: 6rem auto;
-    width: 100%;
-  }
-
-  .section {
-    flex-direction: column;
-  }
-
-  .section:nth-child(2) {
-    flex-direction: column-reverse;
-  }
-
-  .sectionColumn,
-  .svgContainer {
-    width: 100%;
-  }
-
-  .insights {
-    height: 200px;
-  }
-}
-
-@media screen and (max-width: 500px) {
-  .section,
-  .sectionLight {
-    padding: 0 2rem;
-  }
-
-  .title {
-    font-size: 2em;
-    margin: 5rem auto;
-    width: 100%;
-  }
-
-  .insights p {
-    font-size: 1.5rem;
-  }
-}
-
-.sectionResume {
-  max-width: 900px;
-  margin: auto;
-}
-
-.sectionResume h2 {
-  text-align: center;
-}
-
-.sectionResume .skillLabel {
-  font-weight: bold;
-}
-
-.sectionResume .meta {
-  font-size: 0.9em;
-  margin: 0 0 10px;
-  color: gray;
-}
-
-.sectionCard {
-  padding: 10px 20px;
-  margin: 15px 0;
-  border-radius: 5px;
-  transition: all 0.5s ease-in-out;
-  background-color: #252525;
-  border-width: 1px;
-  border-style: solid;
-  border-color: #252525;
-}
-
-@media (prefers-color-scheme: dark) {
-  .sectionCard {
-    background-color: #f8f8f8;
-    border-color: #f8f8f8;
-  }
-}
-
-.sectionCard:hover {
-  background-color: var(--accent-color);
-}
-
-.sectionCard h3 {
+  max-width: 15em;
   margin: 0;
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 1.08;
 }
 
-.sectionCard p {
-  text-align: justify;
-}
-
-.sectionResume .actions {
-  text-align: center;
-  margin: 10px 0;
-}
-
-.sectionResume .actions:hover {
-  background-color: unset;
-}
-
-.sectionResume .call2ActionText, .feedbackSection .call2ActionText {
-  text-align: center;
-  margin-top: 50px;
-}
-
-@media screen and (max-width: 550px) {
-  .sectionCard {
-    padding: 1px 10px;
-  }
-
-  .sectionResume h3 {
-    font-size: 1.7rem;
-  }
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem 2rem;
+  margin-top: 2.5rem;
 }
 
 .socials {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  fill: var(--color);
+  gap: 1.25rem;
+  fill: currentColor;
 }
 
-.socials .socialLink {
-  display: inline-block;
-  margin: 5px;
-}
-
-.socials .verticalSeparator {
-  display: inline-block;
-  height: 50px;
-  width: 1px;
-  background-color: var(--color);
-  margin: 0 20px;
-}
-
-.feedbackSection {
-  max-width: 1280px;
-  margin: auto;
-  padding: 0 0 60px 0;
-}
-
-.feedbackSection h2 {
-  text-align: center;
-}
-
-.feedbackSection .sectionCard p:not(.author) {
-  transition: all 0.5s ease-in-out;
-  text-align: left;
-  font-size: 0.9em;
-}
-
-.feedbackSection .sectionCard:hover p:not(.author) {
-  color: #d6ad60;
-}
-
-.feedbackSection .sectionCard:hover {
-  border-color: #d6ad60;
-}
-
-.feedbackGrid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
-}
-
-.feedbackGrid .sectionCard {
-  grid-column: span 2;
-  margin: 0;
-}
-
-.feedbackGrid .sectionCard:nth-child(3),
-.feedbackGrid .sectionCard:nth-child(5) {
-  grid-column: span 1;
-}
-
-.feedbackGrid .sectionCard:nth-child(8) {
-  grid-column: span 4;
-}
-
-.sectionCard .author {
-  font-family: var(--font-playfair), serif;
-}
-
-@media screen and (max-width: 1250px) {
-  .feedbackGrid .sectionCard:nth-child(n) {
-    grid-column: span 2;
-  }
-
-  .feedbackGrid .sectionCard:last-child:nth-child(odd) {
-    grid-column: span 4;
-  }
-}
-
-@media screen and (max-width: 750px) {
-  .feedbackGrid .sectionCard:nth-child(n) {
-    grid-column: span 4;
-  }
-}
-
-.brandSection {
-  width: 100%;
-  text-align: center;
-}
-
-.brandSection .brandGrid {
+.socialLink {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  margin: 40px;
 }
 
-.brandSection .brandContainer {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-}
-
-.brandSection .logoContainer {
-  display: inline-flex;
-  background-color: white;
-  border: 1px solid var(--background-color);
-  border-radius: 50%;
-  justify-content: center;
-  align-items: center;
-  height: 200px;
-  width: 200px;
-  overflow: hidden;
-  margin: 10px;
-}
-
-.brandSection .logo {
-  max-width: 150px;
-  max-height: 150px;
-  height: auto;
+.socialLink svg {
+  height: 1.6rem;
   width: auto;
 }
 
-.pricingSection {
-  width: 100%;
+/* Text and illustration, side by side */
+
+.section,
+.band {
+  padding: clamp(3.5rem, 8vw, 6.5rem) var(--gutter);
 }
 
-.pricingSection .twoColumnGrid {
+.section {
   display: grid;
-  grid-template-columns: 48% 48%;
-  grid-gap: 0% 4%;
-  margin: 40px 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: center;
 }
 
-.pricingSection ul {
+.band {
+  --muted: var(--band-muted);
+  --line: var(--band-line);
+
+  color: var(--band-color);
+  background: var(--band-background);
+}
+
+.section h2,
+.band h2 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(2rem, 3.6vw, 3rem);
+}
+
+.sectionColumn p {
+  margin: 0 0 1em;
+  max-width: 38rem;
+}
+
+.sectionColumn .actions {
+  margin: 2rem 0 0;
+}
+
+.sectionColumn h3 {
+  margin: 2rem 0 0;
+  font-size: 1.35rem;
+}
+
+.sectionColumn ul {
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.sectionColumn li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.insights h2 {
+  margin-bottom: 0.75rem;
+}
+
+.insights p {
+  margin-bottom: 1.75rem;
+  color: var(--muted);
+  font-size: 1.3rem;
+  line-height: 1.4;
+}
+
+.svgContainer {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 6 / 5;
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  background: var(--gold);
+  border-radius: 28px;
+}
+
+.svgContainer svg {
+  width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+
+.wide {
+  grid-column: 1 / -1;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 3rem;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+
+.cta p {
+  flex: 1 1 20rem;
+  max-width: 32rem;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.cta .actions {
+  margin: 0;
+}
+
+/* Experiences */
+
+.experiences {
   margin: 0;
   padding: 0;
+  list-style: none;
 }
 
-.pricingSection .priceLine {
+.experience {
   display: grid;
-  grid-template-columns: 78% 18%;
-  grid-gap: 0% 4%;
-  align-items: center;
-  margin: 10px 0;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.6fr);
+  gap: 0.5rem 3rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
 }
 
-.pricingSection .instagram strong {
-  color: #e1306c;
+.experience h3 {
+  margin: 0;
+  font-size: 1.6rem;
 }
 
-.pricingSection .mindsersBlog strong {
-  color: #2779b0;
+.experience p {
+  max-width: 42rem;
+  margin: 0.75rem 0 0;
 }
 
-.pricingSection .details {
-  font-size: 0.8em;
+.experience .company {
+  margin: 0.15rem 0 0;
+  font-size: 1.15rem;
+  font-weight: 600;
 }
 
-@media screen and (max-width: 850px) {
-  .pricingSection .twoColumnGrid {
-    grid-template-columns: 100%;
-    grid-gap: 0%;
-  }
+.period {
+  padding-top: 0.3rem;
 }
+
+.period span {
+  display: block;
+  color: var(--muted);
+}
+
+.skills {
+  color: var(--muted);
+}
+
+/* Reviews */
+
+.reviews {
+  columns: 3 19rem;
+  column-gap: 3rem;
+}
+
+.fewReviews {
+  columns: 2 19rem;
+}
+
+.review {
+  margin: 0;
+  padding: 0 0 2.75rem;
+  break-inside: avoid;
+}
+
+.review blockquote {
+  margin: 0;
+}
+
+.review blockquote p {
+  margin: 0 0 0.75em;
+}
+
+.review figcaption {
+  color: var(--muted);
+}
+
+.review figcaption strong {
+  display: block;
+  color: var(--gold);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+/* Brands */
+
+.brandGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.logoTile {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 3 / 2;
+  margin-bottom: 0.6rem;
+  padding: 1rem;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 16px;
+}
+
+.logoTile img {
+  width: 75%;
+  height: 100%;
+  object-fit: scale-down;
+}
+
+a.logoTile {
+  color: var(--gold);
+  background: none;
+  border: 2px dashed var(--gold);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+  transition:
+    color 0.15s,
+    background-color 0.15s;
+}
+
+a.logoTile:hover {
+  color: #222;
+  background: var(--gold);
+}
+
+/* Pricing */
+
+.twoColumnGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(2rem, 6vw, 5.5rem);
+  margin-bottom: 2rem;
+}
+
+.twoColumnGrid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.priceLine {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.priceLine p {
+  margin: 0;
+}
+
+.price {
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+  font-variant-numeric: lining-nums;
+}
+
+.details {
+  max-width: 48rem;
+  margin: 0 0 0.75rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+/* Legal */
 
 .legal {
-  max-width: 800px;
-  margin: auto;
-  padding: 0 2rem;
-  line-height: 1.5;
+  max-width: calc(44rem + 2 * var(--gutter));
+  padding: 0 var(--gutter) 4rem;
 }
 
 .legal h2 {
-  margin-top: 3rem;
-  font-family: var(--font-playfair), serif;
+  margin: 3rem 0 1rem;
+  font-size: 1.75rem;
+}
+
+@media (max-width: 820px) {
+  .section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Always read the text first, wherever the illustration sits on large screens. */
+  .svgContainer {
+    order: 1;
+    aspect-ratio: 4 / 3;
+  }
+
+  .experience,
+  .twoColumnGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .period span {
+    display: inline;
+    margin-right: 0.75rem;
+  }
+
+  .brandGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .priceLine {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
 }

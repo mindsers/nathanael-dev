@@ -2,8 +2,6 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 import type { Metadata } from 'next'
 
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
-import Footer from '@/components/Footer'
-import Header from '@/components/Header'
 import SocialLinks from '@/components/SocialLinks'
 import { SharingKnowledgeSVG } from '@/components/illustrations/SharingKnowledgeSVG'
 import { SolutionMindsetSVG } from '@/components/illustrations/SolutionMindsetSVG'
@@ -29,69 +27,70 @@ async function MentorPage({ params }: Props) {
   const t = await getTranslations('MentorPage')
   const feedbacks = getFeedbacks(locale)
 
-  const callURL = "https://cal.com/nathanael-cherrier/coaching"
+  const callURL = 'https://cal.com/nathanael-cherrier/coaching'
 
   return (
-    <div className={styles.container}>
-      <main className={styles.main}>
-        <header>
-          <Header />
-          <h1 className={styles.title}>{t('title')}</h1>
+    <main>
+      <header className={styles.hero}>
+        <h1 className={styles.title}>{t('title')}</h1>
+        <div className={styles.heroActions}>
+          <Link href={callURL} className="button">
+            {t('callToAction1')}
+          </Link>
           <div className={styles.socials}>
             <SocialLinks networks={['linkedin', 'stackoverflow']} />
-            <div className={styles.verticalSeparator} />
-            <Link href={callURL} className="button">
-              {t('callToAction1')}
-            </Link>
           </div>
-        </header>
-        <section className={styles.section}>
-          <div className={styles.svgContainer}>
-            <SharingKnowledgeSVG />
+        </div>
+      </header>
+      <section className={styles.section}>
+        <div className={styles.svgContainer}>
+          <SharingKnowledgeSVG />
+        </div>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>
+            {t.rich('teachingExpSection.insight', rawHTMLDefaults)}
           </div>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('teachingExpSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('teachingExpSection.text', rawHTMLDefaults)}
-          </div>
-        </section>
-        <section className={styles.section}>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('topicSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('topicSection.text', rawHTMLDefaults)}
-          </div>
-          <div className={styles.svgContainer}>
-            <SolutionMindsetSVG />
-          </div>
-        </section>
-        <section className={styles.sectionLight}>
-          <div className={styles.feedbackSection}>
-            <h2>{t('feedbacks.title')}</h2>
-            <FeedbackGrid namespace="MentorPage" feedbacks={feedbacks} />
-            <p className={styles.call2ActionText}>{t('feedbacks.callToAction.text')}</p>
-            <p className={styles.actions}>
+          {t.rich('teachingExpSection.text', rawHTMLDefaults)}
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('topicSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('topicSection.text', rawHTMLDefaults)}
+        </div>
+        <div className={styles.svgContainer}>
+          <SolutionMindsetSVG />
+        </div>
+      </section>
+      <section className={styles.band}>
+        <div className={styles.wide}>
+          <h2>{t('feedbacks.title')}</h2>
+          <FeedbackGrid namespace="MentorPage" feedbacks={feedbacks} />
+          <div className={styles.cta}>
+            <p>{t('feedbacks.callToAction.text')}</p>
+            <div className={styles.actions}>
               <Link className={'button inverse'} href={callURL}>
                 {t('feedbacks.callToAction.button')}
               </Link>
-            </p>
+            </div>
           </div>
-        </section>
-        <section className={styles.section}>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('TJMSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('TJMSection.text', rawHTMLDefaults)}
-            <p className={styles.actions}>
-              <Link className={'button'} href={callURL}>
-                {t('TJMSection.callToAction')}
-              </Link>
-            </p>
-          </div>
-          <div className={styles.svgContainer}>
-            <FinancialDataSVG />
-          </div>
-        </section>
-        <Footer />
-      </main>
-    </div>
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('TJMSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('TJMSection.text', rawHTMLDefaults)}
+          <p className={styles.actions}>
+            <Link className={'button'} href={callURL}>
+              {t('TJMSection.callToAction')}
+            </Link>
+          </p>
+        </div>
+        <div className={styles.svgContainer}>
+          <FinancialDataSVG />
+        </div>
+      </section>
+    </main>
   )
 }
 
@@ -109,8 +108,8 @@ function getFeedbacks(locale: string): Feedback[] {
         : [
             `"I had the pleasure of discussing exciting tech topics with Nathanaël Cherrier: 1/ choosing the most suitable technologies for my project, 2/ exploring software architecture and its impact on scalability, 3/ aligning the code 100% with the client's needs. These discussions are always enriching and help me refine my expertise. Being surrounded by highly qualified and supportive developers is a true asset for continuous progress."`,
           ],
-      author: "Vincent",
-      role: "Freelance Developer",
+      author: 'Vincent',
+      role: 'Freelance Developer',
     },
     {
       text: needFrench
@@ -120,8 +119,8 @@ function getFeedbacks(locale: string): Feedback[] {
         : [
             `"I really appreciated the mentoring session. I feel that you were able to understand my current role within the team and the surrounding environment."`,
           ],
-      author: "Valérie",
-      role: "Freelance Developer",
+      author: 'Valérie',
+      role: 'Freelance Developer',
     },
   ]
 }

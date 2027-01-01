@@ -3,8 +3,6 @@ import { getTranslations, setRequestLocale } from 'next-intl/server'
 
 import ExperienceList, { type Experience } from '@/components/ExperienceList'
 import FeedbackGrid, { type Feedback } from '@/components/FeedbackGrid'
-import Footer from '@/components/Footer'
-import Header from '@/components/Header'
 import SocialLinks from '@/components/SocialLinks'
 import { FreelanceSVG } from '@/components/illustrations/FreelanceSVG'
 import { MobileSVG } from '@/components/illustrations/MobileSVG'
@@ -37,44 +35,42 @@ async function DeveloperPage({ params }: Props) {
   const callURL = 'https://cal.com/nathanael-cherrier/development'
 
   return (
-    <div className={styles.container}>
-      <main className={styles.main}>
-        <header>
-          <Header />
-          <h1 className={styles.title}>{t('title')}</h1>
+    <main>
+      <header className={styles.hero}>
+        <h1 className={styles.title}>{t('title')}</h1>
+        <div className={styles.heroActions}>
+          <Link href={callURL} className="button">
+            {t('callToAction1')}
+          </Link>
           <div className={styles.socials}>
             <SocialLinks networks={['linkedin', 'github', 'stackoverflow', 'collective']} />
-            <div className={styles.verticalSeparator} />
-            <Link href={callURL} className="button">
-              {t('callToAction1')}
-            </Link>
           </div>
-        </header>
-        <section className={styles.section}>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('webSection.text', rawHTMLDefaults)}
-          </div>
-          <div className={styles.svgContainer}>
-            <WebSVG />
-          </div>
-        </section>
-        <section className={styles.section}>
-          <div className={styles.svgContainer}>
-            <MobileSVG />
-          </div>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>
-              {t.rich('mobileSection.insight', rawHTMLDefaults)}
-            </div>
-            {t.rich('mobileSection.text', rawHTMLDefaults)}
-          </div>
-        </section>
-        <section className={styles.sectionLight}>
-          <div className={styles.sectionResume}>
-            <h2>{t('experience.title')}</h2>
-            <ExperienceList namespace="DeveloperPage" experiences={experiences} />
-            <p className={styles.call2ActionText}>{t('experience.callToAction.text')}</p>
+        </div>
+      </header>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('webSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('webSection.text', rawHTMLDefaults)}
+        </div>
+        <div className={styles.svgContainer}>
+          <WebSVG />
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.svgContainer}>
+          <MobileSVG />
+        </div>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('mobileSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('mobileSection.text', rawHTMLDefaults)}
+        </div>
+      </section>
+      <section className={styles.band}>
+        <div className={styles.wide}>
+          <h2>{t('experience.title')}</h2>
+          <ExperienceList namespace="DeveloperPage" experiences={experiences} />
+          <div className={styles.cta}>
+            <p>{t('experience.callToAction.text')}</p>
             <div className={styles.actions}>
               <Link href="https://linkedin.com/in/mindsers/" className="button inverse">
                 {t('experience.callToAction.fallback')}
@@ -84,39 +80,40 @@ async function DeveloperPage({ params }: Props) {
               </Link>
             </div>
           </div>
-        </section>
-        <section className={styles.section}>
-          <div className={styles.sectionColumn}>
-            <div className={styles.insights}>{t.rich('TJMSection.insight', rawHTMLDefaults)}</div>
-            {t.rich('TJMSection.text', rawHTMLDefaults)}
-            <p className={styles.actions}>
-              <Link className={'button'} href={'https://mindsers.it/'}>
-                {t('TJMSection.callToAction')}
-              </Link>
-              <Link className={'button'} href={callURL}>
-                {t('TJMSection.fallbackAction')}
-              </Link>
-            </p>
-          </div>
-          <div className={styles.svgContainer}>
-            <FreelanceSVG />
-          </div>
-        </section>
-        <section className={styles.sectionLight}>
-          <div className={styles.feedbackSection}>
-            <h2>{t('feedbacks.title')}</h2>
-            <FeedbackGrid namespace="DeveloperPage" feedbacks={feedbacks} />
-            <p className={styles.call2ActionText}>{t('feedbacks.callToAction.text')}</p>
-            <p className={styles.actions}>
+        </div>
+      </section>
+      <section className={styles.section}>
+        <div className={styles.sectionColumn}>
+          <div className={styles.insights}>{t.rich('TJMSection.insight', rawHTMLDefaults)}</div>
+          {t.rich('TJMSection.text', rawHTMLDefaults)}
+          <p className={styles.actions}>
+            <Link className={'button'} href={'https://mindsers.it/'}>
+              {t('TJMSection.callToAction')}
+            </Link>
+            <Link className={'button'} href={callURL}>
+              {t('TJMSection.fallbackAction')}
+            </Link>
+          </p>
+        </div>
+        <div className={styles.svgContainer}>
+          <FreelanceSVG />
+        </div>
+      </section>
+      <section className={styles.band}>
+        <div className={styles.wide}>
+          <h2>{t('feedbacks.title')}</h2>
+          <FeedbackGrid namespace="DeveloperPage" feedbacks={feedbacks} />
+          <div className={styles.cta}>
+            <p>{t('feedbacks.callToAction.text')}</p>
+            <div className={styles.actions}>
               <Link className={'button inverse'} href={callURL}>
                 {t('feedbacks.callToAction.button')}
               </Link>
-            </p>
+            </div>
           </div>
-        </section>
-        <Footer />
-      </main>
-    </div>
+        </div>
+      </section>
+    </main>
   )
 }
 

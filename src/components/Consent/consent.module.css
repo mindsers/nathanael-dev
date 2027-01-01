@@ -5,11 +5,12 @@
   left: 1rem;
   z-index: 3;
   max-width: 480px;
-  padding: 1rem 1.5rem;
+  padding: 1.5rem;
   color: var(--color);
   background: var(--background-color);
-  border: 1px solid var(--color);
-  border-radius: 5px;
+  border: 1px solid var(--line);
+  box-shadow: 0 8px 30px rgb(0 0 0 / 15%);
+  border-radius: 16px;
 }
 
 .banner p {
@@ -28,6 +29,7 @@
   color: var(--background-color);
   background: var(--color);
   border: 0;
-  border-radius: 3px;
+  border-radius: 8px;
+  font-weight: 600;
   cursor: pointer;
 }

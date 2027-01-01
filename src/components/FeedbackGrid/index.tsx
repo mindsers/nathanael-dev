@@ -13,22 +13,22 @@ export default function FeedbackGrid({ namespace, feedbacks }: Props) {
   const t = useTranslations(namespace)
 
   if (feedbacks.length < 1) {
-    return <p className={styles.call2ActionText}>{t('feedbacks.fallback')}</p>
+    return <p>{t('feedbacks.fallback')}</p>
   }
 
   return (
-    <div className={styles.feedbackGrid}>
+    <div className={`${styles.reviews} ${feedbacks.length < 3 ? styles.fewReviews : ''}`}>
       {feedbacks.map((feedback, fIndex) => (
-        <div className={styles.sectionCard} key={fIndex}>
-          {feedback.text.map((paragraph, pIndex) => (
-            <p key={pIndex}>{paragraph}</p>
-          ))}
-          <p className={styles.author}>
-            <strong>
-              {feedback.author} · {feedback.role}
-            </strong>
-          </p>
-        </div>
+        <figure className={styles.review} key={fIndex}>
+          <blockquote>
+            {feedback.text.map((paragraph, pIndex) => (
+              <p key={pIndex}>{paragraph}</p>
+            ))}
+          </blockquote>
+          <figcaption>
+            <strong>{feedback.author}</strong> {feedback.role}
+          </figcaption>
+        </figure>
       ))}
     </div>
   )

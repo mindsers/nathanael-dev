@@ -43,7 +43,14 @@ const en = {
       trainer: `Trainer`,
     },
   },
+  HomeMenu: {
+    developer: `I build web and mobile apps, alone or with your team.`,
+    trainer: `I teach JavaScript, mobile and DevOps to teams and students.`,
+    influencer: `I introduce your brand to more than 15k geeks.`,
+    mentor: `I advise developers on code, career and business.`,
+  },
   Header: {
+    language: `Language`,
     menu: {
       mentor: `Mentor`,
       developer: `Developer`,
@@ -132,7 +139,7 @@ const en = {
     callToAction1: `Work with me!`,
     mobileSection: {
       insight: `
-        <p>+10 iOS apps developed for leading tech companies</p>
+        <h2>+10 iOS apps developed for leading tech companies</h2>
         <p>Master iOS and Android native app development</p>
       `,
       text: `
@@ -154,7 +161,7 @@ const en = {
     },
     webSection: {
       insight: `
-        <p>More than 12 years of experience</p>
+        <h2>More than 12 years of experience</h2>
         <p>Mastering JavaScript in backend and frontend app</p>
       `,
       text: `
@@ -174,7 +181,7 @@ const en = {
       // <p>Une facturation au forfait adapté à votre projet</p>
       // <p>Ou un TJM de 700€ pour les missions en régie</p>
       insight: `
-        <p>A development studio for your fixed-price projects</p>
+        <h2>A development studio for your fixed-price projects</h2>
         <p>A freelancer available for time-and-materials assignments</p>
       `,
       text: `
@@ -261,9 +268,9 @@ const en = {
     },
     instagramSection: {
       insight: `
-        <p>+15k followers
-         on Instagram</p>
-        <p>more than 3%
+        <h2>+15k followers
+         on Instagram</h2>
+        <p>More than 3%
          engagement rate</p>
       `,
       text: `
@@ -284,8 +291,8 @@ const en = {
     },
     engagementSection: {
       insight: `
-        <p>3 levels of engagement</p>
-        <p>non social media dependent</p>
+        <h2>3 levels of engagement</h2>
+        <p>A community that does not depend on social media</p>
       `,
       text: `
         <p>
@@ -317,7 +324,7 @@ const en = {
     callToAction1: `Hire me as a trainer!`,
     teachingExpSection: {
       insight: `
-        <p>External trainer in 3 higher education institutions</p>
+        <h2>External trainer in 3 higher education institutions</h2>
         <p>Trained +70 students in Bachelor of Science</p>
       `,
       text: `
@@ -332,7 +339,7 @@ const en = {
     },
     topicSection: {
       insight: `
-        <p>More than 10 years of experience</p>
+        <h2>More than 10 years of experience</h2>
         <p>Master Fullstack and mobile development</p>
       `,
       text: `
@@ -366,7 +373,7 @@ const en = {
     },
     TJMSection: {
       insight: `
-        <p>The best quote depending on your teaching needs</p>
+        <h2>The best quote depending on your teaching needs</h2>
       `,
       text: `
         <p>
@@ -375,7 +382,7 @@ const en = {
         <p>
           I know both situation are specific and require a specific quote. Tell me your needs, I can adjust my courses and my pricing to your project.
         </p>
-        <h4>Indicative Rates:</h4>
+        <h3>Indicative Rates:</h3>
         <ul>
           <li>External trainer for a higher education institution: €70/hour</li>
           <li>Professional training: starting at €700/participant</li>
@@ -393,7 +400,7 @@ const en = {
     callToAction1: `Book a 30-minute call`,
     teachingExpSection: {
       insight: `
-        <p>Trainer, Developer, Entrepreneur</p>
+        <h2>Trainer, Developer, Entrepreneur</h2>
         <p>Over 10 years of experience and 3 companies launched</p>
       `,
       text: `
@@ -419,7 +426,7 @@ const en = {
     },
     topicSection: {
       insight: `
-        <p>The experience of a senior developer on demand</p>
+        <h2>The experience of a senior developer on demand</h2>
         <p>A serial entrepreneur available to discuss business and finance</p>
       `,
       text: `
@@ -443,7 +450,7 @@ const en = {
     },
     TJMSection: {
       insight: `
-        <p>One-off mentoring sessions</p>
+        <h2>One-off mentoring sessions</h2>
         <p>Ongoing support for up to 6 months</p>
       `,
       text: `
