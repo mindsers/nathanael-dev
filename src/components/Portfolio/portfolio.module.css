@@ -37,12 +37,6 @@
   font-size: 1.15rem;
 }
 
-.label a {
-  color: var(--color);
-  text-decoration: underline;
-  text-underline-offset: 0.25em;
-}
-
 .projects {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -71,6 +65,21 @@
   text-underline-offset: 0.2em;
 }
 
+.tech {
+  display: block;
+  margin-top: 0.6rem;
+  color: var(--muted);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 .visual {
   position: relative;
   display: block;
@@ -94,7 +103,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: top;
+  object-position: left top;
   transition: scale 0.4s ease-out;
 }
 
